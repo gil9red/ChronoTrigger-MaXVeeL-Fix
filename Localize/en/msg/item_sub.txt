@@ -274,9 +274,9 @@ MSG_ITEM_USEITEM_SUB_013,Восстанавливает HP или MP
 MSG_ITEM_USEITEM_SUB_014,Восстанавливает 200 HP\всей группе
 MSG_ITEM_USEITEM_SUB_015,Накладывает Барьер
 MSG_ITEM_USEITEM_SUB_016,Накладывает Протек
-MSG_ITEM_USEITEM_SUB_017,На всегда увеличивает\Силу на 1
-MSG_ITEM_USEITEM_SUB_018,На всегда увеличивает\Магию на 1
-MSG_ITEM_USEITEM_SUB_019,На всегда увеличивает\Скорость на 1
+MSG_ITEM_USEITEM_SUB_017,Навсегда увеличивает\Силу на 1
+MSG_ITEM_USEITEM_SUB_018,Навсегда увеличивает\Магию на 1
+MSG_ITEM_USEITEM_SUB_019,Навсегда увеличивает\Скорость на 1
 MSG_ITEM_USEITEM_SUB_020,Восстанавливает HP монстра
 MSG_ITEM_USEITEM_SUB_021,Заставляет монстра\использовать <ICON_FIRE> технику
 MSG_ITEM_USEITEM_SUB_022,Заставляет монстра\использовать <ICON_WATER> технику
