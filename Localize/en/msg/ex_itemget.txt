@@ -1,0 +1,337 @@
+MSG_EX_ITEMGET_WEAPON_000,
+MSG_EX_ITEMGET_WEAPON_001,Начальное снаряжение: <NAME_CRO>
+MSG_EX_ITEMGET_WEAPON_002,Магазины: Площадь Линэ и др.
+MSG_EX_ITEMGET_WEAPON_003,Магазины: Трюс и др.\Сундук: Собор Маналии
+MSG_EX_ITEMGET_WEAPON_004,Магазин: Площадь Линэ\Сундуки: Башни Тюрьмы\Зона 16
+MSG_EX_ITEMGET_WEAPON_005,Магазины: Трюс и др.
+MSG_EX_ITEMGET_WEAPON_006,Обмен: Хижина в деревне Иока
+MSG_EX_ITEMGET_WEAPON_007,
+MSG_EX_ITEMGET_WEAPON_008,Обмен: Хижина в деревне Иока\Амулет: Мегазавр
+MSG_EX_ITEMGET_WEAPON_009,Магазины: Алгетти и др.
+MSG_EX_ITEMGET_WEAPON_010,Магазин: Каджар\Амулет: Бомбер Бёрд
+MSG_EX_ITEMGET_WEAPON_011,Магазин: Выжившая деревня\Сундук: Океанский Дворец
+MSG_EX_ITEMGET_WEAPON_012,Сундук: Пик Смерти
+MSG_EX_ITEMGET_WEAPON_013,Запечатанный сундук: Северные руины
+MSG_EX_ITEMGET_WEAPON_014,Запечатанный сундук: Северные руины (после улучшения)
+MSG_EX_ITEMGET_WEAPON_015,Сундуки: Заброшенные стоки\Заброшенная фабрика
+MSG_EX_ITEMGET_WEAPON_016,Событие: Победа над Слэшем
+MSG_EX_ITEMGET_WEAPON_017,Начальное снаряжение: <NAME_MAR>
+MSG_EX_ITEMGET_WEAPON_018,Магазины: Трюс и др.
+MSG_EX_ITEMGET_WEAPON_019,Сундук: Зона 16
+MSG_EX_ITEMGET_WEAPON_020,Магазины: Трюс и др.\Сундук: Заброшенная фабрика
+MSG_EX_ITEMGET_WEAPON_021,Обмен: Хижина в деревне Иока
+MSG_EX_ITEMGET_WEAPON_022,Обмен: Хижина в деревне Иока\Амулет: Раффлезия
+MSG_EX_ITEMGET_WEAPON_023,Магазин: Алгетти
+MSG_EX_ITEMGET_WEAPON_024,Магазин: Выжившая деревня\Сундук: Океанский Дворец
+MSG_EX_ITEMGET_WEAPON_025,Запечатанный сундук: Северные руины (после улучшения)
+MSG_EX_ITEMGET_WEAPON_026,Запечатанный сундук: Северные руины
+MSG_EX_ITEMGET_WEAPON_027,
+MSG_EX_ITEMGET_WEAPON_028,
+MSG_EX_ITEMGET_WEAPON_029,
+MSG_EX_ITEMGET_WEAPON_030,
+MSG_EX_ITEMGET_WEAPON_031,Начальное снаряжение: <NAME_LUC>
+MSG_EX_ITEMGET_WEAPON_032,Магазины: Трюс и др.
+MSG_EX_ITEMGET_WEAPON_033,Магазины: Купол Транн и др.
+MSG_EX_ITEMGET_WEAPON_034,
+MSG_EX_ITEMGET_WEAPON_035,Магазины: Трюс и др.\Сундук: Заброшенная фабрика
+MSG_EX_ITEMGET_WEAPON_036,Обмен: Хижина в деревне Иока
+MSG_EX_ITEMGET_WEAPON_037,Обмен: Хижина в деревне Иока\Амулет: Иевлит Уивил
+MSG_EX_ITEMGET_WEAPON_038,Магазин: Алгетти
+MSG_EX_ITEMGET_WEAPON_039,Магазин: Выжившая деревня\Сундук: Океанский Дворец
+MSG_EX_ITEMGET_WEAPON_040,Событие: Дом <NAME_LUC>
+MSG_EX_ITEMGET_WEAPON_041,
+MSG_EX_ITEMGET_WEAPON_042,
+MSG_EX_ITEMGET_WEAPON_043,
+MSG_EX_ITEMGET_WEAPON_044,
+MSG_EX_ITEMGET_WEAPON_045,
+MSG_EX_ITEMGET_WEAPON_046,Начальное снаряжение: <NAME_ROB>
+MSG_EX_ITEMGET_WEAPON_047,Магазины: Хижина Мельхиора и др.\Сундук: Заброшенная фабрика
+MSG_EX_ITEMGET_WEAPON_048,Обмен: Хижина в деревне Иока
+MSG_EX_ITEMGET_WEAPON_049,Обмен: Хижина в деревне Иока
+MSG_EX_ITEMGET_WEAPON_050,Сундук: Крепость Повелителя Тьмы
+MSG_EX_ITEMGET_WEAPON_051,Обмен: Хижина в деревне Иока\Амулет: Рептита
+MSG_EX_ITEMGET_WEAPON_052,Магазин: Алгетти
+MSG_EX_ITEMGET_WEAPON_053,Магазин: Каджар\Амулет: Горгулья
+MSG_EX_ITEMGET_WEAPON_054,Магазин: Выжившая деревня\Сундук: Океанский Дворец
+MSG_EX_ITEMGET_WEAPON_055,Сундук: Пик Смерти
+MSG_EX_ITEMGET_WEAPON_056,Событие: Купол Гено
+MSG_EX_ITEMGET_WEAPON_057,Событие: Купол Гено
+MSG_EX_ITEMGET_WEAPON_058,
+MSG_EX_ITEMGET_WEAPON_059,Начальное снаряжение: <NAME_FRO>
+MSG_EX_ITEMGET_WEAPON_060,Сундук: Собор Маналии
+MSG_EX_ITEMGET_WEAPON_061,Событие: Пещера Магии
+MSG_EX_ITEMGET_WEAPON_062,Магазин: Алгетти
+MSG_EX_ITEMGET_WEAPON_063,Сундук: Океанский Дворец\Магазин: Каджар
+MSG_EX_ITEMGET_WEAPON_064,Магазин: Выжившая деревня\Сундук: Океанский Дворец
+MSG_EX_ITEMGET_WEAPON_065,Сундук: Пик Смерти
+MSG_EX_ITEMGET_WEAPON_066,Событие: Северные руины
+MSG_EX_ITEMGET_WEAPON_067,Сундук: Океанский Дворец
+MSG_EX_ITEMGET_WEAPON_068,<NAME_AYL>: Уровень 1-23
+MSG_EX_ITEMGET_WEAPON_069,<NAME_AYL>: Уровень 24-47
+MSG_EX_ITEMGET_WEAPON_070,<NAME_AYL>: Уровень 48-71
+MSG_EX_ITEMGET_WEAPON_071,<NAME_AYL>: Уровень 72-95
+MSG_EX_ITEMGET_WEAPON_072,<NAME_AYL>: Уровень 96+
+MSG_EX_ITEMGET_WEAPON_073,
+MSG_EX_ITEMGET_WEAPON_074,
+MSG_EX_ITEMGET_WEAPON_075,Начальное снаряжение: <NAME_MAG>
+MSG_EX_ITEMGET_WEAPON_076,Магазин: Выжившая деревня
+MSG_EX_ITEMGET_WEAPON_077,Сундук: Пик Смерти
+MSG_EX_ITEMGET_WEAPON_078,Сундук: Форт Оззи
+MSG_EX_ITEMGET_WEAPON_079,Амулет: Ню
+MSG_EX_ITEMGET_WEAPON_080,Событие: Горы Денадоро
+MSG_EX_ITEMGET_WEAPON_081,Событие: Проклятый лес
+MSG_EX_ITEMGET_WEAPON_082,Событие: Хижина Мельхиора
+MSG_EX_ITEMGET_WEAPON_083,Событие: Лесные руины
+MSG_EX_ITEMGET_WEAPON_084,Амулет: Супер Слэш
+MSG_EX_ITEMGET_WEAPON_085,Событие: Замок Гардии (Настоящее)
+MSG_EX_ITEMGET_WEAPON_086,Заглушка
+MSG_EX_ITEMGET_WEAPON_087,Заглушка
+MSG_EX_ITEMGET_WEAPON_088,Заглушка
+MSG_EX_ITEMGET_WEAPON_089,Заглушка
+MSG_EX_ITEMGET_WEAPON_090,Событие: Затерянный Святилище
+MSG_EX_ITEMGET_WEAPON_091,Сундук: Затерянный Святилище
+MSG_EX_ITEMGET_WEAPON_092,Сундук: Затерянный Святилище
+MSG_EX_ITEMGET_WEAPON_093,Сундук: Затерянный Святилище
+MSG_EX_ITEMGET_WEAPON_094,Событие: Затерянный Святилище
+MSG_EX_ITEMGET_WEAPON_095,Событие: Затерянный Святилище
+MSG_EX_ITEMGET_WEAPON_096,Награда за завершение: Затмение Времени
+MSG_EX_ITEMGET_WEAPON_097,Сундук: Вихрь Измерений
+MSG_EX_ITEMGET_WEAPON_098,Сундук: Вихрь Измерений
+MSG_EX_ITEMGET_WEAPON_099,Сундук: Вихрь Измерений
+MSG_EX_ITEMGET_WEAPON_100,Сундук: Вихрь Измерений
+MSG_EX_ITEMGET_WEAPON_101,Заглушка
+MSG_EX_ITEMGET_WEAPON_102,Заглушка
+MSG_EX_ITEMGET_WEAPON_103,Заглушка
+MSG_EX_ITEMGET_WEAPON_104,Заглушка
+MSG_EX_ITEMGET_WEAPON_105,Заглушка
+MSG_EX_ITEMGET_WEAPON_106,Заглушка
+MSG_EX_ITEMGET_WEAPON_107,Заглушка
+MSG_EX_ITEMGET_WEAPON_108,Заглушка
+MSG_EX_ITEMGET_WEAPON_109,Заглушка
+MSG_EX_ITEMGET_WEAPON_110,Заглушка
+MSG_EX_ITEMGET_ARMOR_000,
+MSG_EX_ITEMGET_ARMOR_001,Начальное снаряжение: <NAME_CRO>\<NAME_MAR>
+MSG_EX_ITEMGET_ARMOR_002,Начальное снаряжение: <NAME_LUC>\Магазины: Трюс и др.
+MSG_EX_ITEMGET_ARMOR_003,Начальное снаряжение: <NAME_FRO>\Магазины: Порре и др.\Сундуки: Башни Тюрьмы и др.
+MSG_EX_ITEMGET_ARMOR_004,Магазин: Трюс\Сундук: Собор Маналии
+MSG_EX_ITEMGET_ARMOR_005,Магазины: Купол Транн и др.
+MSG_EX_ITEMGET_ARMOR_006,Начальное снаряжение: <NAME_ROB>\Магазины: Трюс и др.\Сундук: Заброшенная фабрика
+MSG_EX_ITEMGET_ARMOR_007,Магазины: Порре и др.\Сундук: Горы Денадоро
+MSG_EX_ITEMGET_ARMOR_008,Начальное снаряжение: <NAME_AYL>\Обмен: Хижина в деревне Иока\Сундук: Логово Рептитов
+MSG_EX_ITEMGET_ARMOR_009,Сундук: Крепость Повелителя Тьмы
+MSG_EX_ITEMGET_ARMOR_010,Сундук: Крепость Повелителя Тьмы
+MSG_EX_ITEMGET_ARMOR_011,Сундуки: Гнездо Дактилей и др.
+MSG_EX_ITEMGET_ARMOR_012,Магазины: Медина и др.\Запечатанный сундук: Купол Аррис
+MSG_EX_ITEMGET_ARMOR_013,Магазины: Алгетти и др.
+MSG_EX_ITEMGET_ARMOR_014,Магазин: Каджар\Сундук: Гора Скорби
+MSG_EX_ITEMGET_ARMOR_015,Магазин: Выжившая деревня\Сундуки: Океанский Дворец и др.
+MSG_EX_ITEMGET_ARMOR_016,Сундуки: Чёрный Омен и др.
+MSG_EX_ITEMGET_ARMOR_017,Сундук: Чёрный Омен и др.\Запечатанный сундук: Северные руины\Событие: Затерянный Святилище\Амулет: Звероклык
+MSG_EX_ITEMGET_ARMOR_018,Событие: Замок Гардии (Настоящее)\Амулет: Королева Зиал (Правая рука)
+MSG_EX_ITEMGET_ARMOR_019,Запечатанный сундук: Северные руины (после улучшения)
+MSG_EX_ITEMGET_ARMOR_020,Обмен: Хижина в деревне Иока
+MSG_EX_ITEMGET_ARMOR_021,Начальное снаряжение: <NAME_MAG>
+MSG_EX_ITEMGET_ARMOR_022,Сундук: Форт Оззи
+MSG_EX_ITEMGET_ARMOR_023,Запечатанный сундук: Резиденция Мэра (после улучшения)\Амулет: Якра XIII
+MSG_EX_ITEMGET_ARMOR_024,Запечатанный сундук: Резиденция Мэра (после улучшения)\Амулет: Сын Солнца
+MSG_EX_ITEMGET_ARMOR_025,Запечатанный сундук: Гостиница Трюса (после улучшения)\Амулет: Материнский-Мозг
+MSG_EX_ITEMGET_ARMOR_026,Запечатанный сундук: Замок Гардии (Настоящее, после улучшения)\Амулет: Ржавый Тиранно
+MSG_EX_ITEMGET_ARMOR_027,Запечатанные сундуки: Дом Старейшины Порре\Резиденция Мэра
+MSG_EX_ITEMGET_ARMOR_028,Запечатанные сундуки: Дом Старейшины Порре\Резиденция Мэра
+MSG_EX_ITEMGET_ARMOR_029,Запечатанный сундук: Гостиница Трюса
+MSG_EX_ITEMGET_ARMOR_030,Запечатанный сундук: Замок Гардии
+MSG_EX_ITEMGET_ARMOR_031,Событие: Дом <NAME_LUC>
+MSG_EX_ITEMGET_ARMOR_032,Событие: Дом <NAME_LUC>
+MSG_EX_ITEMGET_ARMOR_033,Магазин: Затерянный Святилище\Сундук: Затерянный Святилище
+MSG_EX_ITEMGET_ARMOR_034,Магазин: Затерянный Святилище\Сундук: Затерянный Святилище
+MSG_EX_ITEMGET_ARMOR_035,Событие: Затерянный Святилище
+MSG_EX_ITEMGET_ARMOR_036,Сундук: Вихрь Измерений
+MSG_EX_ITEMGET_ARMOR_037,Сундук: Вихрь Измерений
+MSG_EX_ITEMGET_ARMOR_038,Событие: Затерянный Святилище
+MSG_EX_ITEMGET_ARMOR_039,Сундук: Вихрь Измерений
+MSG_EX_ITEMGET_ARMOR_040,Заглушка
+MSG_EX_ITEMGET_ARMOR_041,Заглушка
+MSG_EX_ITEMGET_ARMOR_042,Заглушка
+MSG_EX_ITEMGET_ARMOR_043,Заглушка
+MSG_EX_ITEMGET_ARMOR_044,Заглушка
+MSG_EX_ITEMGET_ARMOR_045,Заглушка
+MSG_EX_ITEMGET_ARMOR_046,Заглушка
+MSG_EX_ITEMGET_ARMOR_047,Заглушка
+MSG_EX_ITEMGET_ARMOR_048,Заглушка
+MSG_EX_ITEMGET_ARMOR_049,Заглушка
+MSG_EX_ITEMGET_HELMET_000,
+MSG_EX_ITEMGET_HELMET_001,Начальное снаряжение: <NAME_CRO>\<NAME_MAR>\<NAME_LUC>
+MSG_EX_ITEMGET_HELMET_002,Начальное снаряжение: <NAME_FRO>\Магазины: Площадь Линэ и др.
+MSG_EX_ITEMGET_HELMET_003,Магазины: Купол Транн и др.
+MSG_EX_ITEMGET_HELMET_004,Магазин: Порре
+MSG_EX_ITEMGET_HELMET_005,Событие: Мост Зенан (Средние века)\Сундук: Горы Денадоро
+MSG_EX_ITEMGET_HELMET_006,Начальное снаряжение: <NAME_AYL>\Обмен: Хижина в деревне Иока\Сундук: Логово Рептитов
+MSG_EX_ITEMGET_HELMET_007,Сундук: Логово Тиранно
+MSG_EX_ITEMGET_HELMET_008,Магазины: Алгетти и др.
+MSG_EX_ITEMGET_HELMET_009,Магазин: Каджар\Сундук: Гора Скорби
+MSG_EX_ITEMGET_HELMET_010,Магазин: Выжившая деревня\Сундук: Океанский Дворец и др.
+MSG_EX_ITEMGET_HELMET_011,Событие: Замок Гардии (Настоящее)\Амулет: Королева Зиал (Левая рука)
+MSG_EX_ITEMGET_HELMET_012,Начальное снаряжение: <NAME_MAG>
+MSG_EX_ITEMGET_HELMET_013,Сундук: Пик Смерти
+MSG_EX_ITEMGET_HELMET_014,Сундук: Форт Оззи
+MSG_EX_ITEMGET_HELMET_015,Событие: Лесные руины\Амулет: Древний Лавос (Панцирь)
+MSG_EX_ITEMGET_HELMET_016,Событие: Дом <NAME_LUC>
+MSG_EX_ITEMGET_HELMET_017,Магазин: Святилище Фионы\Сундук: Форт Оззи и др.
+MSG_EX_ITEMGET_HELMET_018,Магазин: Святилище Фионы\Сундук: Затонувшая пустыня и др.
+MSG_EX_ITEMGET_HELMET_019,Магазин: Святилище Фионы\Сундук: Гора Скорби
+MSG_EX_ITEMGET_HELMET_020,Магазин: Святилище Фионы\Сундуки: Чёрный Омен и др.\Амулет: Мега-Мутант (Нижняя часть)
+MSG_EX_ITEMGET_HELMET_021,Амулет: Оззи Великий
+MSG_EX_ITEMGET_HELMET_022,Сундук: Чёрный Омен\Амулет: Древний Лавос (Пасть)
+MSG_EX_ITEMGET_HELMET_023,Сундук: Затерянный Святилище\Амулет: Грязевой зверь
+MSG_EX_ITEMGET_HELMET_024,Сундук: Затерянный Святилище\Амулет: Синий грязевой зверь
+MSG_EX_ITEMGET_HELMET_025,Магазин: Затерянный Святилище\Сундук: Затерянный Святилище
+MSG_EX_ITEMGET_HELMET_026,Магазин: Затерянный Святилище\Сундук: Затерянный Святилище
+MSG_EX_ITEMGET_HELMET_027,Сундук: Вихрь Измерений
+MSG_EX_ITEMGET_HELMET_028,Сундук: Вихрь Измерений
+MSG_EX_ITEMGET_HELMET_029,Заглушка
+MSG_EX_ITEMGET_HELMET_030,Заглушка
+MSG_EX_ITEMGET_HELMET_031,Заглушка
+MSG_EX_ITEMGET_HELMET_032,Заглушка
+MSG_EX_ITEMGET_HELMET_033,Заглушка
+MSG_EX_ITEMGET_HELMET_034,Заглушка
+MSG_EX_ITEMGET_HELMET_035,Заглушка
+MSG_EX_ITEMGET_HELMET_036,Заглушка
+MSG_EX_ITEMGET_HELMET_037,Заглушка
+MSG_EX_ITEMGET_HELMET_038,Заглушка
+MSG_EX_ITEMGET_ACCSESARY_000,
+MSG_EX_ITEMGET_ACCSESARY_001,Начальное снаряжение: <NAME_CRO>
+MSG_EX_ITEMGET_ACCSESARY_002,Начальное снаряжение: <NAME_MAR>
+MSG_EX_ITEMGET_ACCSESARY_003,Начальное снаряжение: <NAME_FRO>\Сундук: Каньон Трюса
+MSG_EX_ITEMGET_ACCSESARY_004,Начальное снаряжение: <NAME_ROB>\Сундук: Собор Маналии
+MSG_EX_ITEMGET_ACCSESARY_005,Сундук: Пещера Хекрана и др.
+MSG_EX_ITEMGET_ACCSESARY_006,Начальное снаряжение: <NAME_MAG>\Событие: Северный мыс
+MSG_EX_ITEMGET_ACCSESARY_007,Сундуки: Пещера Хекрана и др.
+MSG_EX_ITEMGET_ACCSESARY_008,Сундук: Купол Аррис
+MSG_EX_ITEMGET_ACCSESARY_009,Запечатанный сундук: Лес Гардии (Настоящее)
+MSG_EX_ITEMGET_ACCSESARY_010,Сундуки: Пещера Магии и др.
+MSG_EX_ITEMGET_ACCSESARY_011,Сундуки: Пещера Хекрана и др.\Амулет: Гига-Мутант (Верхняя часть)
+MSG_EX_ITEMGET_ACCSESARY_012,Сундук: Горы Денадоро
+MSG_EX_ITEMGET_ACCSESARY_013,Сундук: Купол Аррис\Амулет: Синкрит
+MSG_EX_ITEMGET_ACCSESARY_014,Сундук: Горы Денадоро
+MSG_EX_ITEMGET_ACCSESARY_015,Запечатанный сундук: Купол Транн\Амулет: Флайклопс
+MSG_EX_ITEMGET_ACCSESARY_016,Начальное снаряжение: <NAME_LUC>
+MSG_EX_ITEMGET_ACCSESARY_017,Запечатанный сундук: Купол Транн
+MSG_EX_ITEMGET_ACCSESARY_018,Сундук: Заброшенные стоки
+MSG_EX_ITEMGET_ACCSESARY_019,Сундук: Коготь Гиганта
+MSG_EX_ITEMGET_ACCSESARY_020,Событие: Охотничьи угодья\Амулет: Низбель\Низбель II
+MSG_EX_ITEMGET_ACCSESARY_021,Запечатанный сундук: Купол Бангор
+MSG_EX_ITEMGET_ACCSESARY_022,Событие: Святилище Фионы
+MSG_EX_ITEMGET_ACCSESARY_023,Сундуки: Зона 16 и др.
+MSG_EX_ITEMGET_ACCSESARY_024,Начальное снаряжение: <NAME_AYL>
+MSG_EX_ITEMGET_ACCSESARY_025,Сундуки: Собор Маналии и др.
+MSG_EX_ITEMGET_ACCSESARY_026,Событие: Каджар
+MSG_EX_ITEMGET_ACCSESARY_027,Сундук: Коготь Гиганта
+MSG_EX_ITEMGET_ACCSESARY_028,Событие: Руины Ларубы
+MSG_EX_ITEMGET_ACCSESARY_029,Сундук: Чёрный Омен
+MSG_EX_ITEMGET_ACCSESARY_030,Событие: Горы Денадоро
+MSG_EX_ITEMGET_ACCSESARY_031,Событие: Дом Таты
+MSG_EX_ITEMGET_ACCSESARY_032,Сундук: Затонувшая пустыня\Амулет: Тера-Мутант (Верхняя часть)
+MSG_EX_ITEMGET_ACCSESARY_033,Амулет: Дива-Флея
+MSG_EX_ITEMGET_ACCSESARY_034,Сундук: Чёрный Омен
+MSG_EX_ITEMGET_ACCSESARY_035,Сундук: Чёрный Омен\Амулет: Тера-Мутант (Нижняя часть)
+MSG_EX_ITEMGET_ACCSESARY_036,
+MSG_EX_ITEMGET_ACCSESARY_037,
+MSG_EX_ITEMGET_ACCSESARY_038,Событие: Дом <NAME_LUC>
+MSG_EX_ITEMGET_ACCSESARY_039,Событие: Замок Гардии (Настоящее)
+MSG_EX_ITEMGET_ACCSESARY_040,Событие: Затерянный Святилище
+MSG_EX_ITEMGET_ACCSESARY_041,Событие: Затерянный Святилище
+MSG_EX_ITEMGET_ACCSESARY_042,Событие: Затерянный Святилище
+MSG_EX_ITEMGET_ACCSESARY_043,Событие: Арена Времён
+MSG_EX_ITEMGET_ACCSESARY_044,Событие: Арена Времён
+MSG_EX_ITEMGET_ACCSESARY_045,Событие: Арена Времён
+MSG_EX_ITEMGET_ACCSESARY_046,Событие: Арена Времён
+MSG_EX_ITEMGET_ACCSESARY_047,Событие: Арена Времён
+MSG_EX_ITEMGET_ACCSESARY_048,Событие: Арена Времён
+MSG_EX_ITEMGET_ACCSESARY_049,Заглушка
+MSG_EX_ITEMGET_ACCSESARY_050,Заглушка
+MSG_EX_ITEMGET_ACCSESARY_051,Заглушка
+MSG_EX_ITEMGET_ACCSESARY_052,Заглушка
+MSG_EX_ITEMGET_ACCSESARY_053,Заглушка
+MSG_EX_ITEMGET_ACCSESARY_054,Заглушка
+MSG_EX_ITEMGET_ACCSESARY_055,Заглушка
+MSG_EX_ITEMGET_ACCSESARY_056,Заглушка
+MSG_EX_ITEMGET_ACCSESARY_057,Заглушка
+MSG_EX_ITEMGET_ACCSESARY_058,Заглушка
+MSG_EX_ITEMGET_USEITEM_000,
+MSG_EX_ITEMGET_USEITEM_001,Магазины: Площадь Линэ и др.\Сундуки: Собор Маналии и др.\Выиграно: Аманита и др.
+MSG_EX_ITEMGET_USEITEM_002,Магазины: Купол Транн и др.\Сундуки: Башни Тюрьмы и др.\Выиграно: Бандилло и др.\Амулет: Съедобная лягушка
+MSG_EX_ITEMGET_USEITEM_003,Магазины: Каджар и др.\Сундуки: Логово Рептитов и др.\Амулет: Мутант и др.
+MSG_EX_ITEMGET_USEITEM_004,Магазины: Каджар и др.\Сундуки: Башни Тюрьмы и др.\Выиграно: Тюремщик и др.\Амулет: Дондраго и др.
+MSG_EX_ITEMGET_USEITEM_005,Магазины: Выжившая деревня и др.\Сундуки: Собор Маналии и др.\Выиграно: Колдун и др.\Амулет: Разрушитель руин и др.
+MSG_EX_ITEMGET_USEITEM_006,Магазин: Чёрный Омен\Сундуки: Затонувшая пустыня и др.\Выиграно: Рыцарь-призрак и др.\Амулет: Макабр
+MSG_EX_ITEMGET_USEITEM_007,Магазин: Затерянный Святилище\Сундуки: Замок Гардии (Настоящее) и др.\Выиграно: Звероклык и др.
+MSG_EX_ITEMGET_USEITEM_008,Магазин: Чёрный Омен\Сундук: Северные руины\Выиграно: Сайбот и др.\Амулет: Рыцарь-призрак и др.
+MSG_EX_ITEMGET_USEITEM_009,Магазин: Затерянный Святилище\Сундуки: Замок Гардии (Настоящее) и др.\Выиграно: Якра XIII и др.
+MSG_EX_ITEMGET_USEITEM_010,Магазины: Площадь Линэ и др.\Сундуки: Собор Маналии и др.\Выиграно: Колокольчик и др.
+MSG_EX_ITEMGET_USEITEM_011,Магазины: Площадь Линэ и др.\Сундуки: Собор Маналии и др.\Выиграно: Гадюка и др.\Амулет: Пещерная летучая мышь и др.
+MSG_EX_ITEMGET_USEITEM_012,Магазины: Площадь Линэ и др.\Сундуки: Собор Маналии и др.\Событие: Лес Гардии (Средние века)
+MSG_EX_ITEMGET_USEITEM_013,Событие: Гостиница Дорино\Амулет: Гато и др.
+MSG_EX_ITEMGET_USEITEM_014,Сундуки: Крепость Повелителя Тьмы и др.\Выиграно: Гнусный червь и др.\Амулет: Вулканит и др.
+MSG_EX_ITEMGET_USEITEM_015,Магазин: Затерянный Святилище\Сундуки: Крепость Повелителя Тьмы и др.\Выиграно: Версия 4.0 и др.\Амулет: Наёмник и др.
+MSG_EX_ITEMGET_USEITEM_016,Магазин: Затерянный Святилище\Сундуки: Гора Скорби и др.\Выиграно: Истребитель EX и др.\Амулет: Молот Оган и др.
+MSG_EX_ITEMGET_USEITEM_017,Найдено: Лес Гардии и др.\Амулет: Толстяк и др.
+MSG_EX_ITEMGET_USEITEM_018,Найдено: Резиденция Дорино и др.\Амулет: Азала и др.
+MSG_EX_ITEMGET_USEITEM_019,Найдено: Горы Денадоро и др.\Амулет: Грязевой бес и др.
+MSG_EX_ITEMGET_USEITEM_020,Магазин: Арена Времён
+MSG_EX_ITEMGET_USEITEM_021,Магазин: Арена Времён
+MSG_EX_ITEMGET_USEITEM_022,Магазин: Арена Времён
+MSG_EX_ITEMGET_USEITEM_023,Магазин: Арена Времён
+MSG_EX_ITEMGET_USEITEM_024,Магазин: Арена Времён
+MSG_EX_ITEMGET_USEITEM_025,Магазин: Арена Времён
+MSG_EX_ITEMGET_USEITEM_026,Магазин: Арена Времён
+MSG_EX_ITEMGET_USEITEM_027,Магазин: Арена Времён
+MSG_EX_ITEMGET_USEITEM_028,Событие: Затерянный Святилище
+MSG_EX_ITEMGET_USEITEM_029,Событие: Затерянный Святилище
+MSG_EX_ITEMGET_USEITEM_030,Событие: Затерянный Святилище
+MSG_EX_ITEMGET_USEITEM_031,Событие: Затерянный Святилище
+MSG_EX_ITEMGET_USEITEM_032,Событие: Затерянный Святилище
+MSG_EX_ITEMGET_IMPORTANT_000,
+MSG_EX_ITEMGET_IMPORTANT_001,Выиграно: Рептит и др.
+MSG_EX_ITEMGET_IMPORTANT_002,Выиграно: Бао Бао и др.
+MSG_EX_ITEMGET_IMPORTANT_003,Выиграно: Гребенчатый спринтер и др.
+MSG_EX_ITEMGET_IMPORTANT_004,Выиграно: Золотой орлёнок и др.
+MSG_EX_ITEMGET_IMPORTANT_005,Событие: Купол Аррис
+MSG_EX_ITEMGET_IMPORTANT_006,Событие: Купол Аррис
+MSG_EX_ITEMGET_IMPORTANT_007,Событие: Площадь Линэ
+MSG_EX_ITEMGET_IMPORTANT_008,Событие: Площадь Линэ
+MSG_EX_ITEMGET_IMPORTANT_009,Событие: Замок Гардии (Настоящее)
+MSG_EX_ITEMGET_IMPORTANT_010,Событие: Конец Времён
+MSG_EX_ITEMGET_IMPORTANT_011,Событие: Резиденция Хораса
+MSG_EX_ITEMGET_IMPORTANT_012,Событие: Замок Гардии (Средние века)\Остановка улитки
+MSG_EX_ITEMGET_IMPORTANT_013,Событие: Деревня Иока
+MSG_EX_ITEMGET_IMPORTANT_014,Сундук: Зона 32
+MSG_EX_ITEMGET_IMPORTANT_015,Событие: Храм Солнца
+MSG_EX_ITEMGET_IMPORTANT_016,Событие: Святилище Солнца
+MSG_EX_ITEMGET_IMPORTANT_017,Событие: Алгетти
+MSG_EX_ITEMGET_IMPORTANT_018,Событие: Замок Гардии (Настоящее)
+MSG_EX_ITEMGET_IMPORTANT_019,Событие: Площадь Линэ
+MSG_EX_ITEMGET_IMPORTANT_020,Событие: Таверна Хораса
+MSG_EX_ITEMGET_IMPORTANT_021,Выиграно: Ионное облако
+MSG_EX_ITEMGET_IMPORTANT_022,Выиграно: Доисторическая лягушка
+MSG_EX_ITEMGET_IMPORTANT_023,Выиграно: Доисторическая лягушка
+MSG_EX_ITEMGET_IMPORTANT_024,Выиграно: Ионное облако и др.
+MSG_EX_ITEMGET_IMPORTANT_025,Событие: Затерянный Святилище
+MSG_EX_ITEMGET_IMPORTANT_026,Событие: Затерянный Святилище
+MSG_EX_ITEMGET_IMPORTANT_027,Событие: Затерянный Святилище
+MSG_EX_ITEMGET_IMPORTANT_028,Событие: Затерянный Святилище
+MSG_EX_ITEMGET_IMPORTANT_029,Событие: Затерянный Святилище
+MSG_EX_ITEMGET_IMPORTANT_030,Событие: Затерянный Святилище
+MSG_EX_ITEMGET_IMPORTANT_031,Событие: Затерянный Святилище
+MSG_EX_ITEMGET_IMPORTANT_032,Сундук: Затерянный Святилище
+MSG_EX_ITEMGET_IMPORTANT_033,Событие: Затерянный Святилище
+MSG_EX_ITEMGET_IMPORTANT_034,Событие: Затерянный Святилище
+MSG_EX_ITEMGET_IMPORTANT_035,Сундук: Затерянный Святилище
+MSG_EX_ITEMGET_IMPORTANT_036,Выиграно: Чудо-камень
+MSG_EX_ITEMGET_IMPORTANT_037,Заглушка
+MSG_EX_ITEMGET_IMPORTANT_038,Заглушка
+MSG_EX_ITEMGET_IMPORTANT_039,Заглушка
+MSG_EX_ITEMGET_IMPORTANT_040,Заглушка
+MSG_EX_ITEMGET_IMPORTANT_041,Заглушка
+MSG_EX_ITEMGET_IMPORTANT_042,Заглушка
+MSG_EX_ITEMGET_IMPORTANT_043,Заглушка
+MSG_EX_ITEMGET_IMPORTANT_044,Заглушка

@@ -1,0 +1,26 @@
+MSG_EV_TITLE_01,Ярмарка Тысячелетия
+MSG_EV_TITLE_02,Возвращение Королевы
+MSG_EV_TITLE_03,Исчезнувшая Принцесса
+MSG_EV_TITLE_04,Возвращение Домой
+MSG_EV_TITLE_05,Испытание
+MSG_EV_TITLE_06,За Руинами
+MSG_EV_TITLE_07,Заброшенная Фабрика
+MSG_EV_TITLE_08,Край Времени
+MSG_EV_TITLE_09,Демонические Лики
+MSG_EV_TITLE_10,Появление Героя
+MSG_EV_TITLE_11,Тата и Лягушка
+MSG_EV_TITLE_12,Редкий Красный Камень
+MSG_EV_TITLE_13,Следы! Вперёд!
+MSG_EV_TITLE_14,Меч Масамунэ
+MSG_EV_TITLE_15,Цитадель Повелителя Тьмы
+MSG_EV_TITLE_16,Путь в Прошлое
+MSG_EV_TITLE_17,Неестественный Отбор
+MSG_EV_TITLE_18,Волшебное Королевство
+MSG_EV_TITLE_19,Разрушение Печати
+MSG_EV_TITLE_20,Гуру Скорби
+MSG_EV_TITLE_21,То, Что Ждёт Впереди
+MSG_EV_TITLE_22,Лавос Зовёт
+MSG_EV_TITLE_23,Новый Король
+MSG_EV_TITLE_24,Яйцо Времени
+MSG_EV_TITLE_25,Роковой Час
+MSG_EV_TITLE_26,Конец Сна

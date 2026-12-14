@@ -1,0 +1,42 @@
+MSG_EX_ILLUST_01,Кроно
+MSG_EX_ILLUST_02,Марл
+MSG_EX_ILLUST_03,Лукка
+MSG_EX_ILLUST_04,Робо
+MSG_EX_ILLUST_05,Фрог
+MSG_EX_ILLUST_06,Айла
+MSG_EX_ILLUST_07,Магус
+MSG_EX_ILLUST_08,Лёд и Пламя
+MSG_EX_ILLUST_09,Появление Айлы
+MSG_EX_ILLUST_10,Айла и Дактиль
+MSG_EX_ILLUST_11,Вождь, Пари в Высотах
+MSG_EX_ILLUST_12,Эпоха
+MSG_EX_ILLUST_13,Улыбающаяся Принцесса
+MSG_EX_ILLUST_14,В Пасть Тьмы
+MSG_EX_ILLUST_15,Крылья Времени
+MSG_EX_ILLUST_16,Свадебная Церемония
+MSG_EX_ILLUST_17,Эскиз Кроно
+MSG_EX_ILLUST_18,Эскиз Марл
+MSG_EX_ILLUST_19,Эскиз Лукки
+MSG_EX_ILLUST_20,Эскиз Робо
+MSG_EX_ILLUST_21,Эскиз Фрога
+MSG_EX_ILLUST_22,Эскиз Айлы
+MSG_EX_ILLUST_23,Эскиз Магуса
+MSG_EX_ILLUST_24,Битва в Подземелье
+MSG_EX_ILLUST_25,Комбинированная Атака
+MSG_EX_ILLUST_26,Лицом к Лицу с Повелителем Тьмы
+MSG_EX_ILLUST_27,Наездники на Дактилях
+MSG_EX_ILLUST_28,Эпоха, Вперёд!
+MSG_EX_ILLUST_29,Лесной Лагерь
+MSG_EX_ILLUST_30,Под Звёздным Небом
+MSG_EX_MOVIE_01,Отражения
+MSG_EX_MOVIE_02,То, Что Свершится
+MSG_EX_MOVIE_03,Падение в Немилость
+MSG_EX_MOVIE_04,Робо в Неисправности
+MSG_EX_MOVIE_05,Могучая Айла
+MSG_EX_MOVIE_06,Обнажённый Масамунэ
+MSG_EX_MOVIE_07,Перед Повелителем Тьмы
+MSG_EX_MOVIE_08,Полет Дактилей
+MSG_EX_MOVIE_09,Первый Полёт Эпохи
+MSG_EX_MOVIE_10,Исполнение Пророчества
+MSG_EX_ILLUST_31,Защита Города
+MSG_EX_ILLUST_32,Мой Дом

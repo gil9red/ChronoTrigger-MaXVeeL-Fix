@@ -1,0 +1,101 @@
+MSG_WIRELESS_01,Таблица результатов
+MSG_WIRELESS_02,W
+MSG_WIRELESS_03,L
+MSG_WIRELESS_04,Принять вызов
+MSG_WIRELESS_05,Бросить вызов
+MSG_WIRELESS_06,Просмотреть инвентарь.
+MSG_WIRELESS_07,Ожидание соперника.
+MSG_WIRELESS_08,Соперник найден.
+MSG_WIRELESS_09,Выберите предмет для ставки.
+MSG_WIRELESS_10,Сделать ставку этим предметом?
+MSG_WIRELESS_11,Пожалуйста, подождите...
+MSG_WIRELESS_12,Произошла ошибка связи.
+MSG_WIRELESS_13, получено!
+MSG_WIRELESS_14,<STR> <NAME_MON> повержен.
+MSG_WIRELESS_15,Вернуться в стойла.
+MSG_WIRELESS_16,Принять вызов соперника.
+MSG_WIRELESS_17,Бросить открытый вызов.
+MSG_WIRELESS_18,Просмотреть текущий инвентарь.
+MSG_WIRELESS_19,Чей вызов вы хотите принять?
+MSG_WIRELESS_20,Полученный приз:
+MSG_WIRELESS_21,Потеряно:
+MSG_WIRELESS_22,Арена Времён
+MSG_WIRELESS_23,Победы
+MSG_WIRELESS_24,Здоровье
+MSG_WIRELESS_25,Атака
+MSG_WIRELESS_26,Защита
+MSG_WIRELESS_27,Сила
+MSG_WIRELESS_28,Точность
+MSG_WIRELESS_29,Скорость
+MSG_WIRELESS_30,Магия
+MSG_WIRELESS_31,Уклонение
+MSG_WIRELESS_32,Выносливость
+MSG_WIRELESS_33,Магическая защита
+MSG_WIRELESS_34,Предмет
+MSG_WIRELESS_35,Тренировать монстра
+MSG_WIRELESS_36,Переключить отображение
+MSG_WIRELESS_37,Отпустить монстра
+MSG_WIRELESS_38,Выберите предмет и эпоху для тренировки.
+MSG_WIRELESS_39,Будущее
+MSG_WIRELESS_40,Настоящее
+MSG_WIRELESS_41,Средние века
+MSG_WIRELESS_42,Античность
+MSG_WIRELESS_43,Древняя эпоха
+MSG_WIRELESS_44,Монстр не вернётся после освобождения.\Вы уверены, что хотите отпустить его?
+MSG_WIRELESS_45,Да.
+MSG_WIRELESS_46,Нет.
+MSG_WIRELESS_47,Магазин
+MSG_WIRELESS_48,Купить
+MSG_WIRELESS_49,Продать
+MSG_WIRELESS_50,Экипировать
+MSG_WIRELESS_51,Средства:
+MSG_WIRELESS_52,Цена:
+MSG_WIRELESS_53,Нет доступных товаров.
+MSG_WIRELESS_54,Нечего продавать.
+MSG_WIRELESS_55,Нечего продавать.
+MSG_WIRELESS_56,Нечего продавать.
+MSG_WIRELESS_57,Нечего продавать.
+MSG_WIRELESS_58,G
+MSG_WIRELESS_59,Доверие
+MSG_WIRELESS_60,???
+MSG_WIRELESS_61,Умения:
+MSG_WIRELESS_62,Предмет:
+MSG_WIRELESS_63,Новичок
+MSG_WIRELESS_64,Послушник
+MSG_WIRELESS_65,Ветеран
+MSG_WIRELESS_66,Мастер
+MSG_WIRELESS_67,
+MSG_WIRELESS_68,Отправлен на тренировку.
+MSG_WIRELESS_69,Вернулся с тренировки. Характеристики изменились!
+MSG_WIRELESS_70,Вернулся с тренировки. Изучил новое умение!
+MSG_WIRELESS_71,Вернулся с тренировки. Стихия стала <ICON_FIRE>!
+MSG_WIRELESS_72,Вернулся с тренировки. Стихия стала <ICON_WATER>!
+MSG_WIRELESS_73,Вернулся с тренировки. Стихия стала <ICON_LIGHT>!
+MSG_WIRELESS_74,Вернулся с тренировки. Стихия стала <ICON_SHADOW>!
+MSG_WIRELESS_75,Вернулся с тренировки. Класс изменён!
+MSG_WIRELESS_76,Вернулся с тренировки. Получен <NAME_ITM>!
+MSG_WIRELESS_77,Он победил в последней битве. Кажется довольным.
+MSG_WIRELESS_78,Он проиграл последнюю битву. Кажется подавленным.
+MSG_WIRELESS_79,У вас нет монстра.
+MSG_WIRELESS_80, 
+MSG_WIRELESS_81, →
+MSG_WIRELESS_82,Отправить монстра на тренировку.
+MSG_WIRELESS_83,Переключить отображение характеристик и списка умений.
+MSG_WIRELESS_84,Освободить монстра.
+MSG_WIRELESS_85,Произошла ошибка связи.
+MSG_WIRELESS_86,Подготовка арены к битве.
+MSG_WIRELESS_87,Поздравляем!
+MSG_WIRELESS_88,Удачи в следующий раз!
+MSG_WIRELESS_ITEM_01,Увеличивает максимальное здоровье.
+MSG_WIRELESS_ITEM_02,Обучает огненным умениям и может изменить стихию.
+MSG_WIRELESS_ITEM_03,Обучает водным умениям и может изменить стихию.
+MSG_WIRELESS_ITEM_04,Обучает теневым умениям и может изменить стихию.
+MSG_WIRELESS_ITEM_05,Обучает световым умениям и может изменить стихию.
+MSG_WIRELESS_ITEM_06,Улучшает наступательные способности.
+MSG_WIRELESS_ITEM_07,Улучшает защитные способности.
+MSG_WIRELESS_ITEM_08,Повышает шанс смены класса.
+MSG_WIRELESS_PERIOD_01,Тренировка точности и выносливости.
+MSG_WIRELESS_PERIOD_02,Тренировка максимального здоровья.
+MSG_WIRELESS_PERIOD_03,Тренировка силы.
+MSG_WIRELESS_PERIOD_04,Тренировка умений.
+MSG_WIRELESS_PERIOD_05,Тренировка скорости.

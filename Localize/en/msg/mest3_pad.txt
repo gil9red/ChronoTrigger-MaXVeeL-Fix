@@ -1,0 +1,256 @@
+FLD_MEST3_000,<CT>\Получен <NAME_ITM>!
+FLD_MEST3_001,<CT>\Получен <NAME_ITM>!
+FLD_MEST3_002,<CT>\Деньги восстановлены!
+FLD_MEST3_003,<CT>\Инвентарь группы восстановлен!
+FLD_MEST3_004,<CT>\Снаряжение <NAME_PT1> восстановлено!
+FLD_MEST3_005,<CT>\Снаряжение <NAME_PT2> восстановлено!
+FLD_MEST3_006,<CT>\Снаряжение <NAME_PT3> восстановлено!
+FLD_MEST3_007,Что вы здесь делаете!?
+FLD_MEST3_008,Чёрный дрозд — символ прогресса Зиал.
+FLD_MEST3_009,Не думали, что такая махина может летать, да?
+FLD_MEST3_010,С Чёрным дроздом всё в порядке, надеюсь?
+FLD_MEST3_011,Солдат: Всё исправно, лорд Далтон!
+FLD_MEST3_012,Далтон: Конечно исправно, болван!\Будь иначе, нам всем несдобровать.<PAGE>\Эй!\Что вы тут делаете?
+FLD_MEST3_013,Далтон: Хм? Эта одежда...<PAGE>\Вы должны быть теми, о ком говорил пророк,\кто придёт мешать нам!
+FLD_MEST3_014,Далтон: Пожалуй, я пока понаблюдаю,\как он разыграет свои карты.
+FLD_MEST3_015,Далтон: Хотя вряд ли он раскроет их так просто.\Ха!
+FLD_MEST3_016,<NAME_MAR>: Где мы?
+FLD_MEST3_017,<NAME_LUC>: Что это за место?
+FLD_MEST3_018,<NAME_ROB>: Незнакомые окрестности.
+FLD_MEST3_019,<NAME_FRO>: Где мы?
+FLD_MEST3_020,<NAME_AYL>: Где это?
+FLD_MEST3_021,<NAME_PT3>: !?
+FLD_MEST3_022,<NAME_MAR>: Наше снаряжение пропало!
+FLD_MEST3_023,<NAME_LUC>: Наше снаряжение пропало!
+FLD_MEST3_024,<NAME_ROB>: Наше снаряжение забрали!
+FLD_MEST3_025,<NAME_FRO>: Наше снаряжение! Его забрали!
+FLD_MEST3_026,<NAME_AYL>: Оружие! Доспехи!\Всё пропало!
+FLD_MEST3_027,<NAME_MAR>: И остальные вещи тоже...
+FLD_MEST3_028,<NAME_LUC>: И все остальные вещи тоже!
+FLD_MEST3_029,<NAME_ROB>: Все наши вещи пропали!
+FLD_MEST3_030,<NAME_FRO>: И остальные наши вещи тоже.
+FLD_MEST3_031,<NAME_AYL>: И другие вещи тоже!
+FLD_MEST3_032,<NAME_MAR>: Даже наши деньги...
+FLD_MEST3_033,<NAME_LUC>: Даже наши деньги!
+FLD_MEST3_034,<NAME_ROB>: Наши деньги тоже украли!
+FLD_MEST3_035,<NAME_FRO>: Чёрт возьми!\И деньги тоже!
+FLD_MEST3_036,<NAME_AYL>: Вещи для обмена...\Зовут деньги? И их нет!
+FLD_MEST3_037,<NAME_MAR>: Что нам делать?
+FLD_MEST3_038,<NAME_LUC>: Что же делать...
+FLD_MEST3_039,<NAME_ROB>: Надо найти способ сбежать.
+FLD_MEST3_040,<NAME_FRO>: Что теперь?
+FLD_MEST3_041,<NAME_AYL>: <NAME_AYL> ещё может драться!\Найти оружие!\Бить плохих!
+FLD_MEST3_042,<NAME_MAR>: А-а-а!
+FLD_MEST3_043,<NAME_LUC>: Ого!
+FLD_MEST3_044,<NAME_ROB>: Э-это облака!
+FLD_MEST3_045,<NAME_FRO>: Ах!
+FLD_MEST3_046,<NAME_AYL>: !
+FLD_MEST3_047,<NAME_MAR>: Мы в небе!\Должно быть...
+FLD_MEST3_048,<NAME_LUC>: Облака!?\Значит, мы на...
+FLD_MEST3_049,<NAME_ROB>: Значит, мы на...
+FLD_MEST3_050,<NAME_FRO>: Небо!\Нас взяли на...
+FLD_MEST3_051,<NAME_AYL>: Небо!\Небо!\Это небо!
+FLD_MEST3_052,Чёрный дрозд!?
+FLD_MEST3_053,<NAME_AYL>: !
+FLD_MEST3_054,<NAME_LUC>: !?
+FLD_MEST3_055,<NAME_ROB>: Погодите!
+FLD_MEST3_056,<NAME_FRO>: Хм?
+FLD_MEST3_057,<NAME_AYL>: Ветер дует сюда.
+FLD_MEST3_058,<NAME_LUC>: Здесь вентиляционный канал.
+FLD_MEST3_059,<NAME_ROB>: Похоже, это вентиляция.
+FLD_MEST3_060,<NAME_FRO>: Мы сможем подняться здесь.
+FLD_MEST3_061,Стражник: Хех. Как овец.\Без оружия они ничего не смогут.
+FLD_MEST3_062,<NAME_MAR>: Что делать, <NAME_PT1>?\<S10><S10><C1>Притвориться больным.</C1>\<S10><S10><C2>Придумать план.</C2>
+FLD_MEST3_063,<NAME_LUC>: Что теперь, <NAME_PT1>?\<S10><S10><C1>Притвориться больным.</C1>\<S10><S10><C2>Придумать другой план.</C2>
+FLD_MEST3_064,<NAME_ROB>: Что будем делать, <NAME_PT1>?\<S10><S10><C1>Притвориться больным.</C1>\<S10><S10><C2>Придумать другой план.</C2>
+FLD_MEST3_065,<NAME_FRO>: Что делать, <NAME_PT1>?\<S10><S10><C1>Притвориться больным.</C1>\<S10><S10><C2>Придумать другой план.</C2>
+FLD_MEST3_066,<NAME_AYL>: <NAME_PT1>! Что делать?\<S10><S10><C1>Притвориться больным.</C1>\<S10><S10><C2>Придумать другой план.</C2>
+FLD_MEST3_067,Стражник: Да, конечно!\Не попадусь на это снова.
+FLD_MEST3_068,К-как вы сбежали!?
+FLD_MEST3_069,Что вы здесь делаете!?
+FLD_MEST3_070,Никаких фокусов!
+FLD_MEST3_071,<NAME_PT1> сбегает!\<NAME_PT1> сбегает!
+FLD_MEST3_072,<NAME_LUC>: Ах, точно!\Мы обманем стража.
+FLD_MEST3_073,<NAME_ROB>: Понятно.\Мы застанем его врасплох.
+FLD_MEST3_074,<NAME_FRO>: А, понятно.\Заманить стража и захватить его!
+FLD_MEST3_075,<NAME_AYL>: <NAME_AYL> здоров!<PAGE>\Но если <NAME_PT1> хочет больного, то будет больной.
+FLD_MEST3_076,<NAME_LUC>: У-у-у-ух!\Больно... НЕВЫНОСИМАЯ БОЛЬ!
+FLD_MEST3_077,<NAME_ROB>: Ошибка системы!\Не удаётся прочитать загрузочный сектор!\Прервать, повторить, пропустить?\Помогите!
+FLD_MEST3_078,<NAME_FRO>: Ой-ой-ой!\Мой пупок...\Как больно!
+FLD_MEST3_079,<NAME_AYL>: У-у-у-ух...!\<NAME_AYL>...очень больно!
+FLD_MEST3_080,Стражник: Что случилось!?
+FLD_MEST3_081,<NAME_LUC>: Миссия выполнена!
+FLD_MEST3_082,<NAME_ROB>: Похоже, план сработал.
+FLD_MEST3_083,<NAME_FRO>: Глупец.\У лягушек нет пупков!
+FLD_MEST3_084,<NAME_AYL>: ...<PAGE>\<NAME_AYL> не любит врать.
+FLD_MEST3_085,<NAME_LUC>: Мы можем подглядывать за ними через решётки!
+FLD_MEST3_086,<NAME_ROB>: Мы можем наблюдать за врагом через эти решётки.
+FLD_MEST3_087,<NAME_FRO>: Мы можем шпионить за похитителями отсюда.
+FLD_MEST3_088,<NAME_AYL>: Там можно смотреть вниз!
+FLD_MEST3_089,Голос: Ничтожества!
+FLD_MEST3_090,Далтон: Следите за тем, что делаете!\Это будет мой Королевский Воздушный трон!
+FLD_MEST3_091,Далтон: Весь мир склонится передо мной!
+FLD_MEST3_092,Далтон: Муа-ха-ха-ха-ха!
+FLD_MEST3_093,<NAME_LUC>: О нет!\Он возится с <NAME_SIL>!
+FLD_MEST3_094,<NAME_ROB>: Похоже, они модифицируют <NAME_SIL>.
+FLD_MEST3_095,<NAME_FRO>: Как он смеет трогать наши вещи!
+FLD_MEST3_096,<NAME_AYL>: Они что-то делают с <NAME_SIL>!
+FLD_MEST3_097,<NAME_PT1>: Тссс!
+FLD_MEST3_098,<NAME_LUC>: Погоди! Мы ещё не всё забрали!\<S10><S10><C1>Неважно.</C1>\<S10><S10><C2>Вернуться.</C2>
+FLD_MEST3_099,<NAME_ROB>: Мы оставим остальные вещи?\　　<C1>Неважно.</C1>\　　<C2>Вернуться.</C2>
+FLD_MEST3_100,<NAME_FRO>: Мы ещё не всё забрали. Неужели оставим?\<S10><S10><C1>Неважно.</C1>\<S10><S10><C2>Вернуться.</C2>
+FLD_MEST3_101,<NAME_AYL>: Ещё вещи пропали!\Не нужно?\<S10><S10><C1>Неважно.</C1>\<S10><S10><C2>Вернуться.</C2>
+FLD_MEST3_102,<NAME_MAR>: Ч-что происходит?
+FLD_MEST3_103,<NAME_LUC>: Это... это—!
+FLD_MEST3_104,<NAME_ROB>: Обнаружена мощная магическая энергия!
+FLD_MEST3_105,<NAME_FRO>: Что-то идёт!
+FLD_MEST3_106,<NAME_LUC>: Фух...
+FLD_MEST3_107,<NAME_FRO>: Как утомительно.
+FLD_MEST3_108,<NAME_AYL>: <NAME_AYL> никогда не проигрывает!
+FLD_MEST3_109,Муа-ха-ха...<PAGE>\Наконец-то!\Всё готово!
+FLD_MEST3_110,Далтон: Взгляните на эти прекрасные крылья!\Это трон, достойный короля!\Я назову его...
+FLD_MEST3_111,Далтон: Имперский Аэро-Далтон!<PAGE>\И первые, кто почувствует его мощь, — вы!
+FLD_MEST3_112,Далтон: Имперский Аэро-Далтон, приготовиться к взлёту!
+FLD_MEST3_113,Далтон: Нет, нет, нет и нет!
+FLD_MEST3_114,Далтон: Прекратите музыку!
+FLD_MEST3_115,Далтон: Ха-ха-ха!\Да, вот так!
+FLD_MEST3_116,Далтон: Теперь!
+FLD_MEST3_117,Далтон: Имперский Аэро-Далтон!<PAGE>\Вперёд!
+FLD_MEST3_118,<NAME_PT2>: Смотрите!
+FLD_MEST3_119,<NAME_ROB>: Это было—!
+FLD_MEST3_120,<NAME_FRO>: Э-это было—!
+FLD_MEST3_121,<NAME_PT1>: <NAME_SIL>...
+FLD_MEST3_122,<NAME_AYL>: <NAME_SIL>, небо...
+FLD_MEST3_123,Он может летать!?
+FLD_MEST3_124,Далтон: Его имя не <NAME_SIL>!\Это Имперский Аэро-Далтон!
+FLD_MEST3_125,Далтон: А вы, боюсь, лишний груз!\Ха-ха-ха-ха!
+FLD_MEST3_126,Далтон: Пора развеяться, как ветер!
+FLD_MEST3_127,<NAME_MAR>: А-а-а!
+FLD_MEST3_128,<NAME_LUC>: Ой!
+FLD_MEST3_129,<NAME_ROB>: Опасность! Опасность!
+FLD_MEST3_130,<NAME_FRO>: О нет!
+FLD_MEST3_131,Далтон: Муа-ха-ха!\Извивайтесь, как черви!
+FLD_MEST3_132,<NAME_LUC>: Гррр!
+FLD_MEST3_133,<NAME_ROB>: Мы должны вернуть <NAME_SIL>!
+FLD_MEST3_134,<NAME_FRO>: Проклятие!
+FLD_MEST3_135,<NAME_AYL>: Вперёд, <NAME_SIL>, сейчас!
+FLD_MEST3_136,<NAME_MAR>: Это всё твоя вина!<PAGE>\<NAME_CRO>...<PAGE>\Верни <NAME_CRO>!
+FLD_MEST3_137,<NAME_LUC>: Далтон!
+FLD_MEST3_138,<NAME_ROB>: Бомбы долой!
+FLD_MEST3_139,<NAME_FRO>: Вот тебе урок!
+FLD_MEST3_140,<NAME_AYL>: Грррр!
+FLD_MEST3_141,Далтон: В-вы!
+FLD_MEST3_142,<NAME_MAR>: *вздох* *тяжело дышит*
+FLD_MEST3_143,<NAME_LUC>: С <NAME_SIL> всё в порядке!?
+FLD_MEST3_144,<NAME_ROB>: Задача выполнена!
+FLD_MEST3_145,<NAME_FRO>: Грязный вор!
+FLD_MEST3_146,<NAME_AYL>: <NAME_SIL>, хорошо?
+FLD_MEST3_147,<NAME_LUC>: Важнее другое — как управлять этой штукой?
+FLD_MEST3_148,<NAME_ROB>: Важнее понять, как управлять, пока мы не разбились.
+FLD_MEST3_149,<NAME_AYL>: <NAME_SIL> всё ещё падает.
+FLD_MEST3_150,<NAME_MAR>: Думаешь, справишься!?
+FLD_MEST3_151,<NAME_LUC>: Может, этот рычаг?
+FLD_MEST3_152,<NAME_ROB>: Все эти приборы незнакомы.
+FLD_MEST3_153,<NAME_FRO>: Не на меня смотрите!
+FLD_MEST3_154,<NAME_AYL>: Проснись, <NAME_SIL>!
+FLD_MEST3_155,<NAME_MAR>: <NAME_PT1>!\Попробуй нажать <BTN_WARP>!
+FLD_MEST3_156,<NAME_LUC>: <NAME_PT1>!\Попробуй <BTN_WARP>!
+FLD_MEST3_157,<NAME_ROB>: <NAME_PT1>!\Пожалуйста, нажми <BTN_WARP>!
+FLD_MEST3_158,<NAME_FRO>: <NAME_PT1>!\Разве не <BTN_WARP>?
+FLD_MEST3_159,<NAME_MAR>: О... Попробуй <BTN_CONF>!
+FLD_MEST3_160,<NAME_LUC>: Тогда <BTN_CONF>!\Попробуй <BTN_CONF>!
+FLD_MEST3_161,<NAME_ROB>: Попробуй <BTN_CONF>!
+FLD_MEST3_162,<NAME_FRO>: Ну, а <BTN_CONF>!?
+FLD_MEST3_163,<NAME_LUC>: Фух, кажется, разобралась.
+FLD_MEST3_164,<NAME_ROB>: Надо было подключить к своему процессору.
+FLD_MEST3_165,<NAME_FRO>: Невероятно!\Может, даже стоит его за это поблагодарить!
+FLD_MEST3_166,<NAME_AYL>: <NAME_SIL> счастлива!\<NAME_SIL>... стала птицей!
+FLD_MEST3_167,<NAME_ROB>: Это то, что называют "найти клад в беде".\Хотя мы не планировали, но теперь можем летать!
+FLD_MEST3_168,<NAME_LUC>: А я как раз думала её модернизировать. Ну да ладно.
+FLD_MEST3_169,<NAME_LUC>: !<PAGE>\Наши вещи!
+FLD_MEST3_170,<NAME_ROB>: !<PAGE>\Наше имущество!
+FLD_MEST3_171,<NAME_AYL>: !<PAGE>\Найти вещи <NAME_AYL>!
+FLD_MEST3_172,<NAME_LUC>: Он хотел всё украсть!
+FLD_MEST3_173,<NAME_ROB>: Далтон пытался украсть всё.
+FLD_MEST3_174,<NAME_FRO>: Настоящая собака!
+FLD_MEST3_175,<NAME_LUC>: Наших... наших денег нет!
+FLD_MEST3_176,<NAME_ROB>: Наших денег нет!
+FLD_MEST3_177,<NAME_FRO>: Но что с нашими деньгами?
+FLD_MEST3_178,<NAME_ROB>: Вероятно, они всё ещё в трюме Чёрного дрозда.
+FLD_MEST3_179,<NAME_FRO>: Значит, они на дне вместе с кораблём.
+FLD_MEST3_180,<NAME_AYL>: Хм? Что не так?
+FLD_MEST3_181,<NAME_MAR>: <NAME_CRO>...
+FLD_MEST3_182,<NAME_LUC>: <NAME_MAR>...
+FLD_MEST3_183,<NAME_ROB>: <NAME_SIL> вернулась к нам целой.\Уверен, <NAME_CRO> тоже вернется.
+FLD_MEST3_184,<NAME_FRO>: Бедный глупец...
+FLD_MEST3_185,<NAME_AYL>: <NICK_CRO> сильный!\<NICK_CRO> не умрёт!
+FLD_MEST3_186,<CT>\Пусто!
+FLD_MEST3_187,
+FLD_MEST3_188,
+FLD_MEST3_189,
+FLD_MEST3_190,
+FLD_MEST3_191,
+FLD_MEST3_192,
+FLD_MEST3_193,
+FLD_MEST3_194,
+FLD_MEST3_195,
+FLD_MEST3_196,
+FLD_MEST3_197,
+FLD_MEST3_198,
+FLD_MEST3_199,
+FLD_MEST3_200,
+FLD_MEST3_201,
+FLD_MEST3_202,
+FLD_MEST3_203,
+FLD_MEST3_204,
+FLD_MEST3_205,
+FLD_MEST3_206,
+FLD_MEST3_207,
+FLD_MEST3_208,
+FLD_MEST3_209,
+FLD_MEST3_210,
+FLD_MEST3_211,
+FLD_MEST3_212,
+FLD_MEST3_213,
+FLD_MEST3_214,
+FLD_MEST3_215,
+FLD_MEST3_216,
+FLD_MEST3_217,
+FLD_MEST3_218,
+FLD_MEST3_219,
+FLD_MEST3_220,
+FLD_MEST3_221,
+FLD_MEST3_222,
+FLD_MEST3_223,
+FLD_MEST3_224,
+FLD_MEST3_225,
+FLD_MEST3_226,
+FLD_MEST3_227,
+FLD_MEST3_228,
+FLD_MEST3_229,
+FLD_MEST3_230,
+FLD_MEST3_231,
+FLD_MEST3_232,
+FLD_MEST3_233,
+FLD_MEST3_234,
+FLD_MEST3_235,
+FLD_MEST3_236,
+FLD_MEST3_237,
+FLD_MEST3_238,
+FLD_MEST3_239,
+FLD_MEST3_240,
+FLD_MEST3_241,
+FLD_MEST3_242,
+FLD_MEST3_243,
+FLD_MEST3_244,
+FLD_MEST3_245,
+FLD_MEST3_246,
+FLD_MEST3_247,
+FLD_MEST3_248,
+FLD_MEST3_249,
+FLD_MEST3_250,
+FLD_MEST3_251,
+FLD_MEST3_252,
+FLD_MEST3_253,
+FLD_MEST3_254,
+FLD_MEST3_255,

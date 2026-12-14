@@ -1,0 +1,257 @@
+MSG_EX_ITEM_01,Зелье
+MSG_EX_ITEM_02,Среднее зелье
+MSG_EX_ITEM_03,Большое зелье
+MSG_EX_ITEM_04,Эфир
+MSG_EX_ITEM_05,Средний эфир
+MSG_EX_ITEM_06,Большой эфир
+MSG_EX_ITEM_07,Турбо-эфир
+MSG_EX_ITEM_08,Эликсир
+MSG_EX_ITEM_09,Мегаэликсир
+MSG_EX_ITEM_10,Панацея
+MSG_EX_ITEM_11,Афинская вода
+MSG_EX_ITEM_12,Лазурит
+MSG_EX_ITEM_13,Швабра
+MSG_EX_ITEM_14,Деревянный меч
+MSG_EX_ITEM_15,Бронзовый клинок
+MSG_EX_ITEM_16,Стальной палаш
+MSG_EX_ITEM_17,Серебряный меч
+MSG_EX_ITEM_18,Громовой клинок
+MSG_EX_ITEM_19,Багровый клинок
+MSG_EX_ITEM_20,Бивень мамонта
+MSG_EX_ITEM_21,Рассекатель
+MSG_EX_ITEM_22,Первобытный клинок
+MSG_EX_ITEM_23,Дзанмато
+MSG_EX_ITEM_24,Меч Ваджра
+MSG_EX_ITEM_25,Эмпирейский клинок
+MSG_EX_ITEM_26,Клинок Якши
+MSG_EX_ITEM_27,Ласточка
+MSG_EX_ITEM_28,Онимару
+MSG_EX_ITEM_29,Рассекатель II
+MSG_EX_ITEM_30,Судзаку
+MSG_EX_ITEM_31,Радуга
+MSG_EX_ITEM_32,Бронзовый арбалет
+MSG_EX_ITEM_33,Железный арбалет
+MSG_EX_ITEM_34,Серебряный лук
+MSG_EX_ITEM_35,Лук разбойника
+MSG_EX_ITEM_36,Лук шамана
+MSG_EX_ITEM_37,Лук из Камень Мечты
+MSG_EX_ITEM_38,Лук кометы
+MSG_EX_ITEM_39,Звуковой лук
+MSG_EX_ITEM_40,Поцелуй сирены
+MSG_EX_ITEM_41,Лук валькирии
+MSG_EX_ITEM_42,Пневматика
+MSG_EX_ITEM_43,Пистолет-пулемёт
+MSG_EX_ITEM_44,Карманный бластер
+MSG_EX_ITEM_45,Плазменная пушка
+MSG_EX_ITEM_46,Рубиновый пистолет
+MSG_EX_ITEM_47,Пушка из Камень Мечты
+MSG_EX_ITEM_48,Мегабластер
+MSG_EX_ITEM_49,Ударная волна
+MSG_EX_ITEM_50,Чудо-выстрел
+MSG_EX_ITEM_51,Бронзовый меч
+MSG_EX_ITEM_52,Железный меч
+MSG_EX_ITEM_53,Сияющий клинок
+MSG_EX_ITEM_54,Клинок карателя
+MSG_EX_ITEM_55,Рунный клинок
+MSG_EX_ITEM_56,Убийца демонов
+MSG_EX_ITEM_57,Меч храбреца
+MSG_EX_ITEM_58,Масамунэ
+MSG_EX_ITEM_59,Масамунэ
+MSG_EX_ITEM_60,Оловянная рука
+MSG_EX_ITEM_61,Молотовая рука
+MSG_EX_ITEM_62,Рука миража
+MSG_EX_ITEM_63,Каменная рука
+MSG_EX_ITEM_64,Коготь смерти
+MSG_EX_ITEM_65,Рука магмы
+MSG_EX_ITEM_66,Мегатонная рука
+MSG_EX_ITEM_67,Тяжёлая рука
+MSG_EX_ITEM_68,Рука кайзера
+MSG_EX_ITEM_69,Гигатонная рука
+MSG_EX_ITEM_70,Тератонная рука
+MSG_EX_ITEM_71,Рука кризиса
+MSG_EX_ITEM_72,Коса лунного падения
+MSG_EX_ITEM_73,Коса палача
+MSG_EX_ITEM_74,Гадесский серп
+MSG_EX_ITEM_75,Коса судного дня
+MSG_EX_ITEM_76,Кожаный туник
+MSG_EX_ITEM_77,Стеганый жилет
+MSG_EX_ITEM_78,Бронзовые доспехи
+MSG_EX_ITEM_79,Костюм девы
+MSG_EX_ITEM_80,Железный костюм
+MSG_EX_ITEM_81,Титановый жилет
+MSG_EX_ITEM_82,Жилет Табана
+MSG_EX_ITEM_83,Золотой костюм
+MSG_EX_ITEM_84,Рубиновый жилет
+MSG_EX_ITEM_85,Тёмная броня
+MSG_EX_ITEM_86,Белый жилет
+MSG_EX_ITEM_87,Чёрный жилет
+MSG_EX_ITEM_88,Синий жилет
+MSG_EX_ITEM_89,Красный жилет
+MSG_EX_ITEM_90,Мезозойская броня
+MSG_EX_ITEM_91,Туманная мантия
+MSG_EX_ITEM_92,Светящаяся мантия
+MSG_EX_ITEM_93,Сияющая пластина
+MSG_EX_ITEM_94,Белая пластина
+MSG_EX_ITEM_95,Чёрная пластина
+MSG_EX_ITEM_96,Синяя пластина
+MSG_EX_ITEM_97,Красная пластина
+MSG_EX_ITEM_98,Платиновый жилет
+MSG_EX_ITEM_99,Эонский костюм
+MSG_EX_ITEM_100,Броня ворона
+MSG_EX_ITEM_101,Рубиновая броня
+MSG_EX_ITEM_102,Костюм Табана
+MSG_EX_ITEM_103,Плащ зодиака
+MSG_EX_ITEM_104,Броня новой
+MSG_EX_ITEM_105,Плащ мрака
+MSG_EX_ITEM_106,Броня лунного луча
+MSG_EX_ITEM_107,Призматическое платье
+MSG_EX_ITEM_108,Кожаный шлем
+MSG_EX_ITEM_109,Бронзовый шлем
+MSG_EX_ITEM_110,Железный шлем
+MSG_EX_ITEM_111,Берет из Порре
+MSG_EX_ITEM_112,Золотой шлем
+MSG_EX_ITEM_113,Каменный шлем
+MSG_EX_ITEM_114,Трицератоппер
+MSG_EX_ITEM_115,Шлем Табана
+MSG_EX_ITEM_116,Сияющий шлем
+MSG_EX_ITEM_117,Платиновый шлем
+MSG_EX_ITEM_118,Шлем судного дня
+MSG_EX_ITEM_119,Шлем ясности
+MSG_EX_ITEM_120,Шлем памяти
+MSG_EX_ITEM_121,Шляпа времени
+MSG_EX_ITEM_122,Эонский шлем
+MSG_EX_ITEM_123,Шлем русалки
+MSG_EX_ITEM_124,Радужный шлем
+MSG_EX_ITEM_125,Тёмный шлем
+MSG_EX_ITEM_126,Шлем скорости
+MSG_EX_ITEM_127,Шляпа бдительного
+MSG_EX_ITEM_128,Шлем стража
+MSG_EX_ITEM_129,Призматический шлем
+MSG_EX_ITEM_130,Шлем мрака
+MSG_EX_ITEM_131,Штаны Оззи
+MSG_EX_ITEM_132,Повязка на голову
+MSG_EX_ITEM_133,Лента
+MSG_EX_ITEM_134,Силовая перчатка
+MSG_EX_ITEM_135,Браслет стража
+MSG_EX_ITEM_136,Магический шарф
+MSG_EX_ITEM_137,Амулет Шалы
+MSG_EX_ITEM_138,Кольцо скорости
+MSG_EX_ITEM_139,Кольцо проницательности
+MSG_EX_ITEM_140,Кольцо силы
+MSG_EX_ITEM_141,Магическое кольцо
+MSG_EX_ITEM_142,Кольцо барьера
+MSG_EX_ITEM_143,Серебряная серьга
+MSG_EX_ITEM_144,Золотая серьга
+MSG_EX_ITEM_145,Серебряная заклёпка
+MSG_EX_ITEM_146,Золотая заклёпка
+MSG_EX_ITEM_147,Прицел
+MSG_EX_ITEM_148,Соблазнительный топ
+MSG_EX_ITEM_149,Повязка ярости
+MSG_EX_ITEM_150,Повязка гнева
+MSG_EX_ITEM_151,Третий глаз
+MSG_EX_ITEM_152,Кошелёк работяги
+MSG_EX_ITEM_153,Зелёная мечта
+MSG_EX_ITEM_154,Кольцо берсерка
+MSG_EX_ITEM_155,Силовой шарф
+MSG_EX_ITEM_156,Пояс скорости
+MSG_EX_ITEM_157,Чёрный самоцвет
+MSG_EX_ITEM_158,Синий самоцвет
+MSG_EX_ITEM_159,Серебряный самоцвет
+MSG_EX_ITEM_160,Белый самоцвет
+MSG_EX_ITEM_161,Золотой самоцвет
+MSG_EX_ITEM_162,Значок героя
+MSG_EX_ITEM_163,Кольцо мускулов
+MSG_EX_ITEM_164,Бюстье Флеи
+MSG_EX_ITEM_165,Магический герб
+MSG_EX_ITEM_166,Герб силы
+MSG_EX_ITEM_167,Солнечные очки
+MSG_EX_ITEM_168,Призматические очки
+MSG_EX_ITEM_169,Палатка
+MSG_EX_ITEM_170,Обед
+MSG_EX_ITEM_171,Сфера барьера
+MSG_EX_ITEM_172,Сфера щита
+MSG_EX_ITEM_173,Капсула силы
+MSG_EX_ITEM_174,Магическая капсула
+MSG_EX_ITEM_175,Капсула скорости
+MSG_EX_ITEM_176,Пряная вялентина
+MSG_EX_ITEM_177,Синий жилет ИЛИ Синяя пластина
+MSG_EX_ITEM_178,Красный жилет ИЛИ Красная пластина
+MSG_EX_ITEM_179,Белый жилет ИЛИ Белая пластина
+MSG_EX_ITEM_180,Чёрный жилет ИЛИ Чёрная пластина
+MSG_EX_ITEM_181,3 призматических шлема ИЛИ Призматическое платье
+MSG_EX_ITEM_182,Онимару ИЛИ Судзаку
+MSG_EX_ITEM_183,Поцелуй сирены ИЛИ Лук валькирии
+MSG_EX_ITEM_184,Броня новой ИЛИ Броня лунного луча
+MSG_EX_ITEM_185,Кольцо барьера + Кольцо скорости
+MSG_EX_ITEM_186,5 эфиров
+MSG_EX_ITEM_187,10 средних эфиров
+MSG_EX_ITEM_188,5 больших эфиров
+MSG_EX_ITEM_189,5 средних зелий
+MSG_EX_ITEM_190,10 средних зелий
+MSG_EX_ITEM_191,10 капсул силы
+MSG_EX_ITEM_192,10 магических капсул
+MSG_EX_ITEM_193,10 капсул скорости
+MSG_EX_ITEM_194,10 эликсиров
+MSG_EX_ITEM_195,Канцлер
+MSG_EX_ITEM_196,Ключ Якры
+MSG_EX_ITEM_197,Сломанный клинок
+MSG_EX_ITEM_198,Сломанная рукоять
+MSG_EX_ITEM_199,Рекордер гонок
+MSG_EX_ITEM_200,Снаряжение главного героя
+MSG_EX_ITEM_201,Снаряжение второго героя
+MSG_EX_ITEM_202,Снаряжение третьего героя
+MSG_EX_ITEM_203,Копия капсулы
+MSG_EX_ITEM_204,Лунный камень
+MSG_EX_ITEM_205,Капсула силы + Пряная вялентина
+MSG_EX_ITEM_206,Деньги
+MSG_EX_ITEM_207,Предмет
+MSG_EX_ITEM_208,Бромид наги
+MSG_EX_ITEM_209,Белый самоцвет
+MSG_EX_ITEM_210,Лента Атропос
+MSG_EX_ITEM_211,Семя
+MSG_EX_ITEM_212,5 средних эфиров
+MSG_EX_ITEM_213,10 мегаэликсиров
+MSG_EX_ITEM_214,Ледяной змей
+MSG_EX_ITEM_215,Лук звёздной пыли
+MSG_EX_ITEM_216,Турбовыстрел
+MSG_EX_ITEM_217,Диноклинок
+MSG_EX_ITEM_218,Драконья рука
+MSG_EX_ITEM_219,Коса суда
+MSG_EX_ITEM_220,Искатель снов
+MSG_EX_ITEM_221,Лук Венеры
+MSG_EX_ITEM_222,Заклинательный стрелок
+MSG_EX_ITEM_223,Рука апокалипсиса
+MSG_EX_ITEM_224,Жнец снов
+MSG_EX_ITEM_225,Драконья броня
+MSG_EX_ITEM_226,Платье рептита
+MSG_EX_ITEM_227,Ящерские Доспехи
+MSG_EX_ITEM_228,Королевская пластина
+MSG_EX_ITEM_229,Королевское платье
+MSG_EX_ITEM_230,Эгида стихий
+MSG_EX_ITEM_231,Мантия теневого пера
+MSG_EX_ITEM_232,Голова дракона
+MSG_EX_ITEM_233,Тиара рептита
+MSG_EX_ITEM_234,Корона мастера
+MSG_EX_ITEM_235,Тиара ангела
+MSG_EX_ITEM_236,Герб доблести
+MSG_EX_ITEM_237,Значок чемпиона
+MSG_EX_ITEM_238,Слеза дракона
+MSG_EX_ITEM_239,Золотой песок
+MSG_EX_ITEM_240,Золотой молот
+MSG_EX_ITEM_241,Призма Камень
+MSG_EX_ITEM_242,Святой камень
+MSG_EX_ITEM_243,Метка рептита
+MSG_EX_ITEM_244,Путеводный камень
+MSG_EX_ITEM_245,Божественное дерево
+MSG_EX_ITEM_246,Стальной слиток
+MSG_EX_ITEM_247,Прочные лозы
+MSG_EX_ITEM_248,Сытный обед
+MSG_EX_ITEM_249,2 капсулы каждого типа
+MSG_EX_ITEM_250,5 мегаэликсиров
+MSG_EX_ITEM_251,Ржавый клинок
+MSG_EX_ITEM_252,Осколок люмицита
+MSG_EX_ITEM_253,100 000 G
+MSG_EX_ITEM_254,3 лепестка
+MSG_EX_ITEM_255,3 клыка
+MSG_EX_ITEM_256,3 рога
+MSG_EX_ITEM_257,3 пера
