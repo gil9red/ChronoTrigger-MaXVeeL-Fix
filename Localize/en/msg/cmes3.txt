@@ -55,7 +55,7 @@ FLD_CMES3_053,<NAME_LUC>: А Шала?
 FLD_CMES3_054,<NAME_ROB>: А мисс Шала?
 FLD_CMES3_055,<NAME_FRO>: А девочка Шала?
 FLD_CMES3_056,<NAME_AYL>: Что с Шала?\Где она?
-FLD_CMES3_057,Старейшина: Этого я не знаю.\ее больше никто не видел.
+FLD_CMES3_057,Старейшина: Этого я не знаю.\Её больше никто не видел.
 FLD_CMES3_058,<NAME_LUC>: <NAME_SIL>!\Что с ним?
 FLD_CMES3_059,<NAME_ROB>: <NAME_SIL>!\Он цел?
 FLD_CMES3_060,<NAME_FRO>: <NAME_SIL>!\Какая участь его постигла?
