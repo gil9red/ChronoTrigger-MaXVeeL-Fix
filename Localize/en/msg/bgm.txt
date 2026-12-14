@@ -11,7 +11,7 @@ MSG_EXTRA_BGM_10,Спокойной ночи
 MSG_EXTRA_BGM_11,Тайна леса
 MSG_EXTRA_BGM_12,Битва
 MSG_EXTRA_BGM_13,Замок Гардии — Гордость и слава
-MSG_EXTRA_BGM_14,Что-что!?
+MSG_EXTRA_BGM_14,Что-что?!
 MSG_EXTRA_BGM_15,Собор
 MSG_EXTRA_BGM_16,Молитва путника
 MSG_EXTRA_BGM_17,Свет тишины
