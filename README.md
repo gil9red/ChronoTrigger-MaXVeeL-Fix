@@ -15,7 +15,7 @@
 
 * Установленная PC-версия **Chrono Trigger** (Steam).
 * Предварительно установленный русификатор от **MaXVeeL (v2.5.2)**.
-* Утилита **CTExplore** (v1.4 или новее) для распаковки и запаковки архива `resources.bin`.
+* Утилита [CTExplore](https://www.nexusmods.com/chronotrigger/mods/29?tab=files) (v1.4 или новее) для распаковки и запаковки архива `resources.bin`.
 
 ## Как применить исправления
 
