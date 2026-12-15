@@ -12,7 +12,7 @@ MSG_COLOSSEUM_11,<STR> <NAME_MON> одержал победу!
 MSG_COLOSSEUM_12,<NAME_TEC>!\Промах!
 MSG_COLOSSEUM_13,<STR> <NAME_MON> выбыл из боя.
 MSG_COLOSSEUM_14,Выберите бойца.
-MSG_COLOSSEUM_15,<STR> <NAME_MON> не знает техник огня.
+MSG_COLOSSEUM_15,<STR> <NAME_MON>\не знает техник огня.
 MSG_COLOSSEUM_16,<STR> <NAME_MON>\не знает водных техник.
 MSG_COLOSSEUM_17,<STR> <NAME_MON>\не знает световых техник.
 MSG_COLOSSEUM_18,<STR> <NAME_MON>\не знает теневых техник.
