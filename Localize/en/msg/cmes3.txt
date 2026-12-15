@@ -73,7 +73,7 @@ FLD_CMES3_071,<NAME_AYL>: <NAME_MAR> плакать, делать <NICK_CRO> г�
 FLD_CMES3_072,<NAME_MAR>: ...
 FLD_CMES3_073,Старейшина: Ах, да... Кажется, это ваше.
 FLD_CMES3_074,<NAME_MAR>: Мой кулон...\Я дала его <NAME_CRO> на хранение.
-FLD_CMES3_075,<NAME_LUC>: Кулон <NAME_MAR>...\Тот, что <NAME_CRO> хранил для нее.
+FLD_CMES3_075,<NAME_LUC>: Кулон <NAME_MAR>...\Тот, что <NAME_CRO> хранил для неё.
 FLD_CMES3_076,<NAME_ROB>: Это кулон, который носил <NAME_CRO>.\Он принадлежит <NAME_MAR>, верно?
 FLD_CMES3_077,<NAME_FRO>: Кулон <NAME_CRO>.
 FLD_CMES3_078,<NAME_AYL>: Кулон, который был у <NAME_CRO>!

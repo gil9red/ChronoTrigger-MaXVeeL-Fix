@@ -34,7 +34,7 @@ MSG_EXTRA_BGM_33,Заброшенный завод
 MSG_EXTRA_BGM_34,Битва 2
 MSG_EXTRA_BGM_35,Фанфары 2
 MSG_EXTRA_BGM_36,На краю времени
-MSG_EXTRA_BGM_37,Веселый старина Спекио
+MSG_EXTRA_BGM_37,Весёлый старина Спекио
 MSG_EXTRA_BGM_38,Фанфары 3
 MSG_EXTRA_BGM_39,Крадучись по канализации
 MSG_EXTRA_BGM_40,Битва с боссом 2
