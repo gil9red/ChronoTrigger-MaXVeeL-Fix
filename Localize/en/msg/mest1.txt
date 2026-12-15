@@ -1,5 +1,5 @@
-FLD_MEST1_000,<CT>\Получен <NAME_ITM>!
-FLD_MEST1_001,<CT>\Получен <NAME_ITM>!
+FLD_MEST1_000,<CT>\Получено: <NAME_ITM>!
+FLD_MEST1_001,<CT>\Получено: <NAME_ITM>!
 FLD_MEST1_002,<NAME_FRO>: Это оно.
 FLD_MEST1_003,<NAME_FRO>: Цитадель Повелителя демонов!
 FLD_MEST1_004,<NAME_FRO>: Оззи!

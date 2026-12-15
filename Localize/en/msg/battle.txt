@@ -38,7 +38,7 @@ G
 Получено <NUMBER> опыта.
 Получено <NUMBER> ОТ.
 Найдено <NUMBER> G.
-Получен <NAME_ITM>.
+Получено: <NAME_ITM>.
 Уровень <NAME_CNO> повышен!
 <NAME_CNO> выучил(а) <NAME_TEC>!
 Выучена двойная техника <NAME_TEC>!

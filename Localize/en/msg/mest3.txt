@@ -1,5 +1,5 @@
-FLD_MEST3_000,<CT>\Получен <NAME_ITM>!
-FLD_MEST3_001,<CT>\Получен <NAME_ITM>!
+FLD_MEST3_000,<CT>\Получено: <NAME_ITM>!
+FLD_MEST3_001,<CT>\Получено: <NAME_ITM>!
 FLD_MEST3_002,<CT>\Деньги восстановлены!
 FLD_MEST3_003,<CT>\Инвентарь группы восстановлен!
 FLD_MEST3_004,<CT>\Снаряжение <NAME_PT1> восстановлено!

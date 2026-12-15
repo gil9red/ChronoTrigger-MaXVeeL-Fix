@@ -1,4 +1,4 @@
-FLD_EXMS3_000,<CT>\Получен <NAME_ITM>!
+FLD_EXMS3_000,<CT>\Получено: <NAME_ITM>!
 FLD_EXMS3_001,<NAME_AYL>: Где это?\<NAME_AYL> не нравится это место.
 FLD_EXMS3_002,<NAME_MAR>: Где мы?\Мне не нравится здесь.
 FLD_EXMS3_003,<NAME_FRO>: В какое проклятое место мы попали?

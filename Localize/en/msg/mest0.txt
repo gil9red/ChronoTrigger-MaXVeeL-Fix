@@ -1,5 +1,5 @@
-FLD_MEST0_000,<CT>\Получен <NAME_ITM>!
-FLD_MEST0_001,<CT>\Получен <NAME_ITM>!
+FLD_MEST0_000,<CT>\Получено: <NAME_ITM>!
+FLD_MEST0_001,<CT>\Получено: <NAME_ITM>!
 FLD_MEST0_002,<CT>\Кулон начинает светиться.
 FLD_MEST0_003,<NAME_MAR>: Ой!
 FLD_MEST0_004,<NAME_LUC>: Ой...

@@ -7,7 +7,7 @@ MSG_FONT_06,ー!?/&'.魔王() -´
 MSG_FONT_07,¡¿ÀÁÂÄÇÈÉÊËÌÍÎÏÑÒÓÔÖÙÚÛÜßàáâäçèéêëìíîïñòóôöùúûüŒœ
 MSG_SYSTEM_01,Назад
 MSG_SYSTEM_02,Принять
-MSG_SYSTEM_03,<CT>\Получен <NAME_ITM>!
+MSG_SYSTEM_03,<CT>\Получено: <NAME_ITM>!
 MSG_SYSTEM_04,<CT>\Здесь пусто!
 MSG_SYSTEM_05,<CT>\Получено <NUMBER> G!
 MSG_SYSTEM_06,
