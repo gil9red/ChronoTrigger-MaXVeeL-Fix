@@ -20,7 +20,7 @@ MSG_SFC_ITEM_WEAPON_018,Железный Арбалет
 MSG_SFC_ITEM_WEAPON_019,Серебряный Лук
 MSG_SFC_ITEM_WEAPON_020,Лук Разбойника
 MSG_SFC_ITEM_WEAPON_021,Лук Шамана
-MSG_SFC_ITEM_WEAPON_022,Лук из Камня Грёз
+MSG_SFC_ITEM_WEAPON_022,Лук из Камня Мечты
 MSG_SFC_ITEM_WEAPON_023,Лук Кометы
 MSG_SFC_ITEM_WEAPON_024,Звуковой Лук
 MSG_SFC_ITEM_WEAPON_025,Лук Валькирии
@@ -35,7 +35,7 @@ MSG_SFC_ITEM_WEAPON_033,Карманный Бластер
 MSG_SFC_ITEM_WEAPON_034,Пикомагнум
 MSG_SFC_ITEM_WEAPON_035,Плазменная Пушка
 MSG_SFC_ITEM_WEAPON_036,Рубиновый Пистолет
-MSG_SFC_ITEM_WEAPON_037,Пистолет из Камня Грёз
+MSG_SFC_ITEM_WEAPON_037,Пистолет из Камня Мечты
 MSG_SFC_ITEM_WEAPON_038,Мегабластер
 MSG_SFC_ITEM_WEAPON_039,Ударная Волна
 MSG_SFC_ITEM_WEAPON_040,Чудо-Выстрел
