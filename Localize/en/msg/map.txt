@@ -82,7 +82,7 @@ MSG_FIELD_KODAI_05,Логово грязевых тварей
 MSG_FIELD_KODAI_06,Гора скорби
 MSG_FIELD_KODAI_07,Энхаса
 MSG_FIELD_KODAI_08,Каджар
-MSG_FIELD_KODAI_09,Чёрная птица
+MSG_FIELD_KODAI_09,Чёрная Птица
 MSG_FIELD_KODAI_10,Дворец Зиал
 MSG_FIELD_KODAI_11,Океанский Дворец
 MSG_FIELD_KODAI_12,Выжившая деревня
