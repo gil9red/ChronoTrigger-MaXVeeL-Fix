@@ -206,7 +206,7 @@ MSG_EX_BOSS_45,Дива-Флея
 MSG_EX_BOSS_46,Супер Слэш
 MSG_EX_BOSS_47,Оззи Великий
 MSG_EX_BOSS_48,Атропос XR
-MSG_EX_BOSS_49,Материнский мозг
+MSG_EX_BOSS_49,Материнский Мозг
 MSG_EX_BOSS_50,Дисплей
 MSG_EX_BOSS_51,Сын Солнца
 MSG_EX_BOSS_52,Проминенс
