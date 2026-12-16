@@ -68,7 +68,7 @@ MSG_GAMECLEAR_07,Вернуться к начальному экрану?
 MSG_GAMECLEAR_08,Сохранение данных.
 MSG_GAMECLEAR_09,Сохранение завершено.
 MSG_GAMECLEAR_10,
-MSG_GAMECLEAR_11,Теперь доступен Виртуальный Вихрь!
+MSG_GAMECLEAR_11,Теперь доступен Вихрь Измерений!
 MSG_GAMECLEAR_12,
 MSG_GAMECLEAR_13,
 MSG_GAMECLEAR_14,Получен Искатель Грёз!
