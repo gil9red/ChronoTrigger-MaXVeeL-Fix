@@ -53,9 +53,9 @@ MSG_EXTRA_BGM_52,Дворец Зиал
 MSG_EXTRA_BGM_53,Тема Шалы
 MSG_EXTRA_BGM_54,Запечатанная дверь
 MSG_EXTRA_BGM_55,Океанский Дворец
-MSG_EXTRA_BGM_57,Эпох — Крылья времени
 MSG_EXTRA_BGM_58,Чёрная угроза
 MSG_EXTRA_BGM_56,Кроно и Марл — Далёкое обещание
+MSG_EXTRA_BGM_57,Эпоха — Крылья времени
 MSG_EXTRA_BGM_59,Решимость
 MSG_EXTRA_BGM_60,Мировая революция
 MSG_EXTRA_BGM_61,Финальная битва
