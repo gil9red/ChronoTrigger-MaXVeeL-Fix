@@ -179,7 +179,7 @@ MSG_EX_ITEMGET_HELMET_016,Событие: Дом <NAME_LUC>
 MSG_EX_ITEMGET_HELMET_017,Магазин: Святилище Фионы\Сундук: Форт Оззи и др.
 MSG_EX_ITEMGET_HELMET_018,Магазин: Святилище Фионы\Сундук: Затонувшая пустыня и др.
 MSG_EX_ITEMGET_HELMET_019,Магазин: Святилище Фионы\Сундук: Гора Скорби
-MSG_EX_ITEMGET_HELMET_020,Магазин: Святилище Фионы\Сундуки: Чёрный Омен и др.\Амулет: Мега-Мутант (Нижняя часть)
+MSG_EX_ITEMGET_HELMET_020,Магазин: Святилище Фионы\Сундуки: Чёрный Омен и др.\Амулет: Мега-Мутант (нижняя часть)
 MSG_EX_ITEMGET_HELMET_021,Амулет: Оззи Великий
 MSG_EX_ITEMGET_HELMET_022,Сундук: Чёрный Омен\Амулет: Древний Лавос (Пасть)
 MSG_EX_ITEMGET_HELMET_023,Сундук: Затерянное Святилище\Амулет: Грязевой зверь
@@ -209,7 +209,7 @@ MSG_EX_ITEMGET_ACCSESARY_007,Сундуки: Пещера Хекрана и др
 MSG_EX_ITEMGET_ACCSESARY_008,Сундук: Купол Аррис
 MSG_EX_ITEMGET_ACCSESARY_009,Запечатанный сундук: Лес Гардии (Настоящее)
 MSG_EX_ITEMGET_ACCSESARY_010,Сундуки: Пещера Магии и др.
-MSG_EX_ITEMGET_ACCSESARY_011,Сундуки: Пещера Хекрана и др.\Амулет: Гига-Мутант (Верхняя часть)
+MSG_EX_ITEMGET_ACCSESARY_011,Сундуки: Пещера Хекрана и др.\Амулет: Гига-Мутант (верхняя часть)
 MSG_EX_ITEMGET_ACCSESARY_012,Сундук: Горы Денадоро
 MSG_EX_ITEMGET_ACCSESARY_013,Сундук: Купол Аррис\Амулет: Синкрит
 MSG_EX_ITEMGET_ACCSESARY_014,Сундук: Горы Денадоро
@@ -230,10 +230,10 @@ MSG_EX_ITEMGET_ACCSESARY_028,Событие: Руины Ларубы
 MSG_EX_ITEMGET_ACCSESARY_029,Сундук: Чёрный Омен
 MSG_EX_ITEMGET_ACCSESARY_030,Событие: Горы Денадоро
 MSG_EX_ITEMGET_ACCSESARY_031,Событие: Дом Таты
-MSG_EX_ITEMGET_ACCSESARY_032,Сундук: Затонувшая пустыня\Амулет: Тера-Мутант (Верхняя часть)
+MSG_EX_ITEMGET_ACCSESARY_032,Сундук: Затонувшая пустыня\Амулет: Тера-Мутант (верхняя часть)
 MSG_EX_ITEMGET_ACCSESARY_033,Амулет: Дива-Флея
 MSG_EX_ITEMGET_ACCSESARY_034,Сундук: Чёрный Омен
-MSG_EX_ITEMGET_ACCSESARY_035,Сундук: Чёрный Омен\Амулет: Тера-Мутант (Нижняя часть)
+MSG_EX_ITEMGET_ACCSESARY_035,Сундук: Чёрный Омен\Амулет: Тера-Мутант (нижняя часть)
 MSG_EX_ITEMGET_ACCSESARY_036,
 MSG_EX_ITEMGET_ACCSESARY_037,
 MSG_EX_ITEMGET_ACCSESARY_038,Событие: Дом <NAME_LUC>
