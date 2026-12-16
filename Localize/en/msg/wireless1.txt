@@ -12,7 +12,7 @@ MSG_WIRELESS_11,Пожалуйста, подождите...
 MSG_WIRELESS_12,Произошла ошибка связи.
 MSG_WIRELESS_13, получено!
 MSG_WIRELESS_14,<STR> <NAME_MON> повержен.
-MSG_WIRELESS_15,Вернуться в стойла.
+MSG_WIRELESS_15,Вернуться в загоны.
 MSG_WIRELESS_16,Принять вызов соперника.
 MSG_WIRELESS_17,Бросить открытый вызов.
 MSG_WIRELESS_18,Просмотреть текущий инвентарь.
