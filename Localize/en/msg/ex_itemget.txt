@@ -35,7 +35,7 @@ MSG_EX_ITEMGET_WEAPON_033,Магазины: Купол Транн и др.
 MSG_EX_ITEMGET_WEAPON_034,
 MSG_EX_ITEMGET_WEAPON_035,Магазины: Трюс и др.\Сундук: Заброшенная фабрика
 MSG_EX_ITEMGET_WEAPON_036,Обмен: Хижина в деревне Иока
-MSG_EX_ITEMGET_WEAPON_037,Обмен: Хижина в деревне Иока\Амулет: Иевлит Уивил
+MSG_EX_ITEMGET_WEAPON_037,Обмен: Хижина в деревне Иока\Амулет: Злой Долгоносик
 MSG_EX_ITEMGET_WEAPON_038,Магазин: Алгетти
 MSG_EX_ITEMGET_WEAPON_039,Магазин: Выжившая деревня\Сундук: Океанский Дворец
 MSG_EX_ITEMGET_WEAPON_040,Событие: Дом <NAME_LUC>
