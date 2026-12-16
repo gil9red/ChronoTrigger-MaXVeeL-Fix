@@ -46,7 +46,7 @@ MSG_EXTRA_BGM_45,Цитадель повелителя тьмы
 MSG_EXTRA_BGM_46,Мотивы безумия
 MSG_EXTRA_BGM_47,Магус повержен
 MSG_EXTRA_BGM_48,Поющая гора
-MSG_EXTRA_BGM_49,Логово тираннозавра
+MSG_EXTRA_BGM_49,Логово Тирана
 MSG_EXTRA_BGM_50,Глубины ночи
 MSG_EXTRA_BGM_51,Коридор времени
 MSG_EXTRA_BGM_52,Дворец Зиал

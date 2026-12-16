@@ -71,8 +71,8 @@ MSG_FIELD_GENSHI_06,Гнездо дактилей
 MSG_FIELD_GENSHI_07,Охотничьи Угодья
 MSG_FIELD_GENSHI_08,Лесной лабиринт
 MSG_FIELD_GENSHI_09,Логово рептилий
-MSG_FIELD_GENSHI_10,Логово тираннов
-MSG_FIELD_GENSHI_11,Руины логова тираннов
+MSG_FIELD_GENSHI_10,Логово Тирана
+MSG_FIELD_GENSHI_11,Руины Логова Тирана
 MSG_FIELD_GENSHI_12,Святилище Солнца
 MSG_FIELD_KODAI_01,Маленькая пещера
 MSG_FIELD_KODAI_02,Пещера Терра
