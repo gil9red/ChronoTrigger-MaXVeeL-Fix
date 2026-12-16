@@ -312,7 +312,7 @@ MSG_SFC_ITEM_IMPORTANT_008,Ключ от Врат
 MSG_SFC_ITEM_IMPORTANT_009,Радужный Осколок
 MSG_SFC_ITEM_IMPORTANT_010,Хроно Триггер
 MSG_SFC_ITEM_IMPORTANT_011,Инструменты Плотника
-MSG_SFC_ITEM_IMPORTANT_012,Пряная Вялентина
+MSG_SFC_ITEM_IMPORTANT_012,Пряное Вяленое Мясо
 MSG_SFC_ITEM_IMPORTANT_013,Камень Грёз
 MSG_SFC_ITEM_IMPORTANT_014,Рекордер Гонок
 MSG_SFC_ITEM_IMPORTANT_015,Лунный Камень
