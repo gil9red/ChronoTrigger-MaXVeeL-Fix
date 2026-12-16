@@ -89,7 +89,7 @@ FLD_MEST1_087,<NAME_MAG>: Ах, тот лягушонок из давних дн
 FLD_MEST1_088,<NAME_FRO>: Неплохо. Благодарен тебе.\Эта форма оказалась благословением в маскировке.\Без неё...
 FLD_MEST1_089,<NAME_FRO>: Я никогда бы не обрел то, что имею сейчас!
 FLD_MEST1_090,<NAME_MAG>: Ах, Масамунэ...\Значит, ты пришел за мной.<WAIT>08</WAIT><AUTO_PAGE>\Надеюсь, на этот раз нам никто не помешает.<WAIT>10</WAIT><AUTO_END>
-FLD_MEST1_091,<NAME_MAG>: Вновь завывают горькие черные ветры.<WAIT>08</WAIT><AUTO_PAGE>\Очень хорошо.<WAIT>08</WAIT><AUTO_END>
+FLD_MEST1_091,<NAME_MAG>: Вновь завывают горькие чёрные ветры.<WAIT>08</WAIT><AUTO_PAGE>\Очень хорошо.<WAIT>08</WAIT><AUTO_END>
 FLD_MEST1_092,<NAME_MAG>: Приди, если ищешь смерти!<WAIT>08</WAIT><AUTO_END>
 FLD_MEST1_093,<NAME_MAG>: Ты уже так искусен с Масамунэ?
 FLD_MEST1_094,<NAME_MAR>: Что это?
