@@ -182,7 +182,7 @@ MSG_EX_BOSS_21,Оззи
 MSG_EX_BOSS_22,<NAME_MAG>
 MSG_EX_BOSS_23,Низбель II
 MSG_EX_BOSS_24,Азала
-MSG_EX_BOSS_25,Чёрный тиранн
+MSG_EX_BOSS_25,Чёрный Тиран
 MSG_EX_BOSS_26,Голем
 MSG_EX_BOSS_27,Грязевой бес
 MSG_EX_BOSS_28,Синее грязечудовище
@@ -210,7 +210,7 @@ MSG_EX_BOSS_49,Материнский Мозг
 MSG_EX_BOSS_50,Дисплей
 MSG_EX_BOSS_51,Сын Солнца
 MSG_EX_BOSS_52,Проминенс
-MSG_EX_BOSS_53,Ржавый тиранн
+MSG_EX_BOSS_53,Ржавый Тиран
 MSG_EX_BOSS_54,Якра XIII
 MSG_EX_BOSS_55,Мега-мутант (верхняя часть)
 MSG_EX_BOSS_56,Мега-мутант (нижняя часть)
