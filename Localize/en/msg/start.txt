@@ -71,7 +71,7 @@ MSG_GAMECLEAR_10,
 MSG_GAMECLEAR_11,Теперь доступен Виртуальный Вихрь!
 MSG_GAMECLEAR_12,
 MSG_GAMECLEAR_13,
-MSG_GAMECLEAR_14,Получен Искатель Снов!
+MSG_GAMECLEAR_14,Получен Искатель Грёз!
 MSG_GAMECLEAR_15,
 MSG_GAMECLEAR_16,В меню "Дополнения" добавлена новая опция:
 MSG_GAMECLEAR_17,
