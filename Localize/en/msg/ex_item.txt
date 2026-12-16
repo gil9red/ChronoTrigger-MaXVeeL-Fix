@@ -161,7 +161,7 @@ MSG_EX_ITEM_160,Белый самоцвет
 MSG_EX_ITEM_161,Золотой самоцвет
 MSG_EX_ITEM_162,Значок героя
 MSG_EX_ITEM_163,Кольцо мускулов
-MSG_EX_ITEM_164,Бюстье Флеи
+MSG_EX_ITEM_164,Лиф Флеи
 MSG_EX_ITEM_165,Магический герб
 MSG_EX_ITEM_166,Герб силы
 MSG_EX_ITEM_167,Солнечные очки
