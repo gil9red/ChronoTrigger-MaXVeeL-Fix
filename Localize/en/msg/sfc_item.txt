@@ -1,11 +1,11 @@
 MSG_SFC_ITEM_WEAPON_000,
 MSG_SFC_ITEM_WEAPON_001,Деревянный Меч
 MSG_SFC_ITEM_WEAPON_002,Бронзовый Клинок
-MSG_SFC_ITEM_WEAPON_003,Стальной Сейбер
+MSG_SFC_ITEM_WEAPON_003,Стальной Палаш
 MSG_SFC_ITEM_WEAPON_004,Серебряный Меч
 MSG_SFC_ITEM_WEAPON_005,Багровый Клинок
 MSG_SFC_ITEM_WEAPON_006,Бивень Мамонта
-MSG_SFC_ITEM_WEAPON_007,Тёмный Сейбер
+MSG_SFC_ITEM_WEAPON_007,Тёмный Палаш
 MSG_SFC_ITEM_WEAPON_008,Первобытный Клинок
 MSG_SFC_ITEM_WEAPON_009,Дзанмато
 MSG_SFC_ITEM_WEAPON_010,Меч Ваджра
