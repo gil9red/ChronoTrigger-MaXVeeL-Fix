@@ -38,7 +38,7 @@ MSG_EXTRA_BGM_37,Весёлый старина Спекио
 MSG_EXTRA_BGM_38,Фанфары 3
 MSG_EXTRA_BGM_39,Крадучись по канализации
 MSG_EXTRA_BGM_40,Битва с боссом 2
-MSG_EXTRA_BGM_41,Праисторическая гора
+MSG_EXTRA_BGM_41,Доисторическая гора
 MSG_EXTRA_BGM_42,Тема Айлы
 MSG_EXTRA_BGM_43,Ритмы земли, ветра и неба
 MSG_EXTRA_BGM_44,Гори, бобонга, гори!
