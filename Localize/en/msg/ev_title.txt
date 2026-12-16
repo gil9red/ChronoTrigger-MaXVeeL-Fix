@@ -5,7 +5,7 @@ MSG_EV_TITLE_04,Возвращение Домой
 MSG_EV_TITLE_05,Испытание
 MSG_EV_TITLE_06,За Руинами
 MSG_EV_TITLE_07,Заброшенная Фабрика
-MSG_EV_TITLE_08,Край Времени
+MSG_EV_TITLE_08,Конец Времён
 MSG_EV_TITLE_09,Демонические Лики
 MSG_EV_TITLE_10,Появление Героя
 MSG_EV_TITLE_11,Тата и Лягушка
