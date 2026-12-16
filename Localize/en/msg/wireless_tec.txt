@@ -19,7 +19,7 @@ MSG_WIRELESS_ATACK_18,Укус
 MSG_WIRELESS_ATACK_19,Робо-Удар
 MSG_WIRELESS_ATACK_20,Заряд
 MSG_WIRELESS_ATACK_21,Молот
-MSG_WIRELESS_ATACK_22,Пощечина
+MSG_WIRELESS_ATACK_22,Пощёчина
 MSG_WIRELESS_ATACK_23,Ярость
 MSG_WIRELESS_TECH_L_01,Громовой Взрыв
 MSG_WIRELESS_TECH_L_02,Призыв Молнии
@@ -31,8 +31,8 @@ MSG_WIRELESS_TECH_L_07,Молния Фьендилло
 MSG_WIRELESS_TECH_L_08,Молния Роундилло
 MSG_WIRELESS_TECH_L_09,Кулак Света
 MSG_WIRELESS_TECH_L_10,Громовой Сюрикен
-MSG_WIRELESS_TECH_L_11,Пулемет
-MSG_WIRELESS_TECH_L_12,Молниевое Копье
+MSG_WIRELESS_TECH_L_11,Пулемёт
+MSG_WIRELESS_TECH_L_12,Молниевое Копьё
 MSG_WIRELESS_TECH_L_13,Небесный Дождь
 MSG_WIRELESS_TECH_L_14,Искровая Бомба
 MSG_WIRELESS_TECH_L_15,Священный Заряд
@@ -46,9 +46,9 @@ MSG_WIRELESS_TECH_L_22,Электрические Шипы
 MSG_WIRELESS_TECH_L_23,Молот Тора
 MSG_WIRELESS_TECH_L_24,Молния II
 MSG_WIRELESS_TECH_L_25,Грозовой Шторм
-MSG_WIRELESS_TECH_S_01,Темный Взрыв
+MSG_WIRELESS_TECH_S_01,Тёмный Взрыв
 MSG_WIRELESS_TECH_S_02,Призыв Затмения
-MSG_WIRELESS_TECH_S_03,Темный Удар
+MSG_WIRELESS_TECH_S_03,Тёмный Удар
 MSG_WIRELESS_TECH_S_04,Тень Наги
 MSG_WIRELESS_TECH_S_05,Тень Горгоны
 MSG_WIRELESS_TECH_S_06,Тень Медузы
@@ -57,14 +57,14 @@ MSG_WIRELESS_TECH_S_08,Тьма Роундилло
 MSG_WIRELESS_TECH_S_09,Кулак Тьмы
 MSG_WIRELESS_TECH_S_10,Теневой Сюрикен
 MSG_WIRELESS_TECH_S_11,Шквал Пуль
-MSG_WIRELESS_TECH_S_12,Бездонное Копье
+MSG_WIRELESS_TECH_S_12,Бездонное Копьё
 MSG_WIRELESS_TECH_S_13,Лиловый Дождь
 MSG_WIRELESS_TECH_S_14,Теневая Бомба
 MSG_WIRELESS_TECH_S_15,Инфернальный Заряд
 MSG_WIRELESS_TECH_S_16,Стигийские Шипы
 MSG_WIRELESS_TECH_S_17,Теневой Выстрел
 MSG_WIRELESS_TECH_S_18,Умбра
-MSG_WIRELESS_TECH_S_19,Черный Чакрам
+MSG_WIRELESS_TECH_S_19,Чёрный Чакрам
 MSG_WIRELESS_TECH_S_20,Адский Укус
 MSG_WIRELESS_TECH_S_21,Инфернальный Толчок
 MSG_WIRELESS_TECH_S_22,Теневые Шипы
@@ -82,7 +82,7 @@ MSG_WIRELESS_TECH_F_08,Огонь Роундилло
 MSG_WIRELESS_TECH_F_09,Кулак Пламени
 MSG_WIRELESS_TECH_F_10,Пылающий Сюрикен
 MSG_WIRELESS_TECH_F_11,Напалм
-MSG_WIRELESS_TECH_F_12,Пылающее Копье
+MSG_WIRELESS_TECH_F_12,Пылающее Копьё
 MSG_WIRELESS_TECH_F_13,Лавовый Дождь
 MSG_WIRELESS_TECH_F_14,Горящая Сфера
 MSG_WIRELESS_TECH_F_15,Пылающий Заряд
@@ -99,15 +99,15 @@ MSG_WIRELESS_TECH_F_25,Пожар
 MSG_WIRELESS_TECH_W_01,Водяной Взрыв
 MSG_WIRELESS_TECH_W_02,Призыв Течения
 MSG_WIRELESS_TECH_W_03,Водяной Удар
-MSG_WIRELESS_TECH_W_04,Лед Наги
-MSG_WIRELESS_TECH_W_05,Лед Горгоны
-MSG_WIRELESS_TECH_W_06,Лед Медузы
+MSG_WIRELESS_TECH_W_04,Лёд Наги
+MSG_WIRELESS_TECH_W_05,Лёд Горгоны
+MSG_WIRELESS_TECH_W_06,Лёд Медузы
 MSG_WIRELESS_TECH_W_07,Вода Фьендилло
 MSG_WIRELESS_TECH_W_08,Вода Роундилло
 MSG_WIRELESS_TECH_W_09,Кулак Воды
 MSG_WIRELESS_TECH_W_10,Сюрикен Течения
 MSG_WIRELESS_TECH_W_11,Гидробомба
-MSG_WIRELESS_TECH_W_12,Мокрое Копье
+MSG_WIRELESS_TECH_W_12,Мокрое Копьё
 MSG_WIRELESS_TECH_W_13,Ледяной Дождь
 MSG_WIRELESS_TECH_W_14,Ледяная Граната
 MSG_WIRELESS_TECH_W_15,Потопный Заряд
@@ -115,7 +115,7 @@ MSG_WIRELESS_TECH_W_16,Ледяной Шип
 MSG_WIRELESS_TECH_W_17,Водяной Выстрел
 MSG_WIRELESS_TECH_W_18,Ледяная Сфера
 MSG_WIRELESS_TECH_W_19,Синий Чакрам
-MSG_WIRELESS_TECH_W_20,Соленый Укус
+MSG_WIRELESS_TECH_W_20,Солёный Укус
 MSG_WIRELESS_TECH_W_21,Потопный Толчок
 MSG_WIRELESS_TECH_W_22,Ледяные Шипы
 MSG_WIRELESS_TECH_W_23,Водяной Молот
