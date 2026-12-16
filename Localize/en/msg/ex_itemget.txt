@@ -218,7 +218,7 @@ MSG_EX_ITEMGET_ACCSESARY_016,Начальное снаряжение: <NAME_LUC>
 MSG_EX_ITEMGET_ACCSESARY_017,Запечатанный сундук: Купол Транн
 MSG_EX_ITEMGET_ACCSESARY_018,Сундук: Заброшенные стоки
 MSG_EX_ITEMGET_ACCSESARY_019,Сундук: Коготь Гиганта
-MSG_EX_ITEMGET_ACCSESARY_020,Событие: Охотничьи угодья\Амулет: Низбель\Низбель II
+MSG_EX_ITEMGET_ACCSESARY_020,Событие: Охотничьи Угодья\Амулет: Низбель\Низбель II
 MSG_EX_ITEMGET_ACCSESARY_021,Запечатанный сундук: Купол Бангор
 MSG_EX_ITEMGET_ACCSESARY_022,Событие: Святилище Фионы
 MSG_EX_ITEMGET_ACCSESARY_023,Сундуки: Зона 16 и др.

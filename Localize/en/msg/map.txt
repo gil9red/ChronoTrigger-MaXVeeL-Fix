@@ -68,7 +68,7 @@ MSG_FIELD_GENSHI_03,Хижина Иоки
 MSG_FIELD_GENSHI_04,Место собраний
 MSG_FIELD_GENSHI_05,Руины Ларубы
 MSG_FIELD_GENSHI_06,Гнездо дактилей
-MSG_FIELD_GENSHI_07,Охотничьи угодья
+MSG_FIELD_GENSHI_07,Охотничьи Угодья
 MSG_FIELD_GENSHI_08,Лесной лабиринт
 MSG_FIELD_GENSHI_09,Логово рептилий
 MSG_FIELD_GENSHI_10,Логово тираннов
