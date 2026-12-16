@@ -74,7 +74,7 @@ MSG_EX_ITEM_73,Коса палача
 MSG_EX_ITEM_74,Гадесский серп
 MSG_EX_ITEM_75,Коса судного дня
 MSG_EX_ITEM_76,Кожаный туник
-MSG_EX_ITEM_77,Стеганый жилет
+MSG_EX_ITEM_77,Стёганый жилет
 MSG_EX_ITEM_78,Бронзовые доспехи
 MSG_EX_ITEM_79,Костюм девы
 MSG_EX_ITEM_80,Железный костюм
