@@ -1,7 +1,7 @@
 MSG_EX_ITEMGET_WEAPON_000,
 MSG_EX_ITEMGET_WEAPON_001,Начальное снаряжение: <NAME_CRO>
 MSG_EX_ITEMGET_WEAPON_002,Магазины: Площадь Линэ и др.
-MSG_EX_ITEMGET_WEAPON_003,Магазины: Трюс и др.\Сундук: Собор Маналии
+MSG_EX_ITEMGET_WEAPON_003,Магазины: Трюс и др.\Сундук: Собор Манолии
 MSG_EX_ITEMGET_WEAPON_004,Магазин: Площадь Линэ\Сундуки: Башни Тюрьмы\Зона 16
 MSG_EX_ITEMGET_WEAPON_005,Магазины: Трюс и др.
 MSG_EX_ITEMGET_WEAPON_006,Обмен: Хижина в деревне Иока
