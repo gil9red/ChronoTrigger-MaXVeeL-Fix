@@ -269,8 +269,8 @@ MSG_ITEM_USEITEM_SUB_008,Полностью восстанавливает MP
 MSG_ITEM_USEITEM_SUB_009,Полностью восстанавливает\HP и MP всей группы
 MSG_ITEM_USEITEM_SUB_010,Устраняет статусные\эффекты
 MSG_ITEM_USEITEM_SUB_011,Воскрешает поверженного союзника
-MSG_ITEM_USEITEM_SUB_012,Полностью восстанавливает HP,\MP у точки сохранения
-MSG_ITEM_USEITEM_SUB_013,Восстанавливает HP или MP
+MSG_ITEM_USEITEM_SUB_012,Полностью восстанавливает HP и\MP у точки сохранения
+MSG_ITEM_USEITEM_SUB_013,Восстанавливает HP и MP
 MSG_ITEM_USEITEM_SUB_014,Восстанавливает 200 HP\всей группе
 MSG_ITEM_USEITEM_SUB_015,Накладывает Барьер
 MSG_ITEM_USEITEM_SUB_016,Накладывает Протек
