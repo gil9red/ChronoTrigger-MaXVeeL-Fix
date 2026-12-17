@@ -181,13 +181,13 @@ MSG_ITEM_HELMET_SUB_018,Предотвращает Блокировку
 MSG_ITEM_HELMET_SUB_019,Предотвращает Стоп\и Замедление
 MSG_ITEM_HELMET_SUB_020,Иммунитет к статусам
 MSG_ITEM_HELMET_SUB_021,???
-MSG_ITEM_HELMET_SUB_022,Авто-Хаст
+MSG_ITEM_HELMET_SUB_022,Авто-Ускорение
 MSG_ITEM_HELMET_SUB_023,Уменьшает <ICON_LIGHT> вдвое
 MSG_ITEM_HELMET_SUB_024,Уменьшает <ICON_WATER> вдвое
 MSG_ITEM_HELMET_SUB_025,Сила +5
 MSG_ITEM_HELMET_SUB_026,Магия +5
 MSG_ITEM_HELMET_SUB_027,Увеличение урона\Иммунитет к статусам
-MSG_ITEM_HELMET_SUB_028,Авто-Хаст\Иммунитет к статусам
+MSG_ITEM_HELMET_SUB_028,Авто-Ускорение\Иммунитет к статусам
 MSG_ITEM_HELMET_SUB_029,Заглушка
 MSG_ITEM_HELMET_SUB_030,Заглушка
 MSG_ITEM_HELMET_SUB_031,Заглушка
