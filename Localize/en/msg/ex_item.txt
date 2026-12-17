@@ -4,7 +4,7 @@ MSG_EX_ITEM_03,Большое зелье
 MSG_EX_ITEM_04,Эфир
 MSG_EX_ITEM_05,Средний эфир
 MSG_EX_ITEM_06,Большой эфир
-MSG_EX_ITEM_07,Турбо-эфир
+MSG_EX_ITEM_07,Турбоэфир
 MSG_EX_ITEM_08,Эликсир
 MSG_EX_ITEM_09,Мегаэликсир
 MSG_EX_ITEM_10,Панацея
