@@ -10,4 +10,5 @@ wheels/
 .venv
 
 patch.ctp
+all_localize.txt
 *.log
