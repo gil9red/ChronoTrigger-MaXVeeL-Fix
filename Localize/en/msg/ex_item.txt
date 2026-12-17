@@ -165,7 +165,7 @@ MSG_EX_ITEM_164,Лиф Флеи
 MSG_EX_ITEM_165,Магический герб
 MSG_EX_ITEM_166,Герб силы
 MSG_EX_ITEM_167,Солнечные очки
-MSG_EX_ITEM_168,Призматические очки
+MSG_EX_ITEM_168,Призматические Очки
 MSG_EX_ITEM_169,Палатка
 MSG_EX_ITEM_170,Обед
 MSG_EX_ITEM_171,Сфера барьера
