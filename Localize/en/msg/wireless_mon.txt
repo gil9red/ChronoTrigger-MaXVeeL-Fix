@@ -2,7 +2,7 @@ MSG_WIRELESS_MONSTER_01,Огненный Смидж
 MSG_WIRELESS_MONSTER_02,Водный Смидж
 MSG_WIRELESS_MONSTER_03,Светящийся Смидж
 MSG_WIRELESS_MONSTER_04,Теневой Смидж
-MSG_WIRELESS_MONSTER_05,Жук-Геркулес
+MSG_WIRELESS_MONSTER_05,Жук-геркулес
 MSG_WIRELESS_MONSTER_06,Носорог-долгоносик
 MSG_WIRELESS_MONSTER_07,Святой Рыцарь
 MSG_WIRELESS_MONSTER_08,Королевский Страж
