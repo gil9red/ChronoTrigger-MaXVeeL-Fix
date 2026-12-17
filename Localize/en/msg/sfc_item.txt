@@ -96,7 +96,7 @@ MSG_SFC_ITEM_WEAPON_094,Драконья Рука
 MSG_SFC_ITEM_WEAPON_095,Коса Правосудия
 MSG_SFC_ITEM_WEAPON_096,Искатель Грёз
 MSG_SFC_ITEM_WEAPON_097,Лук Венеры
-MSG_SFC_ITEM_WEAPON_098,Заклинательный Стрелок
+MSG_SFC_ITEM_WEAPON_098,Заклинатель
 MSG_SFC_ITEM_WEAPON_099,Рука Апокалипсиса
 MSG_SFC_ITEM_WEAPON_100,Жнец Грёз
 MSG_SFC_ITEM_WEAPON_101,Макет
