@@ -94,7 +94,7 @@ MSG_WIRELESS_ITEM_05,Обучает световым умениям и може�
 MSG_WIRELESS_ITEM_06,Улучшает наступательные способности.
 MSG_WIRELESS_ITEM_07,Улучшает защитные способности.
 MSG_WIRELESS_ITEM_08,Повышает шанс смены класса.
-MSG_WIRELESS_PERIOD_01,Тренировка точности и выносливости.
+MSG_WIRELESS_PERIOD_01,Тренировка точности и стойкости.
 MSG_WIRELESS_PERIOD_02,Тренировка максимального здоровья.
 MSG_WIRELESS_PERIOD_03,Тренировка силы.
 MSG_WIRELESS_PERIOD_04,Тренировка умений.
