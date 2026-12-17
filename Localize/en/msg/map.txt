@@ -36,7 +36,7 @@ MSG_FIELD_CHUSEI_07,Трактир Дорино
 MSG_FIELD_CHUSEI_08,Вилла Фионы
 MSG_FIELD_CHUSEI_09,Затонувшая пустыня
 MSG_FIELD_CHUSEI_10,Горы Денадоро
-MSG_FIELD_CHUSEI_11,Пещера магии
+MSG_FIELD_CHUSEI_11,Пещера Магии
 MSG_FIELD_CHUSEI_12,Проклятый лес
 MSG_FIELD_CHUSEI_13,Трактир Порре
 MSG_FIELD_CHUSEI_14,Дом Таты
