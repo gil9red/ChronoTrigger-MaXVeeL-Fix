@@ -166,7 +166,7 @@ MSG_SFC_ITEM_HELMET_003,Железный Шлем
 MSG_SFC_ITEM_HELMET_004,Берет Порре
 MSG_SFC_ITEM_HELMET_005,Золотой Шлем
 MSG_SFC_ITEM_HELMET_006,Каменный Шлем
-MSG_SFC_ITEM_HELMET_007,Трицератоппер
+MSG_SFC_ITEM_HELMET_007,Шлем Трицератопса
 MSG_SFC_ITEM_HELMET_008,Сияющий Шлем
 MSG_SFC_ITEM_HELMET_009,Платиновый Шлем
 MSG_SFC_ITEM_HELMET_010,Эонский Шлем
