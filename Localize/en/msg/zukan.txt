@@ -1,7 +1,7 @@
 MSG_ZUKAN_01,Бестиарий
 MSG_ZUKAN_02,ОЗ
 MSG_ZUKAN_03,Защита
-MSG_ZUKAN_04,Магическая защита
+MSG_ZUKAN_04,Маг. защита
 MSG_ZUKAN_05,Опыт
 MSG_ZUKAN_06,ТП
 MSG_ZUKAN_07,G
