@@ -34,7 +34,7 @@ MSG_SFC_ITEM_WEAPON_032,Пистолет-Горошина
 MSG_SFC_ITEM_WEAPON_033,Карманный Бластер
 MSG_SFC_ITEM_WEAPON_034,Пикомагнум
 MSG_SFC_ITEM_WEAPON_035,Плазменная Пушка
-MSG_SFC_ITEM_WEAPON_036,Рубиновый Пистолет
+MSG_SFC_ITEM_WEAPON_036,Рубиновая Пушка
 MSG_SFC_ITEM_WEAPON_037,Пистолет из Камня Мечты
 MSG_SFC_ITEM_WEAPON_038,Мегабластер
 MSG_SFC_ITEM_WEAPON_039,Ударная Волна
