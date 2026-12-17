@@ -29,7 +29,7 @@ MSG_WIRELESS_28,Точность
 MSG_WIRELESS_29,Скорость
 MSG_WIRELESS_30,Магия
 MSG_WIRELESS_31,Уклонение
-MSG_WIRELESS_32,Выносливость
+MSG_WIRELESS_32,Стойкость
 MSG_WIRELESS_33,Магическая защита
 MSG_WIRELESS_34,Предмет
 MSG_WIRELESS_35,Тренировать монстра
