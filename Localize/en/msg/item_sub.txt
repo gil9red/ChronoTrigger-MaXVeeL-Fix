@@ -146,7 +146,7 @@ MSG_ITEM_ARMOR_SUB_033,Сила +10
 MSG_ITEM_ARMOR_SUB_034,Магия +10
 MSG_ITEM_ARMOR_SUB_035,Скорость +3\Сила +3
 MSG_ITEM_ARMOR_SUB_036,Стойкость +10\Маг. защита +10
-MSG_ITEM_ARMOR_SUB_037,Авто-Протек\Авто-Барьер
+MSG_ITEM_ARMOR_SUB_037,Авто-Щит\Авто-Барьер
 MSG_ITEM_ARMOR_SUB_038,Иммунитет к стихиям
 MSG_ITEM_ARMOR_SUB_039,Маг. защита +20\Авто-Барьер
 MSG_ITEM_ARMOR_SUB_040,Заглушка
@@ -174,7 +174,7 @@ MSG_ITEM_HELMET_SUB_011,Маг. защита +9\Иммунитет к стату
 MSG_ITEM_HELMET_SUB_012,
 MSG_ITEM_HELMET_SUB_013,Уменьшает <ICON_SHADOW> вдвое
 MSG_ITEM_HELMET_SUB_014,Иммунитет к статусам
-MSG_ITEM_HELMET_SUB_015,Авто-Протек
+MSG_ITEM_HELMET_SUB_015,Авто-Щит
 MSG_ITEM_HELMET_SUB_016,Маг. защита +10
 MSG_ITEM_HELMET_SUB_017,Предотвращает Контузию
 MSG_ITEM_HELMET_SUB_018,Предотвращает Блокировку
@@ -221,7 +221,7 @@ MSG_ITEM_ACCSESARY_SUB_019,Шанс контратаки: 80%
 MSG_ITEM_ACCSESARY_SUB_020,Удваивает Уклонение
 MSG_ITEM_ACCSESARY_SUB_021,Превращает EXP в G
 MSG_ITEM_ACCSESARY_SUB_022,Авто-Воскрешение\(одноразово)
-MSG_ITEM_ACCSESARY_SUB_023,Авто-Берсерк\Авто-Протек
+MSG_ITEM_ACCSESARY_SUB_023,Авто-Берсерк\Авто-Щит
 MSG_ITEM_ACCSESARY_SUB_024,Сила +4
 MSG_ITEM_ACCSESARY_SUB_025,Скорость +2
 MSG_ITEM_ACCSESARY_SUB_026,Открывает Вечную Тьму
@@ -273,7 +273,7 @@ MSG_ITEM_USEITEM_SUB_012,Полностью восстанавливает HP и
 MSG_ITEM_USEITEM_SUB_013,Восстанавливает HP и MP
 MSG_ITEM_USEITEM_SUB_014,Восстанавливает 200 HP\всей группе
 MSG_ITEM_USEITEM_SUB_015,Накладывает Барьер
-MSG_ITEM_USEITEM_SUB_016,Накладывает Протек
+MSG_ITEM_USEITEM_SUB_016,Накладывает Щит
 MSG_ITEM_USEITEM_SUB_017,Навсегда увеличивает\Силу на 1
 MSG_ITEM_USEITEM_SUB_018,Навсегда увеличивает\Магию на 1
 MSG_ITEM_USEITEM_SUB_019,Навсегда увеличивает\Скорость на 1
