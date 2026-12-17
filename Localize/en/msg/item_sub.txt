@@ -37,7 +37,7 @@ MSG_ITEM_WEAPON_SUB_035,Накладывает Остановку\роботам
 MSG_ITEM_WEAPON_SUB_036,
 MSG_ITEM_WEAPON_SUB_037,
 MSG_ITEM_WEAPON_SUB_038,
-MSG_ITEM_WEAPON_SUB_039,Накладывает Контузию
+MSG_ITEM_WEAPON_SUB_039,Накладывает Смятение
 MSG_ITEM_WEAPON_SUB_040,Случайный урон
 MSG_ITEM_WEAPON_SUB_041,Уменьшает HP врага вдвое
 MSG_ITEM_WEAPON_SUB_042,
@@ -69,7 +69,7 @@ MSG_ITEM_WEAPON_SUB_067,Урон ×2 против\магических суще�
 MSG_ITEM_WEAPON_SUB_068,
 MSG_ITEM_WEAPON_SUB_069,
 MSG_ITEM_WEAPON_SUB_070,
-MSG_ITEM_WEAPON_SUB_071,Накладывает Контузию
+MSG_ITEM_WEAPON_SUB_071,Накладывает Смятение
 MSG_ITEM_WEAPON_SUB_072,9999 урона\при критическом ударе
 MSG_ITEM_WEAPON_SUB_073,
 MSG_ITEM_WEAPON_SUB_074,
@@ -89,7 +89,7 @@ MSG_ITEM_WEAPON_SUB_087,Заглушка
 MSG_ITEM_WEAPON_SUB_088,Заглушка
 MSG_ITEM_WEAPON_SUB_089,Заглушка
 MSG_ITEM_WEAPON_SUB_090,
-MSG_ITEM_WEAPON_SUB_091,Накладывает Контузию
+MSG_ITEM_WEAPON_SUB_091,Накладывает Смятение
 MSG_ITEM_WEAPON_SUB_092,Скорость +3
 MSG_ITEM_WEAPON_SUB_093,Сила +5
 MSG_ITEM_WEAPON_SUB_094,
@@ -176,7 +176,7 @@ MSG_ITEM_HELMET_SUB_013,Уменьшает <ICON_SHADOW> вдвое
 MSG_ITEM_HELMET_SUB_014,Иммунитет к статусам
 MSG_ITEM_HELMET_SUB_015,Авто-Щит
 MSG_ITEM_HELMET_SUB_016,Маг. защита +10
-MSG_ITEM_HELMET_SUB_017,Предотвращает Контузию
+MSG_ITEM_HELMET_SUB_017,Предотвращает Смятение
 MSG_ITEM_HELMET_SUB_018,Предотвращает Блокировку
 MSG_ITEM_HELMET_SUB_019,Предотвращает Стоп\и Замедление
 MSG_ITEM_HELMET_SUB_020,Иммунитет к статусам
