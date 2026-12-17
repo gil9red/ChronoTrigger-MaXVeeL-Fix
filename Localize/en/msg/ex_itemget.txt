@@ -302,7 +302,7 @@ MSG_EX_ITEMGET_IMPORTANT_008,Событие: Площадь Линэ
 MSG_EX_ITEMGET_IMPORTANT_009,Событие: Замок Гардии (Настоящее)
 MSG_EX_ITEMGET_IMPORTANT_010,Событие: Конец Времён
 MSG_EX_ITEMGET_IMPORTANT_011,Событие: Резиденция Хораса
-MSG_EX_ITEMGET_IMPORTANT_012,Событие: Замок Гардии (Средние века)\Остановка улитки
+MSG_EX_ITEMGET_IMPORTANT_012,Событие: Замок Гардии (Средние века)\Остановка Улитки
 MSG_EX_ITEMGET_IMPORTANT_013,Событие: Деревня Иока
 MSG_EX_ITEMGET_IMPORTANT_014,Сундук: Зона 32
 MSG_EX_ITEMGET_IMPORTANT_015,Событие: Храм Солнца
