@@ -128,7 +128,7 @@ MSG_SFC_ITEM_ARMOR_015,Эонский Костюм
 MSG_SFC_ITEM_ARMOR_016,Плащ Зодиака
 MSG_SFC_ITEM_ARMOR_017,Броня Новы
 MSG_SFC_ITEM_ARMOR_018,Призматическое Платье
-MSG_SFC_ITEM_ARMOR_019,Броня Лунного Луча
+MSG_SFC_ITEM_ARMOR_019,Броня Лунного Света
 MSG_SFC_ITEM_ARMOR_020,Рубиновая Броня
 MSG_SFC_ITEM_ARMOR_021,Броня Ворона
 MSG_SFC_ITEM_ARMOR_022,Плащ Мрака
