@@ -34,11 +34,11 @@ MSG_EXTRA_33,Доспехи
 MSG_EXTRA_34,Аксессуары
 MSG_EXTRA_35,Важные
 MSG_EXTRA_36,Эффекты:
-MSG_EXTRA_37,Атака: 
-MSG_EXTRA_38,Защита: 
+MSG_EXTRA_37,Атака:
+MSG_EXTRA_38,Защита:
 MSG_EXTRA_39,Используют:
-MSG_EXTRA_40,Цена: 
-MSG_EXTRA_41,Продажа: 
+MSG_EXTRA_40,Цена:
+MSG_EXTRA_41,Продажа:
 MSG_EXTRA_42, G
 MSG_EXTRA_43,Древняя эпоха
 MSG_EXTRA_44,Античность
