@@ -35,7 +35,7 @@ G
 →
 <NAME_CNO> выучил(а)
 !
-Получено <NUMBER> опыта.
+Получено <NUMBER> EXP.
 Получено <NUMBER> ОТ.
 Найдено <NUMBER> G.
 Получено: <NAME_ITM>.
