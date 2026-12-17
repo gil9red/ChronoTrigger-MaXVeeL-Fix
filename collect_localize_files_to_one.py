@@ -16,6 +16,13 @@ SKIP_FILES: list[str] = [
     "debug_map.txt",
     "endroll1.txt",
     "endroll2.txt",
+    "staf.txt",
+    "system.txt",
+    "opemanual.txt",
+    "cloud_save.txt",
+    "resolution.txt",
+    "sfc_btl.txt",
+    "small.txt",
 ]
 
 PATH_ALL_LOCALIZE: Path = DIR / "all_localize.txt"
