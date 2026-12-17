@@ -22,7 +22,7 @@ MSG_EX_ITEM_21,Рассекатель
 MSG_EX_ITEM_22,Первобытный клинок
 MSG_EX_ITEM_23,Дзанмато
 MSG_EX_ITEM_24,Меч Ваджра
-MSG_EX_ITEM_25,Эмпирейский клинок
+MSG_EX_ITEM_25,Небесный клинок
 MSG_EX_ITEM_26,Клинок Якши
 MSG_EX_ITEM_27,Ласточка
 MSG_EX_ITEM_28,Онимару

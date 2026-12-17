@@ -9,7 +9,7 @@ MSG_SFC_ITEM_WEAPON_007,Тёмный Палаш
 MSG_SFC_ITEM_WEAPON_008,Первобытный Клинок
 MSG_SFC_ITEM_WEAPON_009,Дзанмато
 MSG_SFC_ITEM_WEAPON_010,Меч Ваджра
-MSG_SFC_ITEM_WEAPON_011,Эмпирейский Клинок
+MSG_SFC_ITEM_WEAPON_011,Небесный Клинок
 MSG_SFC_ITEM_WEAPON_012,Клинок Якши
 MSG_SFC_ITEM_WEAPON_013,Онимару
 MSG_SFC_ITEM_WEAPON_014,Судзаку
