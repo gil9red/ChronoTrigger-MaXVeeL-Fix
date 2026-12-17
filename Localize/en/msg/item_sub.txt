@@ -226,7 +226,7 @@ MSG_ITEM_ACCSESARY_SUB_024,Сила +4
 MSG_ITEM_ACCSESARY_SUB_025,Скорость +2
 MSG_ITEM_ACCSESARY_SUB_026,Открывает Вечную Тьму
 MSG_ITEM_ACCSESARY_SUB_027,Открывает Омега-Вспышку
-MSG_ITEM_ACCSESARY_SUB_028,Открывает Вихревой Удар
+MSG_ITEM_ACCSESARY_SUB_028,Открывает Вращающий Удар
 MSG_ITEM_ACCSESARY_SUB_029,Открывает Танец Пойозо
 MSG_ITEM_ACCSESARY_SUB_030,Открывает Мастер Мунэ
 MSG_ITEM_ACCSESARY_SUB_031,Шанс крита Масамунэ ↑
