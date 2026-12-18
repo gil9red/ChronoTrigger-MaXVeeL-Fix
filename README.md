@@ -11,6 +11,12 @@
 * Улучшение читаемости и сокращение слишком длинных строк интерфейса, которые выходят за пределы рамок в меню.
 * Приведение терминов и подсказок в меню к единому стилю.
 
+**Вспомогательные скрипты:**
+* [check_original_vs_fix_lines.py](check_original_vs_fix_lines.py) — сравнивает построчно оригинальный перевод (первый коммит) и последний, выводя данные в [check_original_vs_fix_lines.log](check_original_vs_fix_lines.py.log)
+* [collect_localize_files_to_one.py](collect_localize_files_to_one.py) — собирает файлы локализации (есть исключения) в один файл для удобства проверки моделью ИИ
+* [create_patch_ctp.py](create_patch_ctp.py) — собирает папку [Localize/](Localize/) в zip-архив (расширение `.ctp`) для [CTExplore](https://www.nexusmods.com/chronotrigger/mods/29?tab=files) (v1.4 или новее)
+* [check_seq.py](check_seq.py) — сравнивает последовательности фраз с идентификаторами. Позволило найти ошибки при редактуре
+
 ## Список изменений (Changelog v2026.12.17)
 
 *Всего проверено 18 377 строк в директории `Localize\en\msg`, внесено **1 375 исправление** (7.48% текста).*
