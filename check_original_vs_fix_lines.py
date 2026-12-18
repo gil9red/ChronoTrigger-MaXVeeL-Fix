@@ -10,12 +10,14 @@ import sys
 
 from pathlib import Path
 
-DIR: Path = Path(__file__).parent
+
+CURRENT_FILE: Path = Path(__file__)
+DIR: Path = CURRENT_FILE.parent
 DIR_MSG: Path = DIR / "Localize" / "en" / "msg"
 if not DIR_MSG.exists():
     raise FileNotFoundError(f"Directory '{DIR_MSG}' not found.")
 
-LOG_FILE: Path = Path(__file__).with_suffix(".log")
+LOG_FILE: Path = DIR / f"{CURRENT_FILE.name}.log"
 LOG_FILE.unlink(missing_ok=True)
 
 logging.basicConfig(
@@ -31,7 +33,7 @@ log = logging.getLogger(__name__)
 
 TARGET_DIR: Path = DIR_MSG
 
-first_commit: str = (
+first_commit_hash: str = (
     subprocess.check_output(
         ["git", "log", "--reverse", "--format=%H", "--", TARGET_DIR],
         text=True,
@@ -41,7 +43,7 @@ first_commit: str = (
 )
 
 initial_files: list[str] = subprocess.check_output(
-    ["git", "ls-tree", "-r", "--name-only", first_commit, "--", TARGET_DIR],
+    ["git", "ls-tree", "-r", "--name-only", first_commit_hash, "--", TARGET_DIR],
     text=True,
 ).splitlines()
 
@@ -52,7 +54,7 @@ for filepath in initial_files:
     log.info(f"File: {filepath}")
 
     old_lines: list[str] = subprocess.check_output(
-        ["git", "show", f"{first_commit}:{filepath}"],
+        ["git", "show", f"{first_commit_hash}:{filepath}"],
         text=True,
         encoding="utf-8",
         errors="ignore",

@@ -3773,6 +3773,15 @@ File: Localize/en/msg/wireless2.txt
 15. 'MSG_COLOSSEUM_15,<STR> <NAME_MON> не знает техник огня.'
 15. 'MSG_COLOSSEUM_15,<STR> <NAME_MON>\\не знает техник огня.'
 
+19. 'MSG_COLOSSEUM_19,<NUMBER> урона!<STR> <NAME_MON> ослеплён!'
+19. 'MSG_COLOSSEUM_19,<NUMBER> урона!\\<STR> <NAME_MON> ослеплён!'
+
+20. 'MSG_COLOSSEUM_20,<NUMBER> урона!<STR> <NAME_MON> в замешательстве!'
+20. 'MSG_COLOSSEUM_20,<NUMBER> урона!\\<STR> <NAME_MON> в смятении!'
+
+21. 'MSG_COLOSSEUM_21,<NUMBER> урона!<STR> <NAME_MON> замедлен!'
+21. 'MSG_COLOSSEUM_21,<NUMBER> урона!\\<STR> <NAME_MON> замедлен!'
+
 File: Localize/en/msg/wireless_mon.txt
 1. 'MSG_WIRELESS_MONSTER_01,Огненный Смидж  '
 1. 'MSG_WIRELESS_MONSTER_01,Огненный Смидж'
@@ -4210,6 +4219,6 @@ File: Localize/en/msg/zukan.txt
 6. 'MSG_ZUKAN_06,TP'
 
 
-Всего реплик: 18377
-Отредактировано реплик: 1375
-Процент редактуры: 7.48%
+Всего строк: 18377
+Отредактировано строк: 1378
+Процент редактуры: 7.50%
