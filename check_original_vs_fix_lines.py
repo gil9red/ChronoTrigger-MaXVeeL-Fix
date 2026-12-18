@@ -45,8 +45,8 @@ initial_files: list[str] = subprocess.check_output(
     text=True,
 ).splitlines()
 
-total_replicas: int = 0
-changed_replicas: int = 0
+total_lines: int = 0
+changed_lines: int = 0
 
 for filepath in initial_files:
     log.info(f"File: {filepath}")
@@ -68,13 +68,13 @@ for filepath in initial_files:
         if not old_line.strip() and not new_line.strip():
             continue
 
-        total_replicas += 1
+        total_lines += 1
         if old_line != new_line:
             log.info(f"{num}. {old_line!r}\n{num}. {new_line!r}\n")
-            changed_replicas += 1
+            changed_lines += 1
 
-percent: float = (changed_replicas / total_replicas * 100) if total_replicas else 0
+percent: float = (changed_lines / total_lines * 100) if total_lines else 0
 log.info("")
-log.info(f"Всего реплик: {total_replicas}")
-log.info(f"Отредактировано реплик: {changed_replicas}")
+log.info(f"Всего строк: {total_lines}")
+log.info(f"Отредактировано строк: {changed_lines}")
 log.info(f"Процент редактуры: {percent:.2f}%")

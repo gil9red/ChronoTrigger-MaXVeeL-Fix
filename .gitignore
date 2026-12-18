@@ -12,4 +12,3 @@ wheels/
 .idea/
 patch.ctp
 all_localize.txt
-*.log
