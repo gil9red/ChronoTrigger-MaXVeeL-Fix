@@ -17,7 +17,7 @@ MSG_COLOSSEUM_16,<STR> <NAME_MON>\не знает водных техник.
 MSG_COLOSSEUM_17,<STR> <NAME_MON>\не знает световых техник.
 MSG_COLOSSEUM_18,<STR> <NAME_MON>\не знает теневых техник.
 MSG_COLOSSEUM_19,<NUMBER> урона!<STR> <NAME_MON> ослеплён!
-MSG_COLOSSEUM_20,<NUMBER> урона!<STR> <NAME_MON> в замешательстве!
+MSG_COLOSSEUM_20,<NUMBER> урона!<STR> <NAME_MON> в смятении!
 MSG_COLOSSEUM_21,<NUMBER> урона!<STR> <NAME_MON> замедлен!
 MSG_COLOS_CONSOLE_01,P1
 MSG_COLOS_CONSOLE_02,<S10>P2
