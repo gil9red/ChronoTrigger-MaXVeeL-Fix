@@ -10,7 +10,7 @@ MSG_FIELD_GENDAI_09,Тюремные башни
 MSG_FIELD_GENDAI_10,Мост Зенан
 MSG_FIELD_GENDAI_11,Святилище Фионы
 MSG_FIELD_GENDAI_12,Гостиница Порре
-MSG_FIELD_GENDAI_13,Улитка-остановка
+MSG_FIELD_GENDAI_13,Остановка Улитки
 MSG_FIELD_GENDAI_14,Лесные руины
 MSG_FIELD_GENDAI_15,Гостиница Медины
 MSG_FIELD_GENDAI_16,Площадь Медины
