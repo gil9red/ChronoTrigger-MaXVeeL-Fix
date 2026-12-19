@@ -1,6 +1,6 @@
 MSG_FIELD_GENDAI_01,Дом <NAME_CRO>
 MSG_FIELD_GENDAI_02,Дом <NAME_LUC>
-MSG_FIELD_GENDAI_03,Трактир Трюс
+MSG_FIELD_GENDAI_03,Гостиница Трюс
 MSG_FIELD_GENDAI_04,Площадь Линэ
 MSG_FIELD_GENDAI_05,Паромная контора
 MSG_FIELD_GENDAI_06,Береговой водоворот
@@ -9,14 +9,14 @@ MSG_FIELD_GENDAI_08,Замок Гардии
 MSG_FIELD_GENDAI_09,Тюремные башни
 MSG_FIELD_GENDAI_10,Мост Зенан
 MSG_FIELD_GENDAI_11,Святилище Фионы
-MSG_FIELD_GENDAI_12,Трактир Порре
+MSG_FIELD_GENDAI_12,Гостиница Порре
 MSG_FIELD_GENDAI_13,Улитка-остановка
 MSG_FIELD_GENDAI_14,Лесные руины
-MSG_FIELD_GENDAI_15,Трактир Медины
+MSG_FIELD_GENDAI_15,Гостиница Медины
 MSG_FIELD_GENDAI_16,Площадь Медины
 MSG_FIELD_GENDAI_17,Хижина Мельхиора
 MSG_FIELD_GENDAI_18,Пещера Хекрана
-MSG_FIELD_GENDAI_19,Трактир Хораса
+MSG_FIELD_GENDAI_19,Гостиница Хораса
 MSG_FIELD_GENDAI_20,Северные руины
 MSG_FIELD_GENDAI_21,Могила Героя
 MSG_FIELD_GENDAI_22,Западный мыс
@@ -26,22 +26,22 @@ MSG_FIELD_GENDAI_25,Дом старейшины
 MSG_FIELD_GENDAI_26,Резиденция
 MSG_FIELD_GENDAI_27,Святилище Солнца
 MSG_FIELD_GENDAI_28,Чёрный Омен
-MSG_FIELD_CHUSEI_01,Трактир Трюс
+MSG_FIELD_CHUSEI_01,Гостиница Трюс
 MSG_FIELD_CHUSEI_02,Каньон Трюс
 MSG_FIELD_CHUSEI_03,Лес Гардии
 MSG_FIELD_CHUSEI_04,Замок Гардии
 MSG_FIELD_CHUSEI_05,Собор Манолии
 MSG_FIELD_CHUSEI_06,Мост Зенан
-MSG_FIELD_CHUSEI_07,Трактир Дорино
+MSG_FIELD_CHUSEI_07,Гостиница Дорино
 MSG_FIELD_CHUSEI_08,Вилла Фионы
 MSG_FIELD_CHUSEI_09,Затонувшая пустыня
 MSG_FIELD_CHUSEI_10,Горы Денадоро
 MSG_FIELD_CHUSEI_11,Пещера Магии
 MSG_FIELD_CHUSEI_12,Проклятый лес
-MSG_FIELD_CHUSEI_13,Трактир Порре
+MSG_FIELD_CHUSEI_13,Гостиница Порре
 MSG_FIELD_CHUSEI_14,Дом Таты
 MSG_FIELD_CHUSEI_15,Таверна
-MSG_FIELD_CHUSEI_16,Трактир Хораса
+MSG_FIELD_CHUSEI_16,Гостиница Хораса
 MSG_FIELD_CHUSEI_17,Коготь великана
 MSG_FIELD_CHUSEI_18,Цитадель повелителя демонов
 MSG_FIELD_CHUSEI_19,Форт Оззи
