@@ -43,7 +43,7 @@ MSG_FIELD_CHUSEI_14,Дом Таты
 MSG_FIELD_CHUSEI_15,Таверна
 MSG_FIELD_CHUSEI_16,Гостиница Хораса
 MSG_FIELD_CHUSEI_17,Коготь великана
-MSG_FIELD_CHUSEI_18,Цитадель повелителя демонов
+MSG_FIELD_CHUSEI_18,Цитадель Повелителя демонов
 MSG_FIELD_CHUSEI_19,Форт Оззи
 MSG_FIELD_CHUSEI_20,Святилище Солнца
 MSG_FIELD_CHUSEI_21,Чёрный Омен
