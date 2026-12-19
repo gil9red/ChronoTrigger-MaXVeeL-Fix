@@ -51,7 +51,7 @@ MSG_FIELD_MIRAI_01,Купол Транн
 MSG_FIELD_MIRAI_02,Купол Бангор
 MSG_FIELD_MIRAI_03,Проспект 16
 MSG_FIELD_MIRAI_04,Купол Аррис
-MSG_FIELD_MIRAI_05,Купол Аррис \Подструктура
+MSG_FIELD_MIRAI_05,Подземелье Купола Аррис
 MSG_FIELD_MIRAI_06,Проспект 32
 MSG_FIELD_MIRAI_07,Заброшенная фабрика
 MSG_FIELD_MIRAI_08,Купол Прото
