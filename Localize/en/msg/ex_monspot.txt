@@ -105,9 +105,9 @@ MSG_EX_MONSPOT_104,Древность - Океанский Дворец
 MSG_EX_MONSPOT_105,Древность - Океанский Дворец
 MSG_EX_MONSPOT_106,Древность - Океанский Дворец
 MSG_EX_MONSPOT_107,Древность - Океанский Дворец
-MSG_EX_MONSPOT_108,Древность - Чёрный Дрозд
-MSG_EX_MONSPOT_109,Древность - Чёрный Дрозд
-MSG_EX_MONSPOT_110,Древность - Чёрный Дрозд
+MSG_EX_MONSPOT_108,Древность - Чёрная Птица
+MSG_EX_MONSPOT_109,Древность - Чёрная Птица
+MSG_EX_MONSPOT_110,Древность - Чёрная Птица
 MSG_EX_MONSPOT_111,Чёрный Омен
 MSG_EX_MONSPOT_112,Чёрный Омен
 MSG_EX_MONSPOT_113,Чёрный Омен
@@ -192,8 +192,8 @@ MSG_EX_BOSSSPOT_31,Древность - Гора Скорби
 MSG_EX_BOSSSPOT_32,Древность - Гора Скорби
 MSG_EX_BOSSSPOT_33,Древность - Дворец Зиал
 MSG_EX_BOSSSPOT_34,Древность - Океанский Дворец
-MSG_EX_BOSSSPOT_35,Древность - Чёрный Дрозд
-MSG_EX_BOSSSPOT_36,Древность - Чёрный Дрозд
+MSG_EX_BOSSSPOT_35,Древность - Чёрная Птица
+MSG_EX_BOSSSPOT_36,Древность - Чёрная Птица
 MSG_EX_BOSSSPOT_37,Древность - Северный Мыс
 MSG_EX_BOSSSPOT_38,Будущее - Пик Смерти
 MSG_EX_BOSSSPOT_39,Будущее - Пик Смерти
