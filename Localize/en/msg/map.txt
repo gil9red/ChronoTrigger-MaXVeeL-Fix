@@ -70,7 +70,7 @@ MSG_FIELD_GENSHI_05,Руины Ларубы
 MSG_FIELD_GENSHI_06,Гнездо дактилей
 MSG_FIELD_GENSHI_07,Охотничьи Угодья
 MSG_FIELD_GENSHI_08,Лесной лабиринт
-MSG_FIELD_GENSHI_09,Логово рептилий
+MSG_FIELD_GENSHI_09,Логово рептитов
 MSG_FIELD_GENSHI_10,Логово Тирана
 MSG_FIELD_GENSHI_11,Руины Логова Тирана
 MSG_FIELD_GENSHI_12,Святилище Солнца
