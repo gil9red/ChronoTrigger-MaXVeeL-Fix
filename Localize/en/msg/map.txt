@@ -121,14 +121,14 @@ MSG_FIELD_MENU_26,Рынок Медины
 MSG_FIELD_MENU_27,Дом старейшины Медины
 MSG_FIELD_MENU_28,Деревня
 MSG_FIELD_MENU_29,Лес Тысячелетий
-MSG_FIELD_MENU_30,Великое южное \болото
+MSG_FIELD_MENU_30,Великое южное болото
 MSG_FIELD_MENU_31,Южная поляна
 MSG_FIELD_MENU_32,Извилистый проход
 MSG_FIELD_MENU_33,Бездонная пещера
 MSG_FIELD_MENU_34,Первобытная крепость
 MSG_FIELD_MENU_35,Изумрудная гора
 MSG_FIELD_MENU_36,Великий мост
-MSG_FIELD_MENU_37,Башня \древних
+MSG_FIELD_MENU_37,Башня древних
 MSG_FIELD_MENU_38,Планарная межа
 MSG_FIELD_MENU_39,Страт
 MSG_FIELD_MENU_40,Священные водопады
@@ -141,5 +141,5 @@ MSG_FIELD_MENU_46,Лаборатория \временных исследова�
 MSG_FIELD_MENU_47,Сумеречный грот
 MSG_FIELD_MENU_48,Бездна
 MSG_FIELD_MENU_49,Замок мира снов
-MSG_FIELD_MENU_50,Площадь Линэ \мира снов
-MSG_FIELD_MENU_51,Дом \мира снов
+MSG_FIELD_MENU_50,Площадь Линэ мира снов
+MSG_FIELD_MENU_51,Дом мира снов
