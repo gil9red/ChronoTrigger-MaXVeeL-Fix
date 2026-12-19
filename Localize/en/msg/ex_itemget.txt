@@ -13,7 +13,7 @@ MSG_EX_ITEMGET_WEAPON_011,Магазин: Выжившая деревня\Сун
 MSG_EX_ITEMGET_WEAPON_012,Сундук: Пик Смерти
 MSG_EX_ITEMGET_WEAPON_013,Запечатанный сундук: Северные руины
 MSG_EX_ITEMGET_WEAPON_014,Запечатанный сундук: Северные руины (после улучшения)
-MSG_EX_ITEMGET_WEAPON_015,Сундуки: Заброшенные стоки\Заброшенная фабрика
+MSG_EX_ITEMGET_WEAPON_015,Сундуки: Заброшенная канализация\Заброшенная фабрика
 MSG_EX_ITEMGET_WEAPON_016,Событие: Победа над Слэшем
 MSG_EX_ITEMGET_WEAPON_017,Начальное снаряжение: <NAME_MAR>
 MSG_EX_ITEMGET_WEAPON_018,Магазины: Трюс и др.
@@ -216,7 +216,7 @@ MSG_EX_ITEMGET_ACCSESARY_014,Сундук: Горы Денадоро
 MSG_EX_ITEMGET_ACCSESARY_015,Запечатанный сундук: Купол Транн\Амулет: Флайклопс
 MSG_EX_ITEMGET_ACCSESARY_016,Начальное снаряжение: <NAME_LUC>
 MSG_EX_ITEMGET_ACCSESARY_017,Запечатанный сундук: Купол Транн
-MSG_EX_ITEMGET_ACCSESARY_018,Сундук: Заброшенные стоки
+MSG_EX_ITEMGET_ACCSESARY_018,Сундук: Заброшенная канализация
 MSG_EX_ITEMGET_ACCSESARY_019,Сундук: Коготь Гиганта
 MSG_EX_ITEMGET_ACCSESARY_020,Событие: Охотничьи Угодья\Амулет: Низбель\Низбель II
 MSG_EX_ITEMGET_ACCSESARY_021,Запечатанный сундук: Купол Бангор

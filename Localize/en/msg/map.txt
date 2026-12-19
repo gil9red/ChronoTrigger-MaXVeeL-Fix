@@ -56,7 +56,7 @@ MSG_FIELD_MIRAI_06,Проспект 32
 MSG_FIELD_MIRAI_07,Заброшенная фабрика
 MSG_FIELD_MIRAI_08,Купол Прото
 MSG_FIELD_MIRAI_09,Купол Гено
-MSG_FIELD_MIRAI_10,Канализация
+MSG_FIELD_MIRAI_10,Заброшенная канализация
 MSG_FIELD_MIRAI_11,Купол хранителя
 MSG_FIELD_MIRAI_12,Пик Смерти
 MSG_FIELD_MIRAI_13,Храм Солнца
