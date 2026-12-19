@@ -30,7 +30,7 @@ MSG_EXTRA_BGM_29,Последний день мира
 MSG_EXTRA_BGM_30,Джонни из банды роботов
 MSG_EXTRA_BGM_31,Погоня на байках
 MSG_EXTRA_BGM_32,Тема Робо
-MSG_EXTRA_BGM_33,Заброшенный завод
+MSG_EXTRA_BGM_33,Заброшенная фабрика
 MSG_EXTRA_BGM_34,Битва 2
 MSG_EXTRA_BGM_35,Фанфары 2
 MSG_EXTRA_BGM_36,В Конце Времён
