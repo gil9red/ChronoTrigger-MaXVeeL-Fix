@@ -20,9 +20,9 @@ for localize_file in DIR_MSG.glob("*.txt"):
 
     print(f"Process {localize_file}")
 
-    group_by_seq = defaultdict(list)
+    group_by_seq: dict[str, list[str]] = defaultdict(list)
 
-    text = localize_file.read_text(encoding="utf-8")
+    text: str = localize_file.read_text(encoding="utf-8")
     for line in text.splitlines():
         m = re.search(r"^(\w+)_(\d+),", line)
         if not m:
