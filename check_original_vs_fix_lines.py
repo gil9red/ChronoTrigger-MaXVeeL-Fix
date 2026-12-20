@@ -72,7 +72,7 @@ for filepath in initial_files:
 
         total_lines += 1
         if old_line != new_line:
-            log.info(f"{num}. {old_line!r}\n{num}. {new_line!r}\n")
+            log.info(f"{num}. -'{old_line}'\n{num}. +'{new_line}'\n")
             changed_lines += 1
 
 percent: float = (changed_lines / total_lines * 100) if total_lines else 0
