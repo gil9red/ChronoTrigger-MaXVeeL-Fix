@@ -12,7 +12,7 @@ from pathlib import Path
 
 
 CURRENT_FILE: Path = Path(__file__)
-DIR: Path = CURRENT_FILE.parent
+DIR: Path = CURRENT_FILE.parent.parent
 DIR_MSG: Path = DIR / "Localize" / "en" / "msg"
 if not DIR_MSG.exists():
     raise FileNotFoundError(f"Directory '{DIR_MSG}' not found.")

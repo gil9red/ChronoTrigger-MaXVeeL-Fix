@@ -10,5 +10,5 @@ wheels/
 .venv
 
 .idea/
-patch.ctp
-all_localize.txt
+scripts/patch.ctp
+scripts/all_localize.txt

@@ -12,10 +12,10 @@
 * Приведение терминов и подсказок в меню к единому стилю.
 
 **Вспомогательные скрипты:**
-* [check_original_vs_fix_lines.py](check_original_vs_fix_lines.py) — сравнивает построчно оригинальный перевод (первый коммит) и последний, выводя данные в [check_original_vs_fix_lines.log](check_original_vs_fix_lines.py.log)
-* [collect_localize_files_to_one.py](collect_localize_files_to_one.py) — собирает файлы локализации (есть исключения) в один файл для удобства проверки моделью ИИ
-* [create_patch_ctp.py](create_patch_ctp.py) — собирает папку [Localize/](Localize/) в zip-архив (расширение `.ctp`) для [CTExplore](https://www.nexusmods.com/chronotrigger/mods/29?tab=files) (v1.4 или новее)
-* [check_seq.py](check_seq.py) — сравнивает последовательности фраз с идентификаторами. Позволило найти ошибки при редактуре
+* [check_original_vs_fix_lines.py](scripts/check_original_vs_fix_lines.py) — сравнивает построчно оригинальный перевод (первый коммит) и последний, выводя данные в [check_original_vs_fix_lines.log](scripts/check_original_vs_fix_lines.py.log)
+* [collect_localize_files_to_one.py](scripts/collect_localize_files_to_one.py) — собирает файлы локализации (есть исключения) в один файл для удобства проверки моделью ИИ
+* [create_patch_ctp.py](scripts/create_patch_ctp.py) — собирает папку [Localize/](Localize/) в zip-архив (расширение `.ctp`) для [CTExplore](https://www.nexusmods.com/chronotrigger/mods/29?tab=files) (v1.4 или новее)
+* [check_seq.py](scripts/check_seq.py) — сравнивает последовательности фраз с идентификаторами. Позволило найти ошибки при редактуре
 
 ## Список изменений (Changelog v2026.12.17)
 
@@ -47,7 +47,7 @@
 
 1. Скачайте файлы из этого репозитория (кнопка **Code → Download ZIP** или через `git clone`).
 2. Упакуйте папку `Localize` в обычный ZIP-архив (внутри архива в корне должна находиться папка `Localize`) и переименуйте расширение файла с `.zip` на `.ctp` (например, `ru-fix.ctp`).
-    * Для этого можно использовать скрипт [create_patch_ctp.py](create_patch_ctp.py)
+    * Для этого можно использовать скрипт [create_patch_ctp.py](scripts/create_patch_ctp.py)
 3. Перейдите в папку с установленной игрой и сделайте резервную копию файла `resources.bin`.
 4. Откройте `resources.bin` в программе **CTExplore v1.4**.
 5. В верхнем меню выберите **Patch → Open Patch** и укажите созданный файл `ru-fix.ctp`.

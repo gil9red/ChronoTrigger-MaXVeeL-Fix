@@ -2,7 +2,7 @@ import fnmatch
 import zipfile
 from pathlib import Path
 
-DIR: Path = Path(__file__).parent
+DIR: Path = Path(__file__).parent.parent
 
 TARGET_FOLDER: Path = DIR / "Localize"
 if not TARGET_FOLDER.exists():

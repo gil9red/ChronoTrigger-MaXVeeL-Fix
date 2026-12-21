@@ -6,7 +6,7 @@ __author__ = "ipetrash"
 
 from pathlib import Path
 
-DIR: Path = Path(__file__).parent
+DIR: Path = Path(__file__).parent.parent
 DIR_MSG: Path = DIR / "Localize" / "en" / "msg"
 if not DIR_MSG.exists():
     raise FileNotFoundError(f"Directory '{DIR_MSG}' not found.")
