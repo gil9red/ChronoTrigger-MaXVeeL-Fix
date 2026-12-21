@@ -17,7 +17,7 @@ DIR_MSG: Path = DIR / "Localize" / "en" / "msg"
 if not DIR_MSG.exists():
     raise FileNotFoundError(f"Directory '{DIR_MSG}' not found.")
 
-LOG_FILE: Path = DIR / f"{CURRENT_FILE.name}.log"
+LOG_FILE: Path = CURRENT_FILE.parent / f"{CURRENT_FILE.name}.log"
 LOG_FILE.unlink(missing_ok=True)
 
 logging.basicConfig(
