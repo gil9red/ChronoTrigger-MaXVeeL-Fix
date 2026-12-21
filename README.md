@@ -12,6 +12,8 @@
 * Приведение терминов и подсказок в меню к единому стилю.
 
 **Вспомогательные скрипты:**
+* [AutoHotkey/1. CTExplore-create-patch-and-apply.ahk](scripts/AutoHotkey/1.%20CTExplore-create-patch-and-apply.ahk) - автоматизация в `CTExplore` для применения патча 
+* [AutoHotkey/2. CTExplore-copy-resources-and-run-game.ahk](scripts/AutoHotkey/2.%20CTExplore-copy-resources-and-run-game.ahk) - автоматизация для переноса `resources.bin` в папку игры и запуск игры
 * [check_original_vs_fix_lines.py](scripts/check_original_vs_fix_lines.py) — сравнивает построчно оригинальный перевод (первый коммит) и последний, выводя данные в [check_original_vs_fix_lines.log](scripts/check_original_vs_fix_lines.py.log)
 * [collect_localize_files_to_one.py](scripts/collect_localize_files_to_one.py) — собирает файлы локализации (есть исключения) в один файл для удобства проверки моделью ИИ
 * [create_patch_ctp.py](scripts/create_patch_ctp.py) — собирает папку [Localize/](Localize/) в zip-архив (расширение `.ctp`) для [CTExplore](https://www.nexusmods.com/chronotrigger/mods/29?tab=files) (v1.4 или новее)
