@@ -134,11 +134,11 @@ MSG_EX_ITEMGET_ARMOR_021,Начальное снаряжение: <NAME_MAG>
 MSG_EX_ITEMGET_ARMOR_022,Сундук: Форт Оззи
 MSG_EX_ITEMGET_ARMOR_023,Запечатанный сундук: Резиденция Мэра (после улучшения)\Амулет: Якра XIII
 MSG_EX_ITEMGET_ARMOR_024,Запечатанный сундук: Резиденция Мэра (после улучшения)\Амулет: Сын Солнца
-MSG_EX_ITEMGET_ARMOR_025,Запечатанный сундук: Гостиница Трюса (после улучшения)\Амулет: Материнский Мозг
+MSG_EX_ITEMGET_ARMOR_025,Запечатанный сундук: Гостиница Трюс (после улучшения)\Амулет: Материнский Мозг
 MSG_EX_ITEMGET_ARMOR_026,Запечатанный сундук: Замок Гардии (Настоящее, после улучшения)\Амулет: Ржавый Тиран
 MSG_EX_ITEMGET_ARMOR_027,Запечатанные сундуки: Дом Старейшины Порре\Резиденция Мэра
 MSG_EX_ITEMGET_ARMOR_028,Запечатанные сундуки: Дом Старейшины Порре\Резиденция Мэра
-MSG_EX_ITEMGET_ARMOR_029,Запечатанный сундук: Гостиница Трюса
+MSG_EX_ITEMGET_ARMOR_029,Запечатанный сундук: Гостиница Трюс
 MSG_EX_ITEMGET_ARMOR_030,Запечатанный сундук: Замок Гардии
 MSG_EX_ITEMGET_ARMOR_031,Событие: Дом <NAME_LUC>
 MSG_EX_ITEMGET_ARMOR_032,Событие: Дом <NAME_LUC>
@@ -201,7 +201,7 @@ MSG_EX_ITEMGET_HELMET_038,Заглушка
 MSG_EX_ITEMGET_ACCSESARY_000,
 MSG_EX_ITEMGET_ACCSESARY_001,Начальное снаряжение: <NAME_CRO>
 MSG_EX_ITEMGET_ACCSESARY_002,Начальное снаряжение: <NAME_MAR>
-MSG_EX_ITEMGET_ACCSESARY_003,Начальное снаряжение: <NAME_FRO>\Сундук: Каньон Трюса
+MSG_EX_ITEMGET_ACCSESARY_003,Начальное снаряжение: <NAME_FRO>\Сундук: Каньон Трюс
 MSG_EX_ITEMGET_ACCSESARY_004,Начальное снаряжение: <NAME_ROB>\Сундук: Собор Манолии
 MSG_EX_ITEMGET_ACCSESARY_005,Сундук: Пещера Хекрана и др.
 MSG_EX_ITEMGET_ACCSESARY_006,Начальное снаряжение: <NAME_MAG>\Событие: Северный мыс
