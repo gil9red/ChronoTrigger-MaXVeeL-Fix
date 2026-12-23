@@ -93,6 +93,63 @@ SKIP_MSG_ID: list[str] = [
     "FLD_MESI0_073",
     "FLD_MESI0_024",
     "FLD_MESI0_016",
+    "FLD_MESI0_022",
+    "FLD_MESI0_023",
+    "FLD_KMES2_148",
+    "FLD_KMES2_144",
+    "FLD_KMES2_145",
+    "FLD_KMES2_146",
+    "FLD_KMES2_126",
+    "FLD_KMES2_117",
+    "FLD_KMES2_104",
+    "FLD_KMES2_111",
+    "FLD_KMES2_112",
+    "FLD_KMES2_096",
+    "FLD_KMES2_100",
+    "FLD_KMES2_066",
+    "FLD_KMES2_071",
+    "FLD_KMES2_022",
+    "FLD_KMES2_047",
+    "FLD_KMES2_060",
+    "FLD_KMES1_126",
+    "FLD_KMES2_042",
+    "FLD_KMES1_004",
+    "FLD_KMES1_032",
+    "FLD_KMES0_191",
+    "FLD_KMES0_044",
+    "FLD_KMES0_168",
+    "FLD_EXMS2_219",
+    "FLD_EXMS2_079",
+    "FLD_EXMS2_087",
+    "FLD_EXMS0_032",
+    "FLD_COMU0_071",
+    "FLD_COMU0_054",
+    "FLD_COMU0_056",
+    "FLD_COMU0_051",
+    "FLD_COMU0_041",
+    "FLD_COMU0_039",
+    "FLD_COMU0_030",
+    "FLD_COMU0_023",
+    "FLD_COMU0_002",
+    "FLD_COMU0_005",
+    "FLD_COMU0_006",
+    "FLD_COMU0_020",
+    "FLD_CMES5_000",
+    "FLD_CMES5_021",
+    "FLD_CMES4_049",
+    "FLD_CMES4_050",
+    "FLD_CMES3_142",
+    "FLD_CMES3_171",
+    "XXX",
+    "XXX",
+    "XXX",
+    "XXX",
+    "XXX",
+    "XXX",
+    "XXX",
+    "XXX",
+    "XXX",
+    "XXX",
     "XXX",
     "XXX",
     "XXX",
@@ -115,7 +172,9 @@ for localize_file in DIR_MSG.glob("*.txt"):
     if localize_file.name in ["system.txt", "start.txt"]:
         continue
 
-    print(f"Process {localize_file}")
+    # print(f"Process {localize_file}")
+
+    found_items: list[str] = []
 
     text: str = localize_file.read_text(encoding="utf-8")
     for raw_line in text.splitlines():
@@ -178,6 +237,12 @@ for localize_file in DIR_MSG.glob("*.txt"):
                     kind_by_problem.pop("key")
 
             for name, problem_line_part in kind_by_problem.items():
-                print(
+                found_items.append(
                     f"    [{name:7}] '{problem_line_part}' ({len(problem_line_part)}) from '{raw_line}'"
                 )
+
+    if found_items:
+        print(f"Found {localize_file}")
+
+        for item in found_items:
+            print(item)
