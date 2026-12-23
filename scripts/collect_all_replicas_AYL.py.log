@@ -1,0 +1,458 @@
+FLD_CMES0_022,<NAME_AYL>: ...<PAGE>\<NICK_CRO>... в порядке.
+FLD_CMES0_027,<NAME_AYL>: ...
+FLD_CMES0_031,<NAME_AYL>: Кукла <NICK_CRO>, <NAME_AYL> одолжит!
+FLD_CMES0_054,<NAME_AYL>: Я <NAME_AYL>.
+FLD_CMES0_056,<NAME_AYL>: Но <NAME_AYL> нравится.
+FLD_CMES0_058,<NAME_AYL>: <NICK_CRO> сильный...<PAGE>\Мама <NICK_CRO> тоже сильная!
+FLD_CMES0_203,<NAME_AYL>: <NICK_CRO>!\Нееет!<PAGE>\<NICK_CRO>!
+FLD_CMES0_208,<NAME_AYL>: Уга...
+FLD_CMES0_022,<NAME_AYL>: ...<PAGE>\<NICK_CRO>... в порядке.
+FLD_CMES0_027,<NAME_AYL>: ...
+FLD_CMES0_031,<NAME_AYL>: Кукла <NICK_CRO>, <NAME_AYL> одолжит!
+FLD_CMES0_054,<NAME_AYL>: Я <NAME_AYL>.
+FLD_CMES0_056,<NAME_AYL>: Но <NAME_AYL> нравится.
+FLD_CMES0_058,<NAME_AYL>: <NICK_CRO> сильный...<PAGE>\Мама <NICK_CRO> тоже сильная!
+FLD_CMES0_203,<NAME_AYL>: <NICK_CRO>!\Нееет!<PAGE>\<NICK_CRO>!
+FLD_CMES0_208,<NAME_AYL>: Уга...
+FLD_CMES2_018,<NAME_AYL>: Меня зовут <NAME_AYL>.\<NAME_AYL> нравятся сильные.\Поэтому <NAME_AYL> нравится <NICK_CRO>!
+FLD_CMES2_021,<NAME_AYL>: Ты тоже сильный.\<NAME_AYL> нравятся сильные.\Мужчины, женщины... все нравятся!
+FLD_CMES2_025,<NAME_AYL>: Ты странный. Но тоже сильный.
+FLD_CMES2_027,<NAME_AYL>: Ро-бот? Что ро-бот?\<NAME_AYL> не знает ро-бот.
+FLD_CMES2_029,<NAME_AYL>: Что ты говоришь? Не болтай того,\чего <NAME_AYL> не знает, а то голова сделать бум!
+FLD_CMES2_030,<NAME_AYL>: <NICK_CRO>, откуда?
+FLD_CMES2_035,<NAME_AYL>: Ха-ха, вы смешные!\<NAME_AYL> нравятся смешные.
+FLD_CMES2_037,<NAME_AYL>: Идём в деревню!\Будем говорить, есть. Танцевать! Пить!\Веселиться!
+FLD_CMES2_040,<NAME_AYL>: Камни? Камни везде!\Здесь, там, в деревне...\<NAME_AYL> даст вам много-много камней!
+FLD_CMES2_042,<NAME_AYL>: <NICK_CRO> медленный!
+FLD_CMES2_060,<NAME_AYL>: Слушайте <NAME_AYL>!\У нас новые друзья!
+FLD_CMES2_064,<NAME_AYL>: Теперь танцуем бобонгу!
+FLD_CMES2_068,<NAME_AYL>: <NICK_CRO>, ешь, пей, танцуй, пой!
+FLD_CMES2_081,<NAME_AYL>: <NICK_CRO> попробуешь напиток?\Этот только по особым случаям!\Хороший напиток! Называется "разбитый череп"!\На следующий день череп будто разбит!
+FLD_CMES2_082,<NAME_AYL>: Деревня Иока воюет с рептитами.\Лидера зовут Азала. Азала очень умная.
+FLD_CMES2_083,<NAME_AYL>: Все в Иоке воюют.\Кто не воюет, идет в деревню Ларуба.\Всегда бегут от рептитов, всегда прячутся.\Не знают, где деревня.
+FLD_CMES2_086,<NAME_AYL>: Хватит об этом.
+FLD_CMES2_088,<NAME_AYL>: <NICK_CRO>, ищешь красный камень? Этот камень?
+FLD_CMES2_090,<NAME_AYL>: <NICK_CRO> бросает вызов <NAME_AYL>?\<S10><S10><C1>Да.</C1>\<S10><S10><C2>Нет.</C2>
+FLD_CMES2_091,<NAME_AYL>: <NICK_CRO> боится?!\<NICK_CRO> сильный. <NAME_AYL> сильная!\Будем драться!
+FLD_CMES2_092,<NAME_AYL>: <NAME_AYL> пойдёт, принесёт ещё "разбитый череп"!
+FLD_CMES2_093,<NAME_AYL>: Сейчас праздник, так что пьем!\<NICK_CRO> и <NAME_AYL> соревнуются,\кто больше выпьет!
+FLD_CMES2_094,<NAME_AYL>: Начинаем сейчас.\Быстро нажимай на экран!
+FLD_CMES2_095,<NAME_AYL>: Бррраап!
+FLD_CMES2_096,<NAME_AYL>: Что?\<NICK_CRO> сдался?\<S10><S10><C1>Да.</C1>\<S10><S10><C2>Ни за что!</C2>
+FLD_CMES2_097,<NAME_AYL>: <NICK_CRO> пьёт больше?\<NAME_AYL> не может...
+FLD_CMES2_098,<NAME_AYL>: Уже хватит?\Ты сильный, но пить не умеешь.
+FLD_CMES2_099,<NAME_AYL>: Больше не могу, <NICK_CRO>...\<NAME_AYL> проиграла, забирай камень!
+FLD_CMES2_100,<NAME_AYL>: <NICK_CRO> хорошо пьёт.\Выпьем ещё! За сильного <NICK_CRO>!
+FLD_CMES2_101,<NAME_AYL>: Наливаем!
+FLD_CMES2_102,<NAME_AYL>: Кажется, слишком много выпила...
+FLD_CMES2_121,<NAME_AYL>: Zzz...Zzz... *храп*
+FLD_CMES2_122,<NAME_AYL>: Ухн...\О, <NICK_CRO> уже проснулся...\Угх...
+FLD_CMES2_123,<NAME_AYL>: Ургх...\Слишком много "разбитого черепа"...
+FLD_CMES2_126,<NAME_AYL>: Что? Украли? Должно быть, рептиты!\*рыгает*
+FLD_CMES2_127,<NAME_AYL>: <NICK_CRO> пойдёт с <NAME_AYL>!\Найдём плохих рептитов!
+FLD_CMES2_128,<NAME_AYL>: Кто ещё пойдёт?
+FLD_CMES2_129,<NAME_AYL>: Может, деревенские видели.\Пойдём спросим. <NICK_CRO>, идём!\Ик!
+FLD_CMES2_138,<NAME_AYL>: Хорошо, <NICK_CRO> идет.\Скоро ночь, готовимся к празднику.\<NICK_CRO>, за мной!
+FLD_CMES2_143,<NAME_AYL>: Азала!
+FLD_CMES2_150,<NAME_AYL>: Верни вещь <NICK_CRO> сейчас же!
+FLD_CMES2_158,<NAME_AYL>: Азала придет в любой момент!\<NAME_AYL> не—!\Угх... Ургх...
+FLD_CMES2_159,<NAME_AYL>: Б-блеееух!
+FLD_CMES2_160,<NAME_AYL>: <NICK_CRO> уходит?\Без <NICK_CRO> <NAME_AYL> не весело!
+FLD_CMES2_164,<NAME_AYL>: Приходи ещё, <NICK_CRO>!\Будет праздник! Пить! Есть! Танцевать!\Драться! Веселиться!
+FLD_CMES2_165,<NAME_AYL>: Приходи ещё, <NICK_CRO>!\<NAME_PT2>, <NAME_PT3>, тоже!
+FLD_CMES2_200,<NAME_AYL>: <NICK_CRO> проснулся?!
+FLD_CMES2_204,<NAME_AYL>: <NAME_AYL> хотела увидеть <NAME_CRO>, пошла\в Мистические Горы. Ты там упал, поранился.<PAGE>\<NAME_AYL> принесла обратно в хижину.
+FLD_CMES2_206,<NAME_AYL>: Большая лягушка подарок?\<NAME_AYL> может съесть?
+FLD_CMES2_208,<NAME_AYL>: Нет, нашла только вас.\Тот в плаще был вкуснее?
+FLD_CMES2_210,<NAME_AYL>: Лавос?\Теперь не волнуйся.\Ты отдыхай. Сильно ранен.
+FLD_CMES2_018,<NAME_AYL>: Меня зовут <NAME_AYL>.\<NAME_AYL> нравятся сильные.\Поэтому <NAME_AYL> нравится <NICK_CRO>!
+FLD_CMES2_021,<NAME_AYL>: Ты тоже сильный.\<NAME_AYL> нравятся сильные.\Мужчины, женщины... все нравятся!
+FLD_CMES2_025,<NAME_AYL>: Ты странный. Но тоже сильный.
+FLD_CMES2_027,<NAME_AYL>: Ро-бот? Что ро-бот?\<NAME_AYL> не знает ро-бот.
+FLD_CMES2_029,<NAME_AYL>: Что ты говоришь? Не болтай того,\чего <NAME_AYL> не знает, а то голова сделать бум!
+FLD_CMES2_030,<NAME_AYL>: <NICK_CRO>, откуда?
+FLD_CMES2_035,<NAME_AYL>: Ха-ха, вы смешные!\<NAME_AYL> нравятся смешные.
+FLD_CMES2_037,<NAME_AYL>: Идём в деревню!\Будем говорить, есть. Танцевать! Пить!\Веселиться!
+FLD_CMES2_040,<NAME_AYL>: Камни? Камни везде!\Здесь, там, в деревне...\<NAME_AYL> даст вам много-много камней!
+FLD_CMES2_042,<NAME_AYL>: <NICK_CRO> медленный!
+FLD_CMES2_060,<NAME_AYL>: Слушайте <NAME_AYL>!\У нас новые друзья!
+FLD_CMES2_064,<NAME_AYL>: Теперь танцуем бобонгу!
+FLD_CMES2_068,<NAME_AYL>: <NICK_CRO>, ешь, пей, танцуй, пой!
+FLD_CMES2_081,<NAME_AYL>: <NICK_CRO> попробуешь напиток?\Этот только по особым случаям!\Хороший напиток! Называется "разбитый череп"!\На следующий день череп будто разбит!
+FLD_CMES2_082,<NAME_AYL>: Деревня Иока воюет с рептитами.\Лидера зовут Азала. Азала очень умная.
+FLD_CMES2_083,<NAME_AYL>: Все в Иоке воюют.\Кто не воюет, идет в деревню Ларуба.\Всегда бегут от рептитов, всегда прячутся.\Не знают, где деревня.
+FLD_CMES2_086,<NAME_AYL>: Хватит об этом.
+FLD_CMES2_088,<NAME_AYL>: <NICK_CRO>, ищешь красный камень? Этот камень?
+FLD_CMES2_090,<NAME_AYL>: <NICK_CRO> бросает вызов <NAME_AYL>?\<S10><S10><C1>Да.</C1>\<S10><S10><C2>Нет.</C2>
+FLD_CMES2_091,<NAME_AYL>: <NICK_CRO> боится?!\<NICK_CRO> сильный. <NAME_AYL> сильная!\Будем драться!
+FLD_CMES2_092,<NAME_AYL>: <NAME_AYL> пойдёт, принесёт ещё "разбитый череп"!
+FLD_CMES2_093,<NAME_AYL>: Сейчас праздник, так что пьем!\<NICK_CRO> и <NAME_AYL> соревнуются,\кто больше выпьет!
+FLD_CMES2_094,<NAME_AYL>: Начинаем сейчас.\Быстро нажимай <BTN_CONF>!
+FLD_CMES2_095,<NAME_AYL>: Бррраап!
+FLD_CMES2_096,<NAME_AYL>: Что?\<NICK_CRO> сдался?\<S10><S10><C1>Да.</C1>\<S10><S10><C2>Ни за что!</C2>
+FLD_CMES2_097,<NAME_AYL>: <NICK_CRO> пьёт больше?\<NAME_AYL> не может...
+FLD_CMES2_098,<NAME_AYL>: Уже хватит?\Ты сильный, но пить не умеешь.
+FLD_CMES2_099,<NAME_AYL>: Больше не могу, <NICK_CRO>...\<NAME_AYL> проиграла, забирай камень!
+FLD_CMES2_100,<NAME_AYL>: <NICK_CRO> хорошо пьёт.\Выпьем ещё! За сильного <NICK_CRO>!
+FLD_CMES2_101,<NAME_AYL>: Наливаем!
+FLD_CMES2_102,<NAME_AYL>: Кажется, слишком много выпила...
+FLD_CMES2_121,<NAME_AYL>: Ззз...ззз... *храп*
+FLD_CMES2_122,<NAME_AYL>: Ухн...\О, <NICK_CRO> уже проснулся...\Угх...
+FLD_CMES2_123,<NAME_AYL>: Ургх...\Слишком много "разбитого черепа"...
+FLD_CMES2_126,<NAME_AYL>: Что? Украли? Должно быть, рептиты!\*рыгает*
+FLD_CMES2_127,<NAME_AYL>: <NICK_CRO> пойдёт с <NAME_AYL>!\Найдём плохих рептитов!
+FLD_CMES2_128,<NAME_AYL>: Кто ещё пойдёт?
+FLD_CMES2_129,<NAME_AYL>: Может, деревенские видели.\Пойдём спросим. <NICK_CRO>, идём!\Ик!
+FLD_CMES2_138,<NAME_AYL>: Хорошо, <NICK_CRO> идет.\Скоро ночь, готовимся к празднику.\<NICK_CRO>, за мной!
+FLD_CMES2_143,<NAME_AYL>: Азала!
+FLD_CMES2_150,<NAME_AYL>: Верни вещь <NICK_CRO> сейчас же!
+FLD_CMES2_158,<NAME_AYL>: Азала придет в любой момент!\<NAME_AYL> не—!\Угх... Ургх...
+FLD_CMES2_159,<NAME_AYL>: Б-блеееух!
+FLD_CMES2_160,<NAME_AYL>: <NICK_CRO> уходит?\Без <NICK_CRO> <NAME_AYL> не весело!
+FLD_CMES2_164,<NAME_AYL>: Приходи ещё, <NICK_CRO>!\Будет праздник! Пить! Есть! Танцевать!\Драться! Веселиться!
+FLD_CMES2_165,<NAME_AYL>: Приходи ещё, <NICK_CRO>!\<NAME_PT2>, <NAME_PT3>, тоже!
+FLD_CMES2_200,<NAME_AYL>: <NICK_CRO> проснулся?!
+FLD_CMES2_204,<NAME_AYL>: <NAME_AYL> хотела увидеть <NAME_CRO>, пошла\в Мистические Горы. Ты там упал, поранился.<PAGE>\<NAME_AYL> принесла обратно в хижину.
+FLD_CMES2_206,<NAME_AYL>: Большая лягушка подарок?\<NAME_AYL> может съесть?
+FLD_CMES2_208,<NAME_AYL>: Нет, нашла только вас.\Тот в плаще был вкуснее?
+FLD_CMES2_210,<NAME_AYL>: Лавос?\Теперь не волнуйся.\Ты отдыхай. Сильно ранен.
+FLD_CMES3_000,<NAME_AYL>: <NICK_CRO>!
+FLD_CMES3_004,<NAME_AYL>: Нет! Логово Тирана опасно!\Вы не идите! Может, все умрут!
+FLD_CMES3_011,<NAME_AYL>: <NAME_AYL> иметь хороший друг.
+FLD_CMES3_022,<NAME_AYL>: <NAME_CRO>!
+FLD_CMES3_028,<NAME_AYL>: <NICK_CRO>!\Где <NICK_CRO>?!
+FLD_CMES3_034,<NAME_AYL>: Нет!\Это неправда!\<NICK_CRO> сильный!\<NICK_CRO> не умереть!
+FLD_CMES3_038,<NAME_AYL>: Где это место?\Деревня Земных?
+FLD_CMES3_043,<NAME_AYL>: Металлическая птица!\Остров в небе!\Всё пропало?
+FLD_CMES3_047,<NAME_AYL>: Мельхиор!\Где он?
+FLD_CMES3_052,<NAME_AYL>: Чёрная дыра?\Как та, через которую мы сюда попали?
+FLD_CMES3_056,<NAME_AYL>: Что с Шала?\Где она?
+FLD_CMES3_061,<NAME_AYL>: Где <NAME_SIL>?\<NAME_SIL> живой?
+FLD_CMES3_066,<NAME_AYL>: <NAME_MAR>...
+FLD_CMES3_071,<NAME_AYL>: <NAME_MAR> плакать, делать <NICK_CRO> грустно.\<NAME_AYL> не плакать!
+FLD_CMES3_078,<NAME_AYL>: Кулон, который был у <NAME_CRO>!
+FLD_CMES3_084,<NAME_AYL>: <NICK_CRO>...!
+FLD_CMES3_125,<NAME_AYL>: <NAME_SIL> друг <NAME_AYL>!
+FLD_CMES4_004,<NAME_AYL>: О, как тепло!\Хорошее солнце!
+FLD_CMES4_011,<NAME_AYL>: ...\Пока ничего не изменилось.
+FLD_CMES4_029,<NAME_AYL>: Нет...\Камня нет!
+FLD_CMES4_031,<NAME_AYL>: И здесь нет.
+FLD_CMES4_041,<NAME_AYL>: О! Хорошее солнце!\<NAME_LUC> может использовать?\Приведём <NAME_LUC> сюда!
+FLD_CMES4_073,<NAME_AYL>: Люди!\Там люди!\Поможем!
+FLD_CMES4_079,<NAME_AYL>: Иии!
+FLD_CMES4_084,<NAME_AYL>: <NAME_ROB>?
+FLD_CMES4_093,<NAME_AYL>: ?
+FLD_CMES4_099,<NAME_AYL>: Что сказать?\<NAME_AYL> не понимает.
+FLD_CMES4_104,<NAME_AYL>: ...
+FLD_COMU0_014,<NAME_AYL>: Не сильный — проиграешь.\Так что стань сильным!
+FLD_COMU0_060,<NAME_AYL>: Что это за место?
+FLD_EXMS0_024,<NAME_AYL>: <NAME_AYL> не проиграть!
+FLD_EXMS0_045,<NAME_AYL>: Ух...
+FLD_EXMS0_046,<NAME_AYL>: Что это за место?
+FLD_EXMS0_105,<NAME_AYL>: Ню сильный!\Попроси Ню!
+FLD_EXMS0_115,<NAME_AYL>: Он сильный.\Не волнуйся!
+FLD_EXMS0_134,<NAME_AYL>: Житель сделал для тебя.
+FLD_EXMS0_137,<NAME_AYL>: Просьба? Какая?
+FLD_EXMS0_147,<NAME_AYL>: Ладно.\<NAME_AYL> принесёт еду!
+FLD_EXMS0_151,<NAME_AYL>: Принёс еду.\Ешь!
+FLD_EXMS0_164,<NAME_AYL>: <NAME_AYL> тоже идёт!
+FLD_EXMS0_167,<NAME_AYL>: <NAME_AYL> победил!\Где идол?
+FLD_EXMS0_176,<NAME_AYL>: Жители удивятся!
+FLD_EXMS0_182,<NAME_AYL>: Всё.\Идём в деревню!
+FLD_EXMS1_003,<NAME_AYL>: <NAME_AYL> чувствует запах.\Возможно, здесь есть животное!
+FLD_EXMS1_010,<NAME_AYL>: Эта деревня?\Но людей нет.\Может, рядом?
+FLD_EXMS1_017,<NAME_AYL>: Скучно. Ничего нет.\Идём обратно?
+FLD_EXMS1_023,<NAME_AYL>: Ах!\Не люблю сюрпризы!\Ты... рептит?
+FLD_EXMS1_026,<NAME_AYL>: Обезьяна плохо?\Ты говоришь плохо <NAME_AYL>?\Ты плохой рептит!
+FLD_EXMS1_033,<NAME_AYL>: <NAME_AYL> победил монстра.
+FLD_EXMS1_056,<NAME_AYL>: Помочь рептиту?\<NAME_AYL> не понимает.
+FLD_EXMS1_059,<NAME_AYL>: <NAME_AYL> поможет!
+FLD_EXMS1_069,<NAME_AYL>: Рептиты... раньше враги.\Теперь друзья.\<NAME_AYL> поможет другу!
+FLD_EXMS1_128,<NAME_AYL>: Нет людей.\Монстры съели людей?
+FLD_EXMS1_130,<NAME_AYL>: Давай!\Бить монстров!\Победить всех!
+FLD_EXMS1_145,<NAME_AYL>: Всё сделано.\Теперь ждать, пока дерево вырастет!\Очень долго ждать!<PAGE>\О!\Другие Врата!\Пойдём туда, может, дерево уже большое!
+FLD_EXMS1_155,<NAME_AYL>: Монстры здесь!\Деревня в опасности!\Быстро, бить монстров!
+FLD_EXMS1_161,<NAME_AYL>: Не вижу.\Идём обратно!
+FLD_EXMS1_167,<NAME_AYL>: Ярко, ярко!\<NAME_AYL> глаза болят.\Идём дальше?
+FLD_EXMS1_169,<NAME_AYL>: Прячься!\Кто-то идет!
+FLD_EXMS1_190,<NAME_AYL>: Деревня спасена!
+FLD_EXMS1_192,<NAME_AYL>: Идём в деревню!\Все будут рады!
+FLD_EXMS1_205,<NAME_AYL>: Эта лестница сломана.\Ставим новую здесь!
+FLD_EXMS1_211,<NAME_AYL>: Новая лестница, готово!
+FLD_EXMS1_217,<NAME_AYL>: Здесь ничего нет.\Идём в другое место?
+FLD_EXMS1_222,<NAME_AYL>: Всех монстров победили!\Идём обратно?
+FLD_EXMS1_240,<NAME_AYL>: В лесу ещё монстры!\<NAME_AYL> чует!
+FLD_EXMS1_247,<NAME_AYL>: Слишком много монстров!\Бей вождя, тогда остановим!
+FLD_EXMS1_275,<NAME_AYL>: О, вкусная еда!\Ню хотел это, наверное!
+FLD_EXMS2_002,<NAME_AYL>: Много-много монстров!\<NAME_AYL> дрался здесь, проиграл.\Нехорошо.
+FLD_EXMS2_008,<NAME_AYL>: Почему испугался?
+FLD_EXMS2_018,<NAME_AYL>: Зачем говорить "обезьяна"?\<NAME_AYL> — человек.\Не обезьяна!
+FLD_EXMS2_034,<NAME_AYL>: Что значит "избавить"?\Значит "съесть"?
+FLD_EXMS2_056,<NAME_AYL>: Идти в башню.\<NAME_AYL> понял.
+FLD_EXMS2_061,<NAME_AYL>: Сильные враги. Много сильных врагов.\Но <NAME_AYL> победил! Теперь всё хорошо!
+FLD_EXMS2_137,<NAME_AYL>: Нет блестящего дерева!\<NAME_AYL> растил! Куда делось?
+FLD_EXMS2_144,<NAME_AYL>: Смотри!\Золотой Молот!
+FLD_EXMS2_149,<NAME_AYL>: Стой! Не беги!
+FLD_EXMS2_161,<NAME_AYL>: Поймал!\Беру молот!
+FLD_EXMS2_167,<NAME_AYL>: Лестница сломана.\Не подняться.\Сделать новую крепкую лестницу?
+FLD_EXMS2_183,<NAME_AYL>: У <NAME_AYL> есть сильные друзья.\Поэтому она сильна.\У тебя нет друзей.\Поэтому проиграл.
+FLD_EXMS2_187,<NAME_AYL>: Не проси, а стань другом!\Будь добрым, помогай, и станешь другом.\Нужно время.<PAGE>\Но может, <NAME_AYL> станет другом.
+FLD_EXMS2_203,<NAME_AYL>: До... говор?
+FLD_EXMS2_209,<NAME_AYL>: Человек строит мост.\Ты знаешь?
+FLD_EXMS2_211,<NAME_AYL>: <NAME_AYL> хочет поговорить.\Пропусти <NAME_AYL>.
+FLD_EXMS3_001,<NAME_AYL>: Где это?\<NAME_AYL> не нравится это место.
+FLD_EXMS3_015,<NAME_AYL>: Вперёд?
+FLD_EXMS3_025,<NAME_AYL>: Откройте дверь!\Откройте СЕЙЧАС!
+FLD_EXMS3_030,<NAME_AYL>: Ты в порядке?\<NAME_AYL> поможет!
+FLD_EXMS3_036,<NAME_AYL>: О, ты пришёл помочь <NAME_AYL>!<PAGE>\Найди, где открыть дверь!\<NAME_AYL> не нравится, когда дверь закрыта.\<NAME_AYL> хочет уйти!
+FLD_EXMS3_041,<NAME_AYL>: Ладно.\<NAME_AYL> найдёт!
+FLD_EXMS3_050,<NAME_AYL>: Дверь не открывается.\<NAME_AYL> не может уйти?
+FLD_EXMS3_054,<NAME_AYL>: Как выбраться?
+FLD_EXMS3_058,<NAME_AYL>: Дверь открыта!\Можно выйти!
+FLD_EXMS3_066,<NAME_AYL>: А?\Тут тоже открыто.\Идём?
+FLD_EXMS3_099,<NAME_AYL>: Не понимаю.\Но <NAME_AYL> не сдаётся!\Грр...!
+FLD_EXMS3_101,<NAME_AYL>: О! Хорошо!\<NAME_AYL> не будет драться!
+FLD_EXMS3_105,<NAME_AYL>: Ты...
+FLD_EXMS3_111,<NAME_AYL>: Далтон!\Далтон не умер?
+FLD_EXMS3_120,<NAME_AYL>: <NAME_AYL> не проиграет!
+FLD_EXMS3_126,<NAME_AYL>: Что случилось, <NAME_CRO>?
+FLD_EXMS3_135,<NAME_AYL>: Кто-то зовёт <NAME_CRO>?
+FLD_EXMS3_138,<NAME_AYL>: <NAME_CRO>...\<NAME_AYL> думает только о <NAME_CRO>.\Не могу остановиться!\О нет...
+FLD_EXMS3_145,<NAME_AYL>: <NAME_AYL> не понимает!
+FLD_EXMS3_149,<NAME_AYL>: Две <NAME_MAR>?!
+FLD_EXMS3_159,<NAME_AYL>: Два <NAME_CRO>?!
+FLD_EXMS3_162,<NAME_AYL>: Ты не <NAME_CRO>!\<NAME_CRO> так не делает!\Никогда!
+FLD_EXMS3_170,<NAME_AYL>: Две <NAME_LUC>?!
+MSG_EX_ITEMGET_WEAPON_068,<NAME_AYL>: Уровень 1-23
+MSG_EX_ITEMGET_WEAPON_069,<NAME_AYL>: Уровень 24-47
+MSG_EX_ITEMGET_WEAPON_070,<NAME_AYL>: Уровень 48-71
+MSG_EX_ITEMGET_WEAPON_071,<NAME_AYL>: Уровень 72-95
+MSG_EX_ITEMGET_WEAPON_072,<NAME_AYL>: Уровень 96+
+FLD_KMES0_226,<NAME_AYL>: Блестит, блестит!
+FLD_KMES1_000,<NAME_AYL>: Кино! Что ты делаешь?
+FLD_KMES1_001,<NAME_AYL>: Скажи СЕЙЧАС!
+FLD_KMES1_003,<NAME_AYL>: Зачем взял?!
+FLD_KMES1_008,<NAME_AYL>: Кино знает, почему <NAME_AYL> ударил?
+FLD_KMES1_010,<NAME_AYL>: Нет!\<NAME_AYL> любит Кино БОЛЬШЕ ВСЕХ!\Поэтому <NAME_AYL> не хочет, чтобы Кино делал плохое!\Плохое — это не хорошее!
+FLD_KMES1_014,<NAME_AYL>: Верни вещь <NICK_CRO>!
+FLD_KMES1_016,<NAME_AYL>: Рептиты!\Куда рептиты пошли?!
+FLD_KMES1_018,<NAME_AYL>: <NAME_AYL> пойдёт.\Кино возвращайся в деревню.\<NAME_AYL> уйдёт, Кино защитит Иоку!
+FLD_KMES1_020,<NAME_AYL>: Кино — мужчина...\Если <NAME_AYL> умрёт или родит ребёнка,\Кино станет вождём.
+FLD_KMES1_024,<NAME_AYL>: Иди за рептитами!\Верни вещь <NICK_CRO>!
+FLD_KMES1_031,<NAME_AYL>: ...<PAGE>\<NAME_AYL> прости.
+FLD_KMES1_033,<NAME_AYL>: <NAME_AYL> жив, <NAME_AYL> будет сражаться!<PAGE>\Победа — жизнь. Поражение — смерть. Таков закон.\Его нельзя изменить.<PAGE>\Старик дышит, но мертв внутри!
+FLD_KMES1_035,<NAME_AYL>: Нет! Сильны!\Сражайся, стань сильнее!<PAGE>\<NAME_AYL> поможет. Но сейчас нужен дактиль.\Дай дактиля!
+FLD_KMES1_038,<NAME_AYL>: Нет, хочет жить, поэтому идет!\<NAME_AYL> будет в порядке. Дай дактиля!
+FLD_KMES1_040,<NAME_AYL>: Старейшина, большая помощь!
+FLD_KMES1_073,<NAME_AYL>: Это клетка?
+FLD_KMES1_078,<NAME_AYL>: <NICK_CRO>! Смотри!
+FLD_KMES1_083,<NAME_AYL>: Мельхиор?
+FLD_KMES1_115,<NAME_AYL>: Старик в порядке?
+FLD_KMES1_126,<NAME_AYL>: Старик использовал красный камень, помог <NICK_CRO>.\Теперь <NAME_AYL> поможет старику.
+FLD_KMES1_132,<NAME_AYL>: <NICK_CRO>! Идём сейчас!
+FLD_KMES1_197,<NAME_AYL>: Что он хотел?\<NAME_AYL> не понимает.
+FLD_KMES2_010,<NAME_AYL>: Твёрдый, как камень!
+FLD_KMES2_122,<NAME_AYL>: Земля трясётся!
+FLD_KMES2_128,<NAME_AYL>: Он убил лес!
+FLD_KMES2_134,<NAME_AYL>: Кости движутся в песке!\Трудно видеть!
+FLD_KMES2_140,<NAME_AYL>: Злой кость разбит.\Фиона, рада!
+FLD_MESI0_030,<NAME_AYL>: О!<PAGE>\Что это?
+FLD_MESI0_050,<NAME_AYL>: Это плохое место...\Быть осторожно!
+FLD_MESI0_068,<NAME_AYL>: Сильные жить, слабые умереть.\<NAME_AYL> сражаться!
+FLD_MESI0_071,<NAME_AYL>: <NAME_AYL> знает.
+FLD_MESI0_072,<NAME_AYL>: ?!
+FLD_MESI0_074,<NAME_AYL>: Лавос...
+FLD_MESI0_078,<NAME_AYL>: <NAME_AYL> слово народа.\"Ла" означает огонь.\"Вос" означает большой.
+FLD_MESI0_080,<NAME_AYL>: Кино!
+FLD_MESI0_081,<NAME_AYL>: Быстрее!\Лавос скоро падать!
+FLD_MESI0_082,<NAME_AYL>: Все садимся на дактиля!
+FLD_MESI0_083,<NAME_AYL>: Кино!\Скорее!
+FLD_MESI0_085,<NAME_AYL>: Идём!\Азала!\Идём!
+FLD_MESI0_087,<NAME_AYL>: ...
+FLD_MESI0_089,<NAME_AYL>: Азала...<PAGE>\<NAME_AYL> не забудет.
+FLD_MESI0_091,<NAME_AYL>: Возьмите?<PAGE>\Что взять?
+FLD_MESI0_106,<NAME_AYL>: <NAME_SIL>, вперёд!
+FLD_MESI0_030,<NAME_AYL>: О!<PAGE>\Что это?
+FLD_MESI0_050,<NAME_AYL>: Это плохое место...\Быть осторожно!
+FLD_MESI0_068,<NAME_AYL>: Сильные жить, слабые умереть.\<NAME_AYL> сражаться!
+FLD_MESI0_071,<NAME_AYL>: <NAME_AYL> знает.
+FLD_MESI0_072,<NAME_AYL>: ?!
+FLD_MESI0_074,<NAME_AYL>: Лавос...
+FLD_MESI0_078,<NAME_AYL>: <NAME_AYL> слово народа.\"Ла" означает огонь.\"Вос" означает большой.
+FLD_MESI0_080,<NAME_AYL>: Кино!
+FLD_MESI0_081,<NAME_AYL>: Быстрее!\Лавос скоро падать!
+FLD_MESI0_082,<NAME_AYL>: Все садимся на дактиля!
+FLD_MESI0_083,<NAME_AYL>: Кино!\Скорее!
+FLD_MESI0_085,<NAME_AYL>: Идём!\Азала!\Идём!
+FLD_MESI0_087,<NAME_AYL>: ...
+FLD_MESI0_089,<NAME_AYL>: Азала...<PAGE>\<NAME_AYL> не забудет.
+FLD_MESI0_091,<NAME_AYL>: Возьмите?<PAGE>\Что взять?
+FLD_MESI0_106,<NAME_AYL>: <NAME_SIL>, вперёд!
+FLD_MESK1_030,<NAME_AYL>: Взять Радужную Раковину!\Спасти отца <NAME_MAR>!
+FLD_MESK1_031,<NAME_AYL>: <NAME_MAR> забыла?\Попросили старого короля сохранить раковину!\Теперь она здесь!
+FLD_MESK1_042,<NAME_AYL>: Вещь здесь!\Бумага здесь, бумага!
+FLD_MESK1_048,<NAME_AYL>: О, покинуть гнездо!\<NAME_AYL> знает, как покинуть гнездо!\Дактиль покидает гнездо.\Время проходит, вырастает, покидает гнездо!<PAGE>\<NAME_MAR> тоже покинет гнездо?\Большая перемена!
+FLD_MESK1_049,<NAME_AYL>: Покинуть гнездо!\Родить ребёнка! Дать молоко!\Родить ещё ребёнка!
+FLD_MESK1_050,<NAME_AYL>: <NAME_MAR> готова покинуть гнездо?\Выглядит ещё маленькой.
+FLD_MESK1_086,Кино: <NAME_AYL>!<PAGE>\<NAME_AYL>: Кино, отойди!\<NAME_AYL> спасет Кино!
+FLD_MESK1_092,<NAME_AYL>: Всё хорошо.\Кино, забрать всех людей Ларубы и беги!
+FLD_MESK1_094,<NAME_AYL>: Сильные выживают, слабые умирают.\<NAME_AYL> станет сильной!
+FLD_MESK1_096,<NAME_AYL>: Кино не иди.\<NAME_AYL> умрёт, Кино станет новым вождём Иоки!
+FLD_MESK1_098,<NAME_AYL>: <NAME_AYL> сильная.\Не проиграет!
+FLD_MESK1_105,<NAME_AYL>: Лавос огромный!\<NICK_CRO> сразится с ним?
+FLD_MESK1_106,<NAME_AYL>: <NICK_CRO>!\Пойдём туда, где упал Лавос!
+FLD_MESK1_115,<NAME_AYL>: Лавос быстрый!\Уже глубоко под землей.
+FLD_MESK1_120,<NAME_AYL>: Что не так, <NICK_CRO>?\Хочешь сразиться с Лавосом — иди сюда. Нет?
+FLD_MESK1_125,<NAME_AYL>: <NICK_CRO>! Где это место?
+FLD_MESK1_140,<NAME_AYL>: Они берут силу Лавоса.\Лавос ослабнет?
+FLD_MESK1_145,<NAME_AYL>: Нет Врат.\Нельзя пройти.
+FLD_MESK1_162,<NAME_AYL>: <NICK_CRO>!
+FLD_MESK1_177,<NAME_AYL>: Не плачь!\<NAME_AYL> тоже скучает по <NICK_CRO>.\Грустно, что <NICK_CRO> не вернется.
+FLD_MESK1_185,<NAME_AYL>: <NICK_CRO> вернулся!\<NICK_CRO> в порядке?
+FLD_MESK1_030,<NAME_AYL>: Взять Радужную Раковину!\Спасти отца <NAME_MAR>!
+FLD_MESK1_031,<NAME_AYL>: <NAME_MAR> забыла?\Попросили старого короля сохранить раковину!\Теперь она здесь!
+FLD_MESK1_042,<NAME_AYL>: Вещь здесь!\Бумага здесь, бумага!
+FLD_MESK1_048,<NAME_AYL>: О, покинуть гнездо!\<NAME_AYL> знает, как покинуть гнездо!\Дактиль покидает гнездо.\Время проходит, вырастает, покидает гнездо!<PAGE>\<NAME_MAR> тоже покинет гнездо?\Большая перемена!
+FLD_MESK1_049,<NAME_AYL>: Покинуть гнездо!\Родить ребёнка! Дать молоко!\Родить ещё ребёнка!
+FLD_MESK1_050,<NAME_AYL>: <NAME_MAR> готова покинуть гнездо?\Выглядит ещё маленькой.
+FLD_MESK1_086,Кино: <NAME_AYL>!<PAGE>\<NAME_AYL>: Кино, отойди!\<NAME_AYL> спасет Кино!
+FLD_MESK1_092,<NAME_AYL>: Всё хорошо.\Кино, забрать всех людей Ларубы и беги!
+FLD_MESK1_094,<NAME_AYL>: Сильные выживают, слабые умирают.\<NAME_AYL> станет сильной!
+FLD_MESK1_096,<NAME_AYL>: Кино не иди.\<NAME_AYL> умрёт, Кино станет новым вождём Иоки!
+FLD_MESK1_098,<NAME_AYL>: <NAME_AYL> сильная.\Не проиграет!
+FLD_MESK1_105,<NAME_AYL>: Лавос огромный!\<NICK_CRO> сразится с ним?
+FLD_MESK1_106,<NAME_AYL>: <NICK_CRO>!\Пойдём туда, где упал Лавос!
+FLD_MESK1_115,<NAME_AYL>: Лавос быстрый!\Уже глубоко под землей.
+FLD_MESK1_120,<NAME_AYL>: Что не так, <NICK_CRO>?\Хочешь сразиться с Лавосом — иди сюда. Нет?
+FLD_MESK1_125,<NAME_AYL>: <NICK_CRO>! Где это место?
+FLD_MESK1_140,<NAME_AYL>: Они берут силу Лавоса.\Лавос ослабнет?
+FLD_MESK1_145,<NAME_AYL>: Нет Врат.\Нельзя пройти.
+FLD_MESK1_162,<NAME_AYL>: <NICK_CRO>!
+FLD_MESK1_177,<NAME_AYL>: Не плачь!\<NAME_AYL> тоже скучает по <NICK_CRO>.\Грустно, что <NICK_CRO> не вернется.
+FLD_MESK1_185,<NAME_AYL>: <NICK_CRO> вернулся!\<NICK_CRO> в порядке?
+FLD_MESK2_006,<NAME_AYL>: Кино ждать <NAME_AYL>.
+FLD_MESK2_008,<NAME_AYL>: <NAME_AYL> идти домой.\Пока! Будь сильным!
+FLD_MESK2_071,<NAME_AYL>: <NICK_CRO> сильный!\<NAME_MAR> тоже сильная!\<NAME_AYL> веселиться!
+FLD_MESK2_074,<NAME_AYL>: Кино глупый!\<NAME_AYL> идти сейчас!
+FLD_MESK2_121,<NAME_AYL>: Дать Яйцо Времени!<PAGE>\Гаспар: Сколько раз я просил тебя успокоиться?\Ты не сможешь вернуть его, если будешь так торопиться.
+FLD_MESK2_122,<NAME_AYL>: Ладно, понял.\Теперь быстрее, давай!
+FLD_MESK4_065,<NAME_AYL>: <NAME_AYL> знает.\Когда человек умирает, он видит свою жизнь.\Так говорят старейшины!
+FLD_MESS0_120,<NAME_AYL>: Что?!\Почему здесь замок рептитов?
+FLD_MESS0_126,<NAME_AYL>: Лавос упал, похоронил Логово Тирана.\Под землёй, долгое время!
+FLD_MESS0_132,<NAME_AYL>: Красивая! Большая!\Это Радужная Раковина?\Можно есть?
+FLD_MESS0_138,<NAME_AYL>: Тяжёлая, тяжёлая!\Не унести.\Люди из замка помогут?
+FLD_MESS0_120,<NAME_AYL>: Что?!\Почему здесь замок рептитов?
+FLD_MESS0_126,<NAME_AYL>: Лавос упал, похоронил Логово Тирана.\Под землёй, долгое время!
+FLD_MESS0_132,<NAME_AYL>: Красивая! Большая!\Это Радужная Раковина?\Можно есть?
+FLD_MESS0_138,<NAME_AYL>: Тяжёлая, тяжёлая!\Не унести.\Люди из замка помогут?
+FLD_MEST0_141,<NAME_AYL>: <NAME_AYL> идти.\Здесь скучно.\<S10><S10><C1>Да.</C1>\<S10><S10><C2>Нет.</C2>
+FLD_MEST0_142,<NAME_AYL>: <NAME_AYL> драться сильно!\Слишком долго не драться!
+FLD_MEST0_143,<NAME_AYL>: <NICK_CRO>, взять <NAME_AYL>!
+FLD_MEST0_144,<NAME_AYL>: <NAME_PT1>, взять <NAME_AYL>!
+FLD_MEST0_163,<NAME_AYL>: <NAME_SIL>, вперёд!
+FLD_MEST0_179,<NAME_AYL>: <NAME_AYL> нужен Гуру Времени.\Хочу встретить. Искать!
+FLD_MEST0_187,<NAME_AYL>: Гуру Времени вернёт <NICK_CRO>!\Он сильный.
+FLD_MEST0_191,<NAME_AYL>: Яйцо!\<NAME_AYL> съесть!\Можно съесть?
+FLD_MEST0_207,<NAME_AYL>: <NICK_CRO> сильный!\<NICK_CRO> не умирать! Неправда!\<NAME_AYL> найти <NICK_CRO>!
+FLD_MEST0_213,<NAME_AYL>: <NICK_CRO>!\<NICK_CRO>!\<NICK_CRO>!
+FLD_MEST0_238,<NAME_AYL>: Драться с Лавосом!\Сильная броня, в деревне <NAME_AYL> есть!\Пойти посмотреть!
+FLD_MEST0_247,<NAME_AYL>: Что-то не так?
+FLD_MEST2_004,<NAME_AYL>: !
+FLD_MEST2_010,<NAME_AYL>: Он сильный!\Сильный, сильный, сильный!
+FLD_MEST2_016,<NAME_AYL>: Ооооо...
+FLD_MEST2_023,<NAME_AYL>: Сражаться сейчас?\<S10><S10><C1>Сражаться!</C1>\<S10><S10><C2>Отступить пока.</C2>
+FLD_MEST2_029,<NAME_AYL>: <NAME_AYL> не бежать!\<NAME_AYL> сражаться!
+FLD_MEST2_036,<NAME_AYL>: Лавос проиграл!\<NAME_AYL> самый сильный!
+FLD_MEST2_042,<NAME_AYL>: Лавос... дыра!
+FLD_MEST2_048,<NAME_AYL>: Это панцирь Лавоса.\Внутри всё ещё сильный!
+FLD_MEST2_054,<NAME_AYL>: <NAME_AYL> не проиграет!
+FLD_MEST2_070,<NAME_AYL>: <NAME_SIL> жив?
+FLD_MEST2_075,<NAME_AYL>: Это здорово!\Быстро, быстро!
+FLD_MEST2_081,<NAME_AYL>: Найти <NAME_CRO>!\<NAME_CRO> жив!\<NAME_AYL> знает!
+FLD_MEST2_091,<NAME_AYL>: <NAME_AYL> не любит лодки.\Лодки не любят <NAME_AYL>!
+FLD_MEST2_094,<NAME_AYL>: Хорошо! <NAME_SIL>, вперёд!
+FLD_MEST2_103,<NAME_AYL>: Это нормально?!\<NAME_SIL> не умрёт?!
+FLD_MEST2_110,<NAME_AYL>: <NAME_SIL> победит!\<NAME_AYL> тоже победит!
+FLD_MEST2_116,<NAME_AYL>: Хорошо!\<NAME_AYL> попробует!\<NAME_SIL> тоже попробует!!
+FLD_MEST2_121,<NAME_AYL>: <NAME_AYL> не сдаётся!\<NAME_SIL> тоже не сдаётся!<WAIT>0c</WAIT><AUTO_END>
+FLD_MEST2_127,<NAME_AYL>: <NAME_SIL>, вперёд!<WAIT>0c</WAIT><AUTO_END>
+FLD_MEST2_133,<NAME_AYL>: <NAME_AYL>... жива!
+FLD_MEST2_139,<NAME_AYL>: <NAME_SIL>...\<NAME_AYL> гордится!
+FLD_MEST2_145,<NAME_AYL>: !<PAGE>\Запах Лавоса усиливается!
+FLD_MEST2_150,<NAME_AYL>: <NAME_AYL> не проиграет!
+FLD_MEST2_157,<NAME_AYL>: Пахнет рептитами, дактилями,\Низбелом...<PAGE>\Пахнет <NAME_AYL>, <NAME_PT1>!\Пахнет всеми!<PAGE>\Пахнет всем!\Людьми, зверями, всем!
+FLD_MEST2_163,<NAME_AYL>: <NAME_AYL> не бежать!\Ненавидеть проигрывать, ненавидеть бегать больше!
+FLD_MEST2_173,<NAME_AYL>: <NAME_AYL> не проиграет!\Это дом <NAME_AYL>!
+FLD_MEST2_182,<NAME_AYL>: Смотри, смотри!\Что-то странное!
+FLD_MEST2_186,<NAME_AYL>: <NAME_AYL> не понимает.\Думать слишком много, голова делать бум.
+FLD_MEST3_020,<NAME_AYL>: Где это?
+FLD_MEST3_026,<NAME_AYL>: Оружие! Доспехи!\Всё пропало!
+FLD_MEST3_031,<NAME_AYL>: И другие вещи тоже!
+FLD_MEST3_036,<NAME_AYL>: Вещи для обмена...\Зовут деньги? И их нет!
+FLD_MEST3_041,<NAME_AYL>: <NAME_AYL> ещё может драться!\Найти оружие!\Бить плохих!
+FLD_MEST3_046,<NAME_AYL>: !
+FLD_MEST3_051,<NAME_AYL>: Небо!\Небо!\Это небо!
+FLD_MEST3_053,<NAME_AYL>: !
+FLD_MEST3_057,<NAME_AYL>: Ветер дует сюда.
+FLD_MEST3_066,<NAME_AYL>: <NAME_PT1>! Что делать?\<S10><S10><C1>Притвориться больным.</C1>\<S10><S10><C2>Придумать другой план.</C2>
+FLD_MEST3_075,<NAME_AYL>: <NAME_AYL> здоров!<PAGE>\Но если <NAME_PT1> хочет больного, то будет больной.
+FLD_MEST3_079,<NAME_AYL>: У-у-у-ух...!\<NAME_AYL>... очень больно!
+FLD_MEST3_084,<NAME_AYL>: ...<PAGE>\<NAME_AYL> не любит врать.
+FLD_MEST3_088,<NAME_AYL>: Там можно смотреть вниз!
+FLD_MEST3_096,<NAME_AYL>: Они что-то делают с <NAME_SIL>!
+FLD_MEST3_101,<NAME_AYL>: Ещё вещи пропали!\Не нужно?\<S10><S10><C1>Неважно.</C1>\<S10><S10><C2>Вернуться.</C2>
+FLD_MEST3_108,<NAME_AYL>: <NAME_AYL> никогда не проигрывает!
+FLD_MEST3_122,<NAME_AYL>: <NAME_SIL>, небо...
+FLD_MEST3_135,<NAME_AYL>: Вперёд, <NAME_SIL>, сейчас!
+FLD_MEST3_140,<NAME_AYL>: Грррр!
+FLD_MEST3_146,<NAME_AYL>: <NAME_SIL>, хорошо?
+FLD_MEST3_149,<NAME_AYL>: <NAME_SIL> всё ещё падает.
+FLD_MEST3_154,<NAME_AYL>: Проснись, <NAME_SIL>!
+FLD_MEST3_166,<NAME_AYL>: <NAME_SIL> счастлива!\<NAME_SIL>... стала птицей!
+FLD_MEST3_171,<NAME_AYL>: !<PAGE>\Найти вещи <NAME_AYL>!
+FLD_MEST3_180,<NAME_AYL>: Хм? Что не так?
+FLD_MEST3_185,<NAME_AYL>: <NICK_CRO> сильный!\<NICK_CRO> не умрёт!
+FLD_MEST3_020,<NAME_AYL>: Где это?
+FLD_MEST3_026,<NAME_AYL>: Оружие! Доспехи!\Всё пропало!
+FLD_MEST3_031,<NAME_AYL>: И другие вещи тоже!
+FLD_MEST3_036,<NAME_AYL>: Вещи для обмена...\Зовут деньги? И их нет!
+FLD_MEST3_041,<NAME_AYL>: <NAME_AYL> ещё может драться!\Найти оружие!\Бить плохих!
+FLD_MEST3_046,<NAME_AYL>: !
+FLD_MEST3_051,<NAME_AYL>: Небо!\Небо!\Это небо!
+FLD_MEST3_053,<NAME_AYL>: !
+FLD_MEST3_057,<NAME_AYL>: Ветер дует сюда.
+FLD_MEST3_066,<NAME_AYL>: <NAME_PT1>! Что делать?\<S10><S10><C1>Притвориться больным.</C1>\<S10><S10><C2>Придумать другой план.</C2>
+FLD_MEST3_075,<NAME_AYL>: <NAME_AYL> здоров!<PAGE>\Но если <NAME_PT1> хочет больного, то будет больной.
+FLD_MEST3_079,<NAME_AYL>: У-у-у-ух...!\<NAME_AYL>... очень больно!
+FLD_MEST3_084,<NAME_AYL>: ...<PAGE>\<NAME_AYL> не любит врать.
+FLD_MEST3_088,<NAME_AYL>: Там можно смотреть вниз!
+FLD_MEST3_096,<NAME_AYL>: Они что-то делают с <NAME_SIL>!
+FLD_MEST3_101,<NAME_AYL>: Ещё вещи пропали!\Не нужно?\<S10><S10><C1>Неважно.</C1>\<S10><S10><C2>Вернуться.</C2>
+FLD_MEST3_108,<NAME_AYL>: <NAME_AYL> никогда не проигрывает!
+FLD_MEST3_122,<NAME_AYL>: <NAME_SIL>, небо...
+FLD_MEST3_135,<NAME_AYL>: Вперёд, <NAME_SIL>, сейчас!
+FLD_MEST3_140,<NAME_AYL>: Грррр!
+FLD_MEST3_146,<NAME_AYL>: <NAME_SIL>, хорошо?
+FLD_MEST3_149,<NAME_AYL>: <NAME_SIL> всё ещё падает.
+FLD_MEST3_154,<NAME_AYL>: Проснись, <NAME_SIL>!
+FLD_MEST3_166,<NAME_AYL>: <NAME_SIL> счастлива!\<NAME_SIL>... стала птицей!
+FLD_MEST3_171,<NAME_AYL>: !<PAGE>\Найти вещи <NAME_AYL>!
+FLD_MEST3_180,<NAME_AYL>: Хм? Что не так?
+FLD_MEST3_185,<NAME_AYL>: <NICK_CRO> сильный!\<NICK_CRO> не умрёт!
+FLD_MEST4_134,<NAME_AYL>: <NAME_AYL> просить помощь.
+FLD_MEST4_146,<NAME_AYL>: Хороший человек!\<NAME_AYL> нравится!
+FLD_MEST5_164,<NAME_AYL>: Не волнуйся!\<NAME_AYL> защищать <NAME_MAR>!
+FLD_MEST5_170,<NAME_AYL>: Мелчи!
+FLD_MSG02_024,<NAME_AYL>: Что случилось?\Это животное для еды?\Вкусно?
+FLD_MSG02_031,<NAME_AYL>: ?
+FLD_MSG02_036,<NAME_AYL>: Странный мальчик...\Но не плохой.
+FLD_MSG03_061,<NAME_AYL>: Странно.\Почему не двигается?
+FLD_MSG03_069,<NAME_AYL>: <NAME_AYL> идёт!\Не бойся, <NICK_CRO>!
+FLD_MSG03_143,<NAME_AYL>: <NAME_AYL> здесь!\Где сильный?!
+FLD_MSG03_152,<NAME_AYL>: <NICK_CRO>!\Красный нож!
+FLD_MSG03_184,<NAME_AYL>: <NICK_CRO>, вставай!\<NAME_AYL> не любит проигрывать!
+FLD_MSG03_190,<NAME_AYL>: Ух...\<NAME_AYL> не сдаётся!\Будем драться!
+FLD_MSG03_200,<NAME_AYL>: <NICK_CRO>!
+FLD_MSG03_208,<NAME_AYL>: Здесь, на дне моря!\Куда идти?!
+FLD_MSG03_220,<NAME_AYL>: Только <NAME_AYL> двигается?
+FLD_MSG03_226,<NAME_AYL>: Быстро!\Забирай <NICK_CRO>!
