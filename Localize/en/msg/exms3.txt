@@ -168,7 +168,7 @@ FLD_EXMS3_166,<NAME_FRO>: Будь ты настоящим <NAME_CRO> или н�
 FLD_EXMS3_167,<NAME_MAG>: Мне всё равно, <NAME_CRO> ты или подделка.\Подними на меня оружие — и подпишешь себе смертный\приговор.
 FLD_EXMS3_168,<CT>\Пробудились скрытые силы <NAME_CRO>.\Скорость, сила и точность улучшены!
 FLD_EXMS3_169,<NAME_MAR>: <NAME_LUC>?\Двое?!
-FLD_EXMS3_170,<NAME_AYL>: Два <NAME_LUC>?!
+FLD_EXMS3_170,<NAME_AYL>: Две <NAME_LUC>?!
 FLD_EXMS3_171,<NAME_ROB>: <NAME_LUC> и... <NAME_LUC>?\Мои сенсоры должны быть неисправны!
 FLD_EXMS3_172,<NAME_FRO>: Ещё один <NAME_LUC>!
 FLD_EXMS3_173,<NAME_MAG>: Два одинаковых человека?
