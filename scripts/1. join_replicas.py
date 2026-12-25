@@ -19,6 +19,12 @@ TEXT: str = r"""
     [common ] 'что прибивает к берегу, так что если подождать, у него,' (55) from 'FLD_CMES3_171,Заглядывайте сюда время от времени. Он продаёт всё,\что прибивает к берегу, так что если подождать, у него,\скорее всего, появятся новые товары.'
 Found C:\Users\ipetrash\PycharmProjects\ChronoTrigger-MaXVeeL-Fix\Localize\en\msg\comu0.txt
 
+FLD_CMES2_018,<NAME_AYL>: Зовут <NAME_AYL>.\<NAME_AYL> нравятся сильные мужчины.\Поэтому <NAME_AYL> нравится <NICK_CRO>!
+FLD_CMES2_027,<NAME_AYL>: Ро-бот? Что это?\<NAME_AYL> не знает.
+FLD_CMES2_095,<NAME_AYL>: Буха-а... !
+FLD_CMES2_097,<NAME_AYL>: <NICK_CRO> ещё может пить?\<NAME_AYL> больше не может...
+FLD_CMES2_121,<NAME_AYL>: Хр-р-р... Хр-р-р! *храп*
+
 """
 
 replicas: dict[tuple[str, int], str] = dict()
