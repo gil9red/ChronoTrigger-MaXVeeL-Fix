@@ -173,14 +173,14 @@ MSG_EX_BOSS_12,Зомбор (нижняя часть)
 MSG_EX_BOSS_13,Маса
 MSG_EX_BOSS_14,Мунэ
 MSG_EX_BOSS_15,Маса и Мунэ
-MSG_EX_BOSS_16,Низбель
+MSG_EX_BOSS_16,Низбел
 MSG_EX_BOSS_17,Флея?
 MSG_EX_BOSS_18,Флея
 MSG_EX_BOSS_19,Слэш (без оружия)
 MSG_EX_BOSS_20,Слэш (с мечом)
 MSG_EX_BOSS_21,Оззи
 MSG_EX_BOSS_22,<NAME_MAG>
-MSG_EX_BOSS_23,Низбель II
+MSG_EX_BOSS_23,Низбел II
 MSG_EX_BOSS_24,Азала
 MSG_EX_BOSS_25,Чёрный Тиран
 MSG_EX_BOSS_26,Голем
