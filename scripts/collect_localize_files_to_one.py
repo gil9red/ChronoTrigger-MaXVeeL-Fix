@@ -27,6 +27,7 @@ SKIP_FILES: list[str] = [
 
 PATH_ALL_LOCALIZE: Path = DIR / "all_localize.txt"
 
+print(f"Collecting localized files to: {PATH_ALL_LOCALIZE}")
 with PATH_ALL_LOCALIZE.open(mode="w", encoding="utf-8") as f:
     for localize_file in DIR_MSG.glob("*.txt"):
         if localize_file.name in SKIP_FILES:
