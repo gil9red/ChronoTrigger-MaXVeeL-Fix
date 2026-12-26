@@ -107,11 +107,11 @@ MSG_FIELD_MENU_12,Затерянное Святилище
 MSG_FIELD_MENU_13,Вихрь Измерений
 MSG_FIELD_MENU_14,Затмение Времени
 MSG_FIELD_MENU_15,Арена Времён
-MSG_FIELD_MENU_16,Затерянное Святилище - Древняя эпоха
-MSG_FIELD_MENU_17,Затерянное Святилище - Средние века
-MSG_FIELD_MENU_18,Вихрь Измерений - Древность
-MSG_FIELD_MENU_19,Вихрь Измерений - Настоящее
-MSG_FIELD_MENU_20,Вихрь Измерений - Будущее
+MSG_FIELD_MENU_16,Затер. Святилище (Древность)
+MSG_FIELD_MENU_17,Затер. Святилище (Ср. века)
+MSG_FIELD_MENU_18,Вихрь Измерений (Древность)
+MSG_FIELD_MENU_19,Вихрь Измерений (Настоящее)
+MSG_FIELD_MENU_20,Вихрь Измерений (Будущее)
 MSG_FIELD_MENU_21,Резиденция Дорино
 MSG_FIELD_MENU_22,Дом старейшины Порре
 MSG_FIELD_MENU_23,Рынок Трюс
@@ -137,7 +137,7 @@ MSG_FIELD_MENU_42,Странная деревня
 MSG_FIELD_MENU_43,Безымянная пещера
 MSG_FIELD_MENU_44,Ледяные утёсы
 MSG_FIELD_MENU_45,Вулкан
-MSG_FIELD_MENU_46,Лаборатория \временных исследований
+MSG_FIELD_MENU_46,Хронолаборатория
 MSG_FIELD_MENU_47,Сумеречный грот
 MSG_FIELD_MENU_48,Бездна
 MSG_FIELD_MENU_49,Замок мира снов
