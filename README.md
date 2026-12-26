@@ -18,6 +18,7 @@
 * [2. update_replicas.py](scripts/2.%20update_replicas.py) - объединенные реплики переносит в файлы локализации
 * [check_original_vs_fix_lines.py](scripts/check_original_vs_fix_lines.py) — сравнивает построчно оригинальный перевод (первый коммит) и последний, выводя данные в [check_original_vs_fix_lines.log](scripts/check_original_vs_fix_lines.py.log)
 * [check_seq.py](scripts/check_seq.py) — сравнивает последовательности фраз с идентификаторами. Позволило найти ошибки при редактуре
+* [check_speakers.py](scripts/check_speakers.py) - для сбора имен говорящих
 * [check_too_long_item_mes.py](scripts/check_too_long_item_mes.py) - скрипт проверяет длину описания предметов
 * [check_too_long_replica_line.py](scripts/check_too_long_replica_line.py) - скрипт проверяет длину строк реплик
 * [collect_all_replicas_AYL.py](scripts/collect_all_replicas_AYL.py) - скрипт для сбора всех реплик NAME_AYL
