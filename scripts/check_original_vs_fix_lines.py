@@ -11,6 +11,10 @@ import sys
 from pathlib import Path
 
 
+def pretty_number(n: int) -> str:
+    return f"{n:_}".replace("_", " ")
+
+
 CURRENT_FILE: Path = Path(__file__)
 DIR: Path = CURRENT_FILE.parent.parent
 DIR_MSG: Path = DIR / "Localize" / "en" / "msg"
@@ -66,7 +70,7 @@ for filepath in initial_files:
         errors="ignore",
     ).splitlines()
 
-    for num, (old_line, new_line) in enumerate(zip(old_lines, new_lines), 1):
+    for num, (old_line, new_line) in enumerate(zip(old_lines, new_lines), start=1):
         if not old_line.strip() and not new_line.strip():
             continue
 
@@ -77,6 +81,6 @@ for filepath in initial_files:
 
 percent: float = (changed_lines / total_lines * 100) if total_lines else 0
 log.info("")
-log.info(f"Всего строк: {total_lines}")
-log.info(f"Отредактировано строк: {changed_lines}")
+log.info(f"Всего строк: {pretty_number(total_lines)}")
+log.info(f"Отредактировано строк: {pretty_number(changed_lines)}")
 log.info(f"Процент редактуры: {percent:.2f}%")
