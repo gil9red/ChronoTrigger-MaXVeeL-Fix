@@ -1,6 +1,6 @@
 FLD_KMES1_000,<NAME_AYL>: Кино! Что ты делаешь?
 FLD_KMES1_001,<NAME_AYL>: Скажи СЕЙЧАС!
-FLD_KMES1_002,Кино: Кино прости, <NAME_AYL>...\Кино взял вещи <NICK_CRO>.
+FLD_KMES1_002,Кино: Кино виноват, <NAME_AYL>...\Кино забрал вещь <NICK_CRO>.
 FLD_KMES1_003,<NAME_AYL>: Зачем взял?!
 FLD_KMES1_004,Кино: Кино нравится <NAME_AYL> больше всех.\<NAME_AYL> сказал, что нравится <NICK_CRO>, Кино разозлился.
 FLD_KMES1_005,<NAME_MAR>: <NAME_AYL>, т-тебе не нужно этого делать!
