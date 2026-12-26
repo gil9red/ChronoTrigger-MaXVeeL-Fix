@@ -224,11 +224,11 @@ MSG_ITEM_ACCSESARY_SUB_022,Авто-Воскрешение\(одноразово
 MSG_ITEM_ACCSESARY_SUB_023,Авто-Берсерк\Авто-Щит
 MSG_ITEM_ACCSESARY_SUB_024,Сила +4
 MSG_ITEM_ACCSESARY_SUB_025,Скорость +2
-MSG_ITEM_ACCSESARY_SUB_026,Открывает Вечную Тьму
-MSG_ITEM_ACCSESARY_SUB_027,Открывает Омега-Вспышку
-MSG_ITEM_ACCSESARY_SUB_028,Открывает Вращающийся Удар
-MSG_ITEM_ACCSESARY_SUB_029,Открывает Танец Пойозо
-MSG_ITEM_ACCSESARY_SUB_030,Открывает Мастер Мунэ
+MSG_ITEM_ACCSESARY_SUB_026,Даёт Вечную Тьму
+MSG_ITEM_ACCSESARY_SUB_027,Даёт Омега-Вспышку
+MSG_ITEM_ACCSESARY_SUB_028,Даёт Вращающийся Удар
+MSG_ITEM_ACCSESARY_SUB_029,Даёт Танец Пойозо
+MSG_ITEM_ACCSESARY_SUB_030,Даёт Мастер Мунэ
 MSG_ITEM_ACCSESARY_SUB_031,Шанс крита Масамунэ ↑
 MSG_ITEM_ACCSESARY_SUB_032,Стойкость +6
 MSG_ITEM_ACCSESARY_SUB_033,Маг. защита +12
