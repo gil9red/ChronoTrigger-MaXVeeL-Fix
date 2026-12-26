@@ -56,9 +56,9 @@ FLD_CMES3_054,<NAME_ROB>: А мисс Шала?
 FLD_CMES3_055,<NAME_FRO>: А девочка Шала?
 FLD_CMES3_056,<NAME_AYL>: Что с Шалой?\Где она?
 FLD_CMES3_057,Старейшина: Этого я не знаю.\Её больше никто не видел.
-FLD_CMES3_058,<NAME_LUC>: <NAME_SIL>!\Что с ним?
-FLD_CMES3_059,<NAME_ROB>: <NAME_SIL>!\Он цел?
-FLD_CMES3_060,<NAME_FRO>: <NAME_SIL>!\Какая участь его постигла?
+FLD_CMES3_058,<NAME_LUC>: <NAME_SIL>!\Что с ней?
+FLD_CMES3_059,<NAME_ROB>: <NAME_SIL>!\Она цела?
+FLD_CMES3_060,<NAME_FRO>: <NAME_SIL>!\Какая участь её постигла?
 FLD_CMES3_061,<NAME_AYL>: <NAME_SIL>! Где <NAME_SIL>?\Она жива?
 FLD_CMES3_062,Старейшина: Ваш корабль крепче, чем кажется. Он прибился\к берегу вместе с вами, словно его притянуло к вам.
 FLD_CMES3_063,<NAME_MAR>: <NAME_MAR>...

@@ -74,7 +74,7 @@ FLD_MEST2_072,<NAME_LUC>: Межпространственное путешес�
 FLD_MEST2_073,<NAME_ROB>: Даже в моё время у нас не было\транспорта, способного путешествовать во времени!
 FLD_MEST2_074,<NAME_FRO>: Ого!
 FLD_MEST2_075,<NAME_AYL>: Она крутая!\Она сильная!
-FLD_MEST2_076,<NAME_SIL> способен на такое?
+FLD_MEST2_076,<NAME_SIL> способна на такое?
 FLD_MEST2_077,<NAME_MAR>: <NAME_CRO> должен быть где-то тут!\Я найду его!
 FLD_MEST2_078,<NAME_LUC>: <NAME_CRO> может быть на этом острове.
 FLD_MEST2_079,<NAME_ROB>: Нам следует поискать <NAME_CRO>.
@@ -134,7 +134,7 @@ FLD_MEST2_132,<NAME_FRO>: Оооооу...
 FLD_MEST2_133,<NAME_AYL>: <NAME_AYL> жива...!
 FLD_MEST2_134,<NAME_MAG>: Вставайте, у нас нет времени зализывать раны!\Мы внутри зверя!
 FLD_MEST2_135,<NAME_FRO>: Мы сделали это.\Мы преодолели шансы.
-FLD_MEST2_136,<NAME_ROB>: <NAME_SIL> в кусках.
+FLD_MEST2_136,<NAME_ROB>: <NAME_SIL> разбита на куски.
 FLD_MEST2_137,<NAME_MAR>: Спасибо, <NAME_SIL>.
 FLD_MEST2_138,<NAME_LUC>: Мне жаль, <NAME_SIL>.
 FLD_MEST2_139,<NAME_AYL>: <NAME_SIL>...\Ты хорошо сражалась!
