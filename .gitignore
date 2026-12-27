@@ -12,3 +12,5 @@ wheels/
 .idea/
 patch.ctp
 all_localize.txt
+out_modified_files.py-added.txt
+out_modified_files.py-diff.txt
