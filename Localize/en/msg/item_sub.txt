@@ -237,7 +237,7 @@ MSG_ITEM_ACCSESARY_SUB_035,Сила +10\Стойкость +10
 MSG_ITEM_ACCSESARY_SUB_036,
 MSG_ITEM_ACCSESARY_SUB_037,
 MSG_ITEM_ACCSESARY_SUB_038,Увеличение урона
-MSG_ITEM_ACCSESARY_SUB_039,Значительное увеличение урона
+MSG_ITEM_ACCSESARY_SUB_039,Сверхувеличение\урона
 MSG_ITEM_ACCSESARY_SUB_040,Шанс крита ↑\Шанс контратаки: 50%
 MSG_ITEM_ACCSESARY_SUB_041,Шанс крита Масамунэ ↑\Уменьшает стоимость MP вдвое
 MSG_ITEM_ACCSESARY_SUB_042,Шанс крита ↑
