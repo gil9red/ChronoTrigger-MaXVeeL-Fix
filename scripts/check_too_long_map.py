@@ -29,7 +29,7 @@ text: str = localize_file.read_text(encoding="utf-8")
 for num, line in enumerate(text.splitlines(), start=1):
     _, name = line.split(",", maxsplit=1)
 
-    # TODO: 22 символа с учетом строки с ширикими символами
+    # TODO: 22 символа с учетом строки с широкими символами
     if len(name) <= 22 or name in IGNORED:
         continue
 
