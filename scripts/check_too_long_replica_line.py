@@ -166,6 +166,7 @@ SKIP_MSG_ID: list[str] = [
     "FLD_CMES0_137",
     "FLD_CMES0_144",
     "FLD_MESK2_039",
+    "FLD_CMES3_182",
     # NOTE: Не используется в версии на ПК
     "FLD_CMES0_218",
     "FLD_COMU0_026",

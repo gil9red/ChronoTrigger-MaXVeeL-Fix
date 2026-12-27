@@ -16,9 +16,12 @@
 * [AutoHotkey/2. CTExplore-copy-resources-and-run-game.ahk](scripts/AutoHotkey/2.%20CTExplore-copy-resources-and-run-game.ahk) - автоматизация для переноса `resources.bin` в папку игры и запуск игры
 * [1. join_replicas.py](scripts/1.%20join_replicas.py) - объединяет реплики в одну для проверки в игре
 * [2. update_replicas.py](scripts/2.%20update_replicas.py) - объединенные реплики переносит в файлы локализации
+* [check_extra_space_near_new_line.py](scripts/check_extra_space_near_new_line.py) - скрипт для проверки лишних пробелов рядом с переводами строк реплик
 * [check_original_vs_fix_lines.py](scripts/check_original_vs_fix_lines.py) — сравнивает построчно оригинальный перевод (первый коммит) и последний, выводя данные в [check_original_vs_fix_lines.log](scripts/check_original_vs_fix_lines.py.log)
 * [check_seq.py](scripts/check_seq.py) — сравнивает последовательности фраз с идентификаторами. Позволило найти ошибки при редактуре
-* [check_speakers.py](scripts/check_speakers.py) - для сбора имен говорящих
+* [check_speakers.py](scripts/count_speakers.py) - для сбора имен говорящих
+* [check_tags.py](scripts/check_tags.py) - проверка тегов в сравнении с русской и японской версиях
+* [check_too_long_answer_choices.py](scripts/check_too_long_answer_choices.py) - проверка длины ответов в вопросах
 * [check_too_long_item_mes.py](scripts/check_too_long_item_mes.py) - скрипт проверяет длину описания предметов
 * [check_too_long_replica_line.py](scripts/check_too_long_replica_line.py) - скрипт проверяет длину строк реплик
 * [collect_all_replicas_AYL.py](scripts/collect_all_replicas_AYL.py) - скрипт для сбора всех реплик NAME_AYL
@@ -32,7 +35,7 @@
 
 ## Список изменений (Changelog v2026.12.17)
 
-*Всего проверено 18 377 строк в директории `Localize\en\msg`, внесено **2 500 исправлений** (13.60% текста).*
+*Всего проверено 18 377 строк в директории `Localize\en\msg`, внесено **2 502 исправлений** (13.61% текста).*
 
 ### 1. Орфография, опечатки и грамматика
 * Исправлены явные опечатки в диалогах и интерфейсе: *«В ивентаре» → «В инвентаре»*, *«меньшенстве» → «меньшинстве»*, *«Каменя Мечты» → «Камня Мечты»*, *«скучю» → «скучаю»*, *«умиреть» → «умереть»*, *«от сюда» → «отсюда»*, *«Ярморка» → «Ярмарка»*, *«Лавота» → «Лавоса»*, *«Мшина» → «Машина»*, *«Серебрянных» → «Серебряных»*, *«нужена» → «нужна»*, *«Труз» → «Трюс»*, *«Масамун» → «Масамунэ»*, *«Праисторическая» → «Доисторическая»*, *«Иевлит Уивил» → «Злой Долгоносик»*, *«Геомагнада» → «Геомагма»*, *«Блююю!» → «Блюрп!»*.
