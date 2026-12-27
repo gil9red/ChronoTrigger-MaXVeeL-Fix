@@ -58,7 +58,7 @@ MSG_EX_ITEM_57,Меч Храбреца
 MSG_EX_ITEM_58,Масамунэ
 MSG_EX_ITEM_59,Масамунэ
 MSG_EX_ITEM_60,Оловянная Рука
-MSG_EX_ITEM_61,Молоторукая
+MSG_EX_ITEM_61,Рука-Молот
 MSG_EX_ITEM_62,Рука Миража
 MSG_EX_ITEM_63,Каменная Рука
 MSG_EX_ITEM_64,Коготь Смерти
