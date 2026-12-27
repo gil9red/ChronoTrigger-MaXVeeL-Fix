@@ -12,6 +12,7 @@ DIR_MSG: Path = DIR / "Localize" / "en" / "msg"
 if not DIR_MSG.exists():
     raise FileNotFoundError(f"Directory '{DIR_MSG}' not found.")
 
+IGNORED_FILE_NAMES: list[str] = ["system.txt", "start.txt"]
 SKIP_MSG_ID: list[str] = [
     "MSG_TUTO_HELP_10",
     "FLD_MSG04_029",
@@ -165,17 +166,15 @@ SKIP_MSG_ID: list[str] = [
     "FLD_CMES0_137",
     "FLD_CMES0_144",
     "FLD_MESK2_039",
-
     # NOTE: Не используется в версии на ПК
     "FLD_CMES0_218",
     "FLD_COMU0_026",
-
     # TODO: Не проверить, непонятно где в игре можно посмотреть
     "MSG_EX_ITEMGET_ARMOR_026",
 ]
 
 for localize_file in DIR_MSG.glob("*.txt"):
-    if localize_file.name in ["system.txt", "start.txt"]:
+    if localize_file.name in IGNORED_FILE_NAMES:
         continue
 
     # print(f"Process {localize_file}")

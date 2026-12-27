@@ -13,8 +13,10 @@ DIR_MSG: Path = DIR / "Localize" / "en" / "msg"
 if not DIR_MSG.exists():
     raise FileNotFoundError(f"Directory '{DIR_MSG}' not found.")
 
+IGNORED_FILE_NAMES: list[str] = ["extra.txt", "start.txt"]
+
 for localize_file in DIR_MSG.glob("*.txt"):
-    if localize_file.name in ["extra.txt", "start.txt"]:
+    if localize_file.name in IGNORED_FILE_NAMES:
         print(f"Skip {localize_file}")
         continue
 
