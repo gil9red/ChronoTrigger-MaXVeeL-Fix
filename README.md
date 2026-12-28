@@ -23,6 +23,7 @@
 * [check_tags.py](scripts/check_tags.py) - проверка тегов в сравнении с русской и японской версиях
 * [check_too_long_answer_choices.py](scripts/check_too_long_answer_choices.py) - проверка длины ответов в вопросах
 * [check_too_long_item_mes.py](scripts/check_too_long_item_mes.py) - скрипт проверяет длину описания предметов
+* [check_too_long_item_sub.py](scripts/check_too_long_item_sub.py) - скрипт проверяет длину описания эффекта предметов
 * [check_too_long_replica_line.py](scripts/check_too_long_replica_line.py) - скрипт проверяет длину строк реплик
 * [collect_all_replicas_AYL.py](scripts/collect_all_replicas_AYL.py) - скрипт для сбора всех реплик NAME_AYL
 * [collect_all_replicas_AYL_JP.py](scripts/collect_all_replicas_AYL_JP.py) - скрипт для сбора всех реплик NAME_AYL из японской версии
