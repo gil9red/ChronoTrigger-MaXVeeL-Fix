@@ -14,7 +14,7 @@ MSG_SFC_ITEM_WEAPON_012,Клинок Якши
 MSG_SFC_ITEM_WEAPON_013,Онимару
 MSG_SFC_ITEM_WEAPON_014,Судзаку
 MSG_SFC_ITEM_WEAPON_015,Громовой Клинок
-MSG_SFC_ITEM_WEAPON_016,Резак
+MSG_SFC_ITEM_WEAPON_016,Рассекатель
 MSG_SFC_ITEM_WEAPON_017,Бронзовый Арбалет
 MSG_SFC_ITEM_WEAPON_018,Железный Арбалет
 MSG_SFC_ITEM_WEAPON_019,Серебряный Лук
