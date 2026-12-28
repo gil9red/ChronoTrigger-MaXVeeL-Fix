@@ -181,7 +181,7 @@ MSG_SFC_ITEM_HELMET_018,Шляпа Памяти
 MSG_SFC_ITEM_HELMET_019,Шляпа Времени
 MSG_SFC_ITEM_HELMET_020,Шляпа Бдительного
 MSG_SFC_ITEM_HELMET_021,Штаны Оззи
-MSG_SFC_ITEM_HELMET_022,Шлем Скорости
+MSG_SFC_ITEM_HELMET_022,Шлем Быстроты
 MSG_SFC_ITEM_HELMET_023,Радужный Шлем
 MSG_SFC_ITEM_HELMET_024,Шлем Русалки
 MSG_SFC_ITEM_HELMET_025,Голова Дракона
