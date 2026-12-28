@@ -267,7 +267,7 @@ MSG_ITEM_USEITEM_SUB_006,Восполняет 60 MP
 MSG_ITEM_USEITEM_SUB_007,Полностью восполняет\HP и MP
 MSG_ITEM_USEITEM_SUB_008,Полностью восполняет\MP
 MSG_ITEM_USEITEM_SUB_009,Полностью восполняет\HP и MP всей группы
-MSG_ITEM_USEITEM_SUB_010,Устраняет статусные\эффекты
+MSG_ITEM_USEITEM_SUB_010,Лечит статусы
 MSG_ITEM_USEITEM_SUB_011,Воскрешает\поверженного\союзника
 MSG_ITEM_USEITEM_SUB_012,Полностью\восполняет HP/MP\у точки сохранения
 MSG_ITEM_USEITEM_SUB_013,Восполняет HP и MP
@@ -286,7 +286,7 @@ MSG_ITEM_USEITEM_SUB_025,Временно увеличивает\Силу на 5
 MSG_ITEM_USEITEM_SUB_026,Снижение урона
 MSG_ITEM_USEITEM_SUB_027,Урон ×4 при\критическом ударе
 MSG_ITEM_USEITEM_SUB_028,Восполняет 250 HP
-MSG_ITEM_USEITEM_SUB_029,Устраняет статусные\эффекты
+MSG_ITEM_USEITEM_SUB_029,Лечит статусы
 MSG_ITEM_USEITEM_SUB_030,Восполняет 20 MP
 MSG_ITEM_USEITEM_SUB_031,Восполняет 150 HP
 MSG_ITEM_USEITEM_SUB_032,Восполняет 40 MP
