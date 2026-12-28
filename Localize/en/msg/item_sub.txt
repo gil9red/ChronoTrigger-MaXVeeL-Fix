@@ -242,11 +242,11 @@ MSG_ITEM_ACCSESARY_SUB_040,Шанс крита ↑\Контратака 50%
 MSG_ITEM_ACCSESARY_SUB_041,Шанс крита Масамунэ ↑\Расход MP 50%
 MSG_ITEM_ACCSESARY_SUB_042,Шанс крита ↑
 MSG_ITEM_ACCSESARY_SUB_043,Устанавливает HP врага на 1
-MSG_ITEM_ACCSESARY_SUB_044,Контратака 25%\кроме <ICON_LIGHT>
-MSG_ITEM_ACCSESARY_SUB_045,Контратака 25%\кроме <ICON_WATER>
-MSG_ITEM_ACCSESARY_SUB_046,Контратака 25%\кроме <ICON_FIRE>
-MSG_ITEM_ACCSESARY_SUB_047,Контратака 25%\кроме <ICON_SHADOW>
-MSG_ITEM_ACCSESARY_SUB_048,Контратака 25%\кроме физ. атак
+MSG_ITEM_ACCSESARY_SUB_044,Контратака 25%\(кроме <ICON_LIGHT>)
+MSG_ITEM_ACCSESARY_SUB_045,Контратака 25%\(кроме <ICON_WATER>)
+MSG_ITEM_ACCSESARY_SUB_046,Контратака 25%\(кроме <ICON_FIRE>)
+MSG_ITEM_ACCSESARY_SUB_047,Контратака 25%\(кроме <ICON_SHADOW>)
+MSG_ITEM_ACCSESARY_SUB_048,Контратака 25%\(кроме физ. атак)
 MSG_ITEM_ACCSESARY_SUB_049,Заглушка
 MSG_ITEM_ACCSESARY_SUB_050,Заглушка
 MSG_ITEM_ACCSESARY_SUB_051,Заглушка
