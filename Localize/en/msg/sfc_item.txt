@@ -118,7 +118,7 @@ MSG_SFC_ITEM_ARMOR_005,Железный Костюм
 MSG_SFC_ITEM_ARMOR_006,Титановый Жилет
 MSG_SFC_ITEM_ARMOR_007,Золотой Костюм
 MSG_SFC_ITEM_ARMOR_008,Рубиновый Жилет
-MSG_SFC_ITEM_ARMOR_009,Тёмная Броня
+MSG_SFC_ITEM_ARMOR_009,Тёмная Кольчуга
 MSG_SFC_ITEM_ARMOR_010,Туманная Мантия
 MSG_SFC_ITEM_ARMOR_011,Мезозойская Броня
 MSG_SFC_ITEM_ARMOR_012,Светящаяся Мантия

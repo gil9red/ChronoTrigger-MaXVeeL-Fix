@@ -82,7 +82,7 @@ MSG_EX_ITEM_81,Титановый Жилет
 MSG_EX_ITEM_82,Жилет Табана
 MSG_EX_ITEM_83,Золотой Костюм
 MSG_EX_ITEM_84,Рубиновый Жилет
-MSG_EX_ITEM_85,Тёмная Броня
+MSG_EX_ITEM_85,Тёмная Кольчуга
 MSG_EX_ITEM_86,Белый Жилет
 MSG_EX_ITEM_87,Чёрный Жилет
 MSG_EX_ITEM_88,Синий Жилет
