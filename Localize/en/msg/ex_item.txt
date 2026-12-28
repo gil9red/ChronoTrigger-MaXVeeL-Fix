@@ -72,7 +72,7 @@ MSG_EX_ITEM_71,Рука Кризиса
 MSG_EX_ITEM_72,Коса Лунного Падения
 MSG_EX_ITEM_73,Коса Палача
 MSG_EX_ITEM_74,Гадесский Серп
-MSG_EX_ITEM_75,Коса Судного Дня
+MSG_EX_ITEM_75,Коса Судьбы
 MSG_EX_ITEM_76,Туника из Шкуры
 MSG_EX_ITEM_77,Стёганый Жилет
 MSG_EX_ITEM_78,Бронзовые Доспехи
@@ -216,7 +216,7 @@ MSG_EX_ITEM_215,Лук Звёздной Пыли
 MSG_EX_ITEM_216,Турбозаряд
 MSG_EX_ITEM_217,Клинок Динозавра
 MSG_EX_ITEM_218,Драконья Рука
-MSG_EX_ITEM_219,Коса Суда
+MSG_EX_ITEM_219,Коса Правосудия
 MSG_EX_ITEM_220,Искатель Грёз
 MSG_EX_ITEM_221,Лук Венеры
 MSG_EX_ITEM_222,Заклинатель
