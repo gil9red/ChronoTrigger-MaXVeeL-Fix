@@ -142,7 +142,7 @@ MSG_SFC_ITEM_ARMOR_029,Синий Жилет
 MSG_SFC_ITEM_ARMOR_030,Красный Жилет
 MSG_SFC_ITEM_ARMOR_031,Жилет Табана
 MSG_SFC_ITEM_ARMOR_032,Костюм Табана
-MSG_SFC_ITEM_ARMOR_033,Драконьи Доспехи
+MSG_SFC_ITEM_ARMOR_033,Драконья Броня
 MSG_SFC_ITEM_ARMOR_034,Платье Рептита
 MSG_SFC_ITEM_ARMOR_035,Ящерские Доспехи
 MSG_SFC_ITEM_ARMOR_036,Королевские Латы
