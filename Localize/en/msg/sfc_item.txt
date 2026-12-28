@@ -55,7 +55,7 @@ MSG_SFC_ITEM_WEAPON_053,Тяжёлая Рука
 MSG_SFC_ITEM_WEAPON_054,Рука Кайзера
 MSG_SFC_ITEM_WEAPON_055,Гигатонная Рука
 MSG_SFC_ITEM_WEAPON_056,Тератонная Рука
-MSG_SFC_ITEM_WEAPON_057,Кризисная Рука
+MSG_SFC_ITEM_WEAPON_057,Рука Кризиса
 MSG_SFC_ITEM_WEAPON_058,
 MSG_SFC_ITEM_WEAPON_059,Бронзовый Меч
 MSG_SFC_ITEM_WEAPON_060,Железный Меч
