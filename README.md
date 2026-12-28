@@ -59,7 +59,7 @@
 
 * **MaXVeeL** — за создание и поддержку основного перевода *Chrono Trigger* для PC.
 
-**Вспомогательные скрипты:**
+## Вспомогательные скрипты
 * [AutoHotkey/1. CTExplore-create-patch-and-apply.ahk](scripts/AutoHotkey/1.%20CTExplore-create-patch-and-apply.ahk) - автоматизация в `CTExplore` для применения патча. Скрипт не вводит полный путь к файлу патча, т.к. в утилите используются ранее сохраненные настройки при ручном вызове.
 * [AutoHotkey/2. CTExplore-copy-resources-and-run-game.ahk](scripts/AutoHotkey/2.%20CTExplore-copy-resources-and-run-game.ahk) - автоматизация для переноса `resources.bin` в папку игры и запуск игры
 * [1. join_replicas.py](scripts/1.%20join_replicas.py) - объединяет реплики в одну для проверки в игре
