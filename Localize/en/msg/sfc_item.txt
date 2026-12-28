@@ -163,7 +163,7 @@ MSG_SFC_ITEM_HELMET_000,
 MSG_SFC_ITEM_HELMET_001,Колпак из Шкуры
 MSG_SFC_ITEM_HELMET_002,Бронзовый Шлем
 MSG_SFC_ITEM_HELMET_003,Железный Шлем
-MSG_SFC_ITEM_HELMET_004,Берет Порре
+MSG_SFC_ITEM_HELMET_004,Берет из Порре
 MSG_SFC_ITEM_HELMET_005,Золотой Шлем
 MSG_SFC_ITEM_HELMET_006,Каменный Шлем
 MSG_SFC_ITEM_HELMET_007,Шлем Трицератопса
