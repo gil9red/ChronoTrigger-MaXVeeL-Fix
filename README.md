@@ -11,30 +11,6 @@
 * Улучшение читаемости и сокращение слишком длинных строк интерфейса, которые выходят за пределы рамок в меню.
 * Приведение терминов и подсказок в меню к единому стилю.
 
-**Вспомогательные скрипты:**
-* [AutoHotkey/1. CTExplore-create-patch-and-apply.ahk](scripts/AutoHotkey/1.%20CTExplore-create-patch-and-apply.ahk) - автоматизация в `CTExplore` для применения патча. Скрипт не вводит полный путь к файлу патча, т.к. в утилите используются ранее сохраненные настройки при ручном вызове.
-* [AutoHotkey/2. CTExplore-copy-resources-and-run-game.ahk](scripts/AutoHotkey/2.%20CTExplore-copy-resources-and-run-game.ahk) - автоматизация для переноса `resources.bin` в папку игры и запуск игры
-* [1. join_replicas.py](scripts/1.%20join_replicas.py) - объединяет реплики в одну для проверки в игре
-* [2. update_replicas.py](scripts/2.%20update_replicas.py) - объединенные реплики переносит в файлы локализации
-* [check_extra_space_near_new_line.py](scripts/check_extra_space_near_new_line.py) - скрипт для проверки лишних пробелов рядом с переводами строк реплик
-* [check_original_vs_fix_lines.py](scripts/check_original_vs_fix_lines.py) — сравнивает построчно оригинальный перевод (первый коммит) и последний, выводя данные в [check_original_vs_fix_lines.log](scripts/check_original_vs_fix_lines.py.log)
-* [check_seq.py](scripts/check_seq.py) — сравнивает последовательности фраз с идентификаторами. Позволило найти ошибки при редактуре
-* [check_speakers.py](scripts/count_speakers.py) - для сбора имен говорящих
-* [check_tags.py](scripts/check_tags.py) - проверка тегов в сравнении с русской и японской версиях
-* [check_too_long_answer_choices.py](scripts/check_too_long_answer_choices.py) - проверка длины ответов в вопросах
-* [check_too_long_item_mes.py](scripts/check_too_long_item_mes.py) - скрипт проверяет длину описания предметов
-* [check_too_long_item_sub.py](scripts/check_too_long_item_sub.py) - скрипт проверяет длину описания эффекта предметов
-* [check_too_long_replica_line.py](scripts/check_too_long_replica_line.py) - скрипт проверяет длину строк реплик
-* [collect_all_replicas_AYL.py](scripts/collect_all_replicas_AYL.py) - скрипт для сбора всех реплик NAME_AYL
-* [collect_all_replicas_AYL_JP.py](scripts/collect_all_replicas_AYL_JP.py) - скрипт для сбора всех реплик NAME_AYL из японской версии
-* [collect_localize_files_to_one.py](scripts/collect_localize_files_to_one.py) — собирает файлы локализации (есть исключения) в один файл для удобства проверки моделью ИИ
-* [create_patch_ctp.py](scripts/create_patch_ctp.py) — собирает папку [Localize/](Localize/) в zip-архив (расширение `.ctp`) для [CTExplore](https://www.nexusmods.com/chronotrigger/mods/29?tab=files) (v1.4 или новее)
-* [fix_yo.py](scripts/fix_yo.py) - поиск и замена на ё
-* [find_icon_button_space_tags.py](scripts/find_icon_button_space_tags.py) - скрипт для поиска определенных тегов
-* [out_modified_files.py](scripts/out_modified_files.py) - скрипт для гит, выводящий текущие измененные файлы в двух файлах: было-стало и стало
-* [update_item_sub.py](scripts/update_item_sub.py) - скрипт для переноса описания эффектов предметов
-* [update_replicas_from_table.py](scripts/update_replicas_from_table.py) - скрипт для переноса переведенных реплик в файлы локализации
-
 ## Список изменений (Changelog v2026.12.17)
 
 *Всего проверено 18 377 строк в директории `Localize\en\msg`, внесено **2 581 исправлений** (14.04% текста).*
@@ -82,3 +58,28 @@
 ## Благодарности
 
 * **MaXVeeL** — за создание и поддержку основного перевода *Chrono Trigger* для PC.
+
+**Вспомогательные скрипты:**
+* [AutoHotkey/1. CTExplore-create-patch-and-apply.ahk](scripts/AutoHotkey/1.%20CTExplore-create-patch-and-apply.ahk) - автоматизация в `CTExplore` для применения патча. Скрипт не вводит полный путь к файлу патча, т.к. в утилите используются ранее сохраненные настройки при ручном вызове.
+* [AutoHotkey/2. CTExplore-copy-resources-and-run-game.ahk](scripts/AutoHotkey/2.%20CTExplore-copy-resources-and-run-game.ahk) - автоматизация для переноса `resources.bin` в папку игры и запуск игры
+* [1. join_replicas.py](scripts/1.%20join_replicas.py) - объединяет реплики в одну для проверки в игре
+* [2. update_replicas.py](scripts/2.%20update_replicas.py) - объединенные реплики переносит в файлы локализации
+* [check_extra_space_near_new_line.py](scripts/check_extra_space_near_new_line.py) - скрипт для проверки лишних пробелов рядом с переводами строк реплик
+* [check_original_vs_fix_lines.py](scripts/check_original_vs_fix_lines.py) — сравнивает построчно оригинальный перевод (первый коммит) и последний, выводя данные в [check_original_vs_fix_lines.log](scripts/check_original_vs_fix_lines.py.log)
+* [check_seq.py](scripts/check_seq.py) — сравнивает последовательности фраз с идентификаторами. Позволило найти ошибки при редактуре
+* [check_speakers.py](scripts/count_speakers.py) - для сбора имен говорящих
+* [check_tags.py](scripts/check_tags.py) - проверка тегов в сравнении с русской и японской версиях
+* [check_too_long_answer_choices.py](scripts/check_too_long_answer_choices.py) - проверка длины ответов в вопросах
+* [check_too_long_item_mes.py](scripts/check_too_long_item_mes.py) - скрипт проверяет длину описания предметов
+* [check_too_long_item_sub.py](scripts/check_too_long_item_sub.py) - скрипт проверяет длину описания эффекта предметов
+* [check_too_long_replica_line.py](scripts/check_too_long_replica_line.py) - скрипт проверяет длину строк реплик
+* [collect_all_replicas_AYL.py](scripts/collect_all_replicas_AYL.py) - скрипт для сбора всех реплик NAME_AYL
+* [collect_all_replicas_AYL_JP.py](scripts/collect_all_replicas_AYL_JP.py) - скрипт для сбора всех реплик NAME_AYL из японской версии
+* [collect_localize_files_to_one.py](scripts/collect_localize_files_to_one.py) — собирает файлы локализации (есть исключения) в один файл для удобства проверки моделью ИИ
+* [create_patch_ctp.py](scripts/create_patch_ctp.py) — собирает папку [Localize/](Localize/) в zip-архив (расширение `.ctp`) для [CTExplore](https://www.nexusmods.com/chronotrigger/mods/29?tab=files) (v1.4 или новее)
+* [fix_yo.py](scripts/fix_yo.py) - поиск и замена на ё
+* [find_icon_button_space_tags.py](scripts/find_icon_button_space_tags.py) - скрипт для поиска определенных тегов
+* [out_modified_files.py](scripts/out_modified_files.py) - скрипт для гит, выводящий текущие измененные файлы в двух файлах: было-стало и стало
+* [update_item_sub.py](scripts/update_item_sub.py) - скрипт для переноса описания эффектов предметов
+* [update_replicas_from_table.py](scripts/update_replicas_from_table.py) - скрипт для переноса переведенных реплик в файлы локализации
+
