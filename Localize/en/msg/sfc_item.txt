@@ -242,7 +242,7 @@ MSG_SFC_ITEM_ACCSESARY_040,Герб Доблести
 MSG_SFC_ITEM_ACCSESARY_041,Знак Чемпиона
 MSG_SFC_ITEM_ACCSESARY_042,Слеза Дракона
 MSG_SFC_ITEM_ACCSESARY_043,Ню Аркана
-MSG_SFC_ITEM_ACCSESARY_044,Уранианское Зеркало
+MSG_SFC_ITEM_ACCSESARY_044,Ураническое Зеркало
 MSG_SFC_ITEM_ACCSESARY_045,Понтийское Зеркало
 MSG_SFC_ITEM_ACCSESARY_046,Прометеево Зеркало
 MSG_SFC_ITEM_ACCSESARY_047,Гадесское Зеркало
