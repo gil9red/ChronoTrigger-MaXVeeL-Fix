@@ -97,7 +97,7 @@ MSG_EX_ITEM_96,Синие Латы
 MSG_EX_ITEM_97,Красные Латы
 MSG_EX_ITEM_98,Платиновый Жилет
 MSG_EX_ITEM_99,Эонский Костюм
-MSG_EX_ITEM_100,Броня Ворона
+MSG_EX_ITEM_100,Воронья Броня
 MSG_EX_ITEM_101,Рубиновая Броня
 MSG_EX_ITEM_102,Костюм Табана
 MSG_EX_ITEM_103,Плащ Зодиака

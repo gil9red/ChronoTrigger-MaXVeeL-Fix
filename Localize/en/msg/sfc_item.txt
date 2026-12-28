@@ -130,7 +130,7 @@ MSG_SFC_ITEM_ARMOR_017,Броня Новы
 MSG_SFC_ITEM_ARMOR_018,Призматическое Платье
 MSG_SFC_ITEM_ARMOR_019,Броня Лунного Света
 MSG_SFC_ITEM_ARMOR_020,Рубиновая Броня
-MSG_SFC_ITEM_ARMOR_021,Броня Ворона
+MSG_SFC_ITEM_ARMOR_021,Воронья Броня
 MSG_SFC_ITEM_ARMOR_022,Плащ Мрака
 MSG_SFC_ITEM_ARMOR_023,Белые Латы
 MSG_SFC_ITEM_ARMOR_024,Чёрные Латы
