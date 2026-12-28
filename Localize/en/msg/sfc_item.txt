@@ -122,7 +122,7 @@ MSG_SFC_ITEM_ARMOR_009,Тёмная Кольчуга
 MSG_SFC_ITEM_ARMOR_010,Туманная Мантия
 MSG_SFC_ITEM_ARMOR_011,Мезозойская Броня
 MSG_SFC_ITEM_ARMOR_012,Светящаяся Мантия
-MSG_SFC_ITEM_ARMOR_013,Сияющая Пластина
+MSG_SFC_ITEM_ARMOR_013,Сияющие Латы
 MSG_SFC_ITEM_ARMOR_014,Платиновый Жилет
 MSG_SFC_ITEM_ARMOR_015,Эонский Костюм
 MSG_SFC_ITEM_ARMOR_016,Плащ Зодиака
@@ -132,10 +132,10 @@ MSG_SFC_ITEM_ARMOR_019,Броня Лунного Света
 MSG_SFC_ITEM_ARMOR_020,Рубиновая Броня
 MSG_SFC_ITEM_ARMOR_021,Броня Ворона
 MSG_SFC_ITEM_ARMOR_022,Плащ Мрака
-MSG_SFC_ITEM_ARMOR_023,Белая Пластина
-MSG_SFC_ITEM_ARMOR_024,Чёрная Пластина
-MSG_SFC_ITEM_ARMOR_025,Синяя Пластина
-MSG_SFC_ITEM_ARMOR_026,Красная Пластина
+MSG_SFC_ITEM_ARMOR_023,Белые Латы
+MSG_SFC_ITEM_ARMOR_024,Чёрные Латы
+MSG_SFC_ITEM_ARMOR_025,Синие Латы
+MSG_SFC_ITEM_ARMOR_026,Красные Латы
 MSG_SFC_ITEM_ARMOR_027,Белый Жилет
 MSG_SFC_ITEM_ARMOR_028,Чёрный Жилет
 MSG_SFC_ITEM_ARMOR_029,Синий Жилет
@@ -145,7 +145,7 @@ MSG_SFC_ITEM_ARMOR_032,Костюм Табана
 MSG_SFC_ITEM_ARMOR_033,Драконьи Доспехи
 MSG_SFC_ITEM_ARMOR_034,Платье Рептита
 MSG_SFC_ITEM_ARMOR_035,Ящерские Доспехи
-MSG_SFC_ITEM_ARMOR_036,Королевская Пластина
+MSG_SFC_ITEM_ARMOR_036,Королевские Латы
 MSG_SFC_ITEM_ARMOR_037,Королевское Платье
 MSG_SFC_ITEM_ARMOR_038,Элементальный Щит
 MSG_SFC_ITEM_ARMOR_039,Мантия Теневого Пера
