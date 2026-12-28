@@ -274,9 +274,9 @@ MSG_ITEM_USEITEM_SUB_013,Восполняет HP и MP
 MSG_ITEM_USEITEM_SUB_014,Восполняет 200 HP\всей группе
 MSG_ITEM_USEITEM_SUB_015,Эффект Барьера
 MSG_ITEM_USEITEM_SUB_016,Эффект Щита
-MSG_ITEM_USEITEM_SUB_017,Навсегда увеличивает\Силу на 1
-MSG_ITEM_USEITEM_SUB_018,Навсегда увеличивает\Магию на 1
-MSG_ITEM_USEITEM_SUB_019,Навсегда увеличивает\Скорость на 1
+MSG_ITEM_USEITEM_SUB_017,Навсегда Сила +1
+MSG_ITEM_USEITEM_SUB_018,Навсегда Магия +1
+MSG_ITEM_USEITEM_SUB_019,Навсегда Скорость +1
 MSG_ITEM_USEITEM_SUB_020,Немного лечит HP\(Арена)
 MSG_ITEM_USEITEM_SUB_021,Атака техникой <ICON_FIRE>\(Арена)
 MSG_ITEM_USEITEM_SUB_022,Атака техникой <ICON_WATER>\(Арена)
