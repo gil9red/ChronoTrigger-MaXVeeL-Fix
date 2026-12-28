@@ -282,7 +282,7 @@ MSG_ITEM_USEITEM_SUB_021,Заставляет монстра\использов�
 MSG_ITEM_USEITEM_SUB_022,Заставляет монстра\использовать <ICON_WATER> технику
 MSG_ITEM_USEITEM_SUB_023,Заставляет монстра\использовать <ICON_SHADOW> технику
 MSG_ITEM_USEITEM_SUB_024,Заставляет монстра\использовать <ICON_LIGHT> технику
-MSG_ITEM_USEITEM_SUB_025,Временно увеличивает\Силу на 5
+MSG_ITEM_USEITEM_SUB_025,Временно Сила +5
 MSG_ITEM_USEITEM_SUB_026,Снижение урона
 MSG_ITEM_USEITEM_SUB_027,Урон ×4 при\критическом ударе
 MSG_ITEM_USEITEM_SUB_028,Восполняет 250 HP
