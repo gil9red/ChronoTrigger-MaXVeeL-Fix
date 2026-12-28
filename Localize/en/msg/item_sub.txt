@@ -176,9 +176,9 @@ MSG_ITEM_HELMET_SUB_013,Уменьшает <ICON_SHADOW> вдвое
 MSG_ITEM_HELMET_SUB_014,Иммунитет к статусам
 MSG_ITEM_HELMET_SUB_015,Авто-Щит
 MSG_ITEM_HELMET_SUB_016,Маг. защита +10
-MSG_ITEM_HELMET_SUB_017,Предотвращает Смятение
-MSG_ITEM_HELMET_SUB_018,Предотвращает Блокировку
-MSG_ITEM_HELMET_SUB_019,Предотвращает Стоп\и Замедление
+MSG_ITEM_HELMET_SUB_017,Защита от Смятения
+MSG_ITEM_HELMET_SUB_018,Защита от Блокировки
+MSG_ITEM_HELMET_SUB_019,Защита от Стоп\и Замедления
 MSG_ITEM_HELMET_SUB_020,Иммунитет к статусам
 MSG_ITEM_HELMET_SUB_021,???
 MSG_ITEM_HELMET_SUB_022,Авто-Ускорение
