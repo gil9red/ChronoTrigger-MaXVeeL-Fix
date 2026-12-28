@@ -115,7 +115,7 @@ MSG_EX_ITEM_114,Шлем Трицератопса
 MSG_EX_ITEM_115,Шлем Табана
 MSG_EX_ITEM_116,Сияющий Шлем
 MSG_EX_ITEM_117,Платиновый Шлем
-MSG_EX_ITEM_118,Шлем Судного Дня
+MSG_EX_ITEM_118,Шлем Рока
 MSG_EX_ITEM_119,Шлем Ясности
 MSG_EX_ITEM_120,Шлем Памяти
 MSG_EX_ITEM_121,Шляпа Времени
