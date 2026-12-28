@@ -277,14 +277,14 @@ MSG_ITEM_USEITEM_SUB_016,Эффект Щита
 MSG_ITEM_USEITEM_SUB_017,Навсегда увеличивает\Силу на 1
 MSG_ITEM_USEITEM_SUB_018,Навсегда увеличивает\Магию на 1
 MSG_ITEM_USEITEM_SUB_019,Навсегда увеличивает\Скорость на 1
-MSG_ITEM_USEITEM_SUB_020,Восполняет HP монстра
-MSG_ITEM_USEITEM_SUB_021,Заставляет монстра\использовать <ICON_FIRE> технику
-MSG_ITEM_USEITEM_SUB_022,Заставляет монстра\использовать <ICON_WATER> технику
-MSG_ITEM_USEITEM_SUB_023,Заставляет монстра\использовать <ICON_SHADOW> технику
-MSG_ITEM_USEITEM_SUB_024,Заставляет монстра\использовать <ICON_LIGHT> технику
-MSG_ITEM_USEITEM_SUB_025,Временно Сила +5
-MSG_ITEM_USEITEM_SUB_026,Снижение урона
-MSG_ITEM_USEITEM_SUB_027,Урон ×4 при\критическом ударе
+MSG_ITEM_USEITEM_SUB_020,Немного лечит HP\(Арена)
+MSG_ITEM_USEITEM_SUB_021,Атака техникой <ICON_FIRE>\(Арена)
+MSG_ITEM_USEITEM_SUB_022,Атака техникой <ICON_WATER>\(Арена)
+MSG_ITEM_USEITEM_SUB_023,Атака техникой <ICON_SHADOW>\(Арена)
+MSG_ITEM_USEITEM_SUB_024,Атака техникой <ICON_LIGHT>\(Арена)
+MSG_ITEM_USEITEM_SUB_025,Временно Сила +5\(Арена)
+MSG_ITEM_USEITEM_SUB_026,Снижение урона\(Арена)
+MSG_ITEM_USEITEM_SUB_027,Крит. урон ×4\(Арена)
 MSG_ITEM_USEITEM_SUB_028,Восполняет 250 HP
 MSG_ITEM_USEITEM_SUB_029,Лечит статусы
 MSG_ITEM_USEITEM_SUB_030,Восполняет 20 MP
