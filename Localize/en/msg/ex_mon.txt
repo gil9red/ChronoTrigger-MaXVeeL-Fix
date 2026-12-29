@@ -209,7 +209,7 @@ MSG_EX_BOSS_48,Атропос XR
 MSG_EX_BOSS_49,Материнский Мозг
 MSG_EX_BOSS_50,Дисплей
 MSG_EX_BOSS_51,Сын Солнца
-MSG_EX_BOSS_52,Проминенс
+MSG_EX_BOSS_52,Протуберанец
 MSG_EX_BOSS_53,Ржавый Тиран
 MSG_EX_BOSS_54,Якра XIII
 MSG_EX_BOSS_55,Мега-Мутант (верхняя часть)
