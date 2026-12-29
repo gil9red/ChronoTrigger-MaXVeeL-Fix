@@ -9,7 +9,7 @@ MSG_EX_MON_08,Копейщик
 MSG_EX_MON_09,Пещерный ловец
 MSG_EX_MON_10,Бутылка джинна
 MSG_EX_MON_11,Жук-носорог
-MSG_EX_MON_12,Броненосец
+MSG_EX_MON_12,Баундилло
 MSG_EX_MON_13,Пещерная летучая мышь
 MSG_EX_MON_14,Сайрус
 MSG_EX_MON_15,Синий бес
