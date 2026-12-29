@@ -67,6 +67,7 @@
 * [check_extra_space_near_new_line.py](scripts/check_extra_space_near_new_line.py) - скрипт для проверки лишних пробелов рядом с переводами строк реплик
 * [check_original_vs_fix_lines.py](scripts/check_original_vs_fix_lines.py) — сравнивает построчно оригинальный перевод (первый коммит) и последний, выводя данные в [check_original_vs_fix_lines.log](scripts/check_original_vs_fix_lines.py.log)
 * [check_seq.py](scripts/check_seq.py) — сравнивает последовательности фраз с идентификаторами. Позволило найти ошибки при редактуре
+* [check_structure.py](scripts/check_structure.py) - сравнивание файлы с файлами перевода немецкой и японской версиях
 * [check_speakers.py](scripts/count_speakers.py) - для сбора имен говорящих
 * [check_tags.py](scripts/check_tags.py) - проверка тегов в сравнении с русской и японской версиях
 * [check_too_long_answer_choices.py](scripts/check_too_long_answer_choices.py) - проверка длины ответов в вопросах
