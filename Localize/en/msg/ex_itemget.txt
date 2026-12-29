@@ -213,7 +213,7 @@ MSG_EX_ITEMGET_ACCSESARY_011,Сундуки: Пещера Хекрана и др
 MSG_EX_ITEMGET_ACCSESARY_012,Сундук: Горы Денадоро
 MSG_EX_ITEMGET_ACCSESARY_013,Сундук: Купол Аррис\Амулет: Синкрит
 MSG_EX_ITEMGET_ACCSESARY_014,Сундук: Горы Денадоро
-MSG_EX_ITEMGET_ACCSESARY_015,Запечатанный сундук: Купол Транн\Амулет: Флайклопс
+MSG_EX_ITEMGET_ACCSESARY_015,Запечатанный сундук: Купол Транн\Амулет: Летающий циклоп
 MSG_EX_ITEMGET_ACCSESARY_016,Начальное снаряжение: <NAME_LUC>
 MSG_EX_ITEMGET_ACCSESARY_017,Запечатанный сундук: Купол Транн
 MSG_EX_ITEMGET_ACCSESARY_018,Сундук: Заброшенная канализация
