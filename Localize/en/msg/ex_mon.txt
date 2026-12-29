@@ -43,7 +43,7 @@ MSG_EX_MON_42,Изгой
 MSG_EX_MON_43,Роундилло-бомбардир
 MSG_EX_MON_44,Жонглёр
 MSG_EX_MON_45,Рыцарь-призрак
-MSG_EX_MON_46,Жнец плоти
+MSG_EX_MON_46,Жнец Плоти
 MSG_EX_MON_47,Падший
 MSG_EX_MON_48,Душа
 MSG_EX_MON_49,Падший + Душа
