@@ -164,7 +164,7 @@ MSG_EX_BOSS_03,Танк-Дракон (колесо)
 MSG_EX_BOSS_04,Танк-Дракон (корпус)
 MSG_EX_BOSS_05,Страж
 MSG_EX_BOSS_06,Капсула
-MSG_EX_BOSS_07,Краули
+MSG_EX_BOSS_07,Кроули
 MSG_EX_BOSS_08,R-серия
 MSG_EX_BOSS_09,Хекран
 MSG_EX_BOSS_10,Оззи
