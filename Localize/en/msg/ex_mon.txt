@@ -11,7 +11,7 @@ MSG_EX_MON_10,Бутылка джинна
 MSG_EX_MON_11,Жук-носорог
 MSG_EX_MON_12,Броненосец
 MSG_EX_MON_13,Пещерная летучая мышь
-MSG_EX_MON_14,Кирус
+MSG_EX_MON_14,Сайрус
 MSG_EX_MON_15,Синий бес
 MSG_EX_MON_16,Зелёный бес
 MSG_EX_MON_17,Роундилло
