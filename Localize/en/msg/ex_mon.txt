@@ -69,7 +69,7 @@ MSG_EX_MON_68,Версия 3.0
 MSG_EX_MON_69,Кислота
 MSG_EX_MON_70,Щёлочь
 MSG_EX_MON_71,Кровавый желток
-MSG_EX_MON_72,Мрачный
+MSG_EX_MON_72,Макабр
 MSG_EX_MON_73,Отладчик +
 MSG_EX_MON_74,Версия 4.0
 MSG_EX_MON_75,Лазерный страж
