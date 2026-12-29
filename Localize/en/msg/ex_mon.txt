@@ -233,7 +233,7 @@ MSG_EX_BOSS_72,Лавос (правая рука)
 MSG_EX_BOSS_73,Капсула Лавоса
 MSG_EX_BOSS_74,Центральная капсула
 MSG_EX_BOSS_75,Ядро Лавоса
-MSG_EX_BOSS_76,Золотой молот
+MSG_EX_BOSS_76,Золотой Молот
 MSG_EX_BOSS_77,Страж Ню
 MSG_EX_BOSS_78,Мастер Ню
 MSG_EX_BOSS_79,Археоклык (старший)
