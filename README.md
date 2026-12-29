@@ -77,6 +77,7 @@
 * [collect_all_replicas_AYL_JP.py](scripts/collect_all_replicas_AYL_JP.py) - скрипт для сбора всех реплик NAME_AYL из японской версии
 * [collect_localize_files_to_one.py](scripts/collect_localize_files_to_one.py) — собирает файлы локализации (есть исключения) в один файл для удобства проверки моделью ИИ
 * [create_patch_ctp.py](scripts/create_patch_ctp.py) — собирает папку [Localize/](Localize/) в zip-архив (расширение `.ctp`) для [CTExplore](https://www.nexusmods.com/chronotrigger/mods/29?tab=files) (v1.4 или новее)
+* [fix_item_empty.py](scripts/fix_item_empty.py) - скрипт для замены строк в [item.txt](Localize/en/msg/item.txt) с значением номеров строк на пустые строки как в оригинальных
 * [fix_yo.py](scripts/fix_yo.py) - поиск и замена на ё
 * [find_icon_button_space_tags.py](scripts/find_icon_button_space_tags.py) - скрипт для поиска определенных тегов
 * [first_and_last_commits.py](scripts/first_and_last_commits.py) - скрипт для вывода даты первого и последнего коммитов
