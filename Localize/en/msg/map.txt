@@ -90,7 +90,7 @@ MSG_FIELD_KODAI_13,Деревенская площадь
 MSG_FIELD_KODAI_14,Северный мыс
 MSG_FIELD_KODAI_15,Святилище Солнца
 MSG_FIELD_KODAI_16,Чёрный Омен
-MSG_FIELD_OTHER_01,Конец времён
+MSG_FIELD_OTHER_01,Конец Времён
 MSG_FIELD_OTHER_02,? ? ?
 MSG_FIELD_MENU_01,Трюс
 MSG_FIELD_MENU_02,Медина
