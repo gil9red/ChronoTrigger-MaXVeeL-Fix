@@ -119,7 +119,7 @@ MSG_EX_MON_118,Металлический мутант
 MSG_EX_MON_119,Летающий циклоп
 MSG_EX_MON_120,Кибот
 MSG_EX_MON_121,Гидраконда
-MSG_EX_MON_122,Жировая туша
+MSG_EX_MON_122,Толстый зверь
 MSG_EX_MON_123,Нарбл
 MSG_EX_MON_124,Гадж
 MSG_EX_MON_125,Ню
