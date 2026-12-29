@@ -244,7 +244,7 @@ MSG_EX_BOSS_83,Бывший король Далтон
 MSG_EX_BOSS_84,Стальная тень
 MSG_EX_BOSS_85,Алебастровая тень
 MSG_EX_BOSS_86,Багровая тень
-MSG_EX_BOSS_87,Яйцеуничтожитель
+MSG_EX_BOSS_87,Уничтожитель Яиц
 MSG_EX_BOSS_88,Пожиратель Снов
 MSG_EX_BOSS_89,
 MSG_EX_BOSS_90,
