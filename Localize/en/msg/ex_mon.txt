@@ -96,7 +96,7 @@ MSG_EX_MON_95,Обломки
 MSG_EX_MON_96,Бомбовая птица
 MSG_EX_MON_97,Каменный бес
 MSG_EX_MON_98,Горгулья
-MSG_EX_MON_99,Смертельная лилия
+MSG_EX_MON_99,Смертельная Лилия
 MSG_EX_MON_100,Джинн
 MSG_EX_MON_101,Гуль
 MSG_EX_MON_102,Фанатик-маг
