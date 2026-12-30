@@ -63,7 +63,7 @@ MSG_EX_MON_62,Истребитель
 MSG_EX_MON_63,Жук
 MSG_EX_MON_64,Версия 2.0
 MSG_EX_MON_65,Дондраго
-MSG_EX_MON_66,Яичная слизь
+MSG_EX_MON_66,Яичная Слизь
 MSG_EX_MON_67,Отладчик
 MSG_EX_MON_68,Версия 3.0
 MSG_EX_MON_69,Кислота
