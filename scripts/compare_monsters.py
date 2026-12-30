@@ -20,6 +20,8 @@ NAME_WIDTH: int = len(max(FILES, key=len))
 IGNORE_JA: set[str] = {"", "???", "Dummy", "ダミー", "空き"}
 IGNORE_RU: set[str] = {"", "???", "Dummy", "Макет", "Пусто"}
 
+SKIP_JA: set[str] = {"ジャリー", "魔王", "恐竜人"}
+
 
 def read_lines(path: Path) -> list[str]:
     with path.open("r", encoding="utf-8-sig") as f:
@@ -33,18 +35,28 @@ def extract_value(line: str, is_keyed: bool) -> str:
 
 
 def main() -> None:
-    grouped: dict[str, dict[str, set[str]]] = defaultdict(lambda: defaultdict(set))
+    grouped: dict[str, dict[str, set[tuple[str, int]]]] = defaultdict(
+        lambda: defaultdict(set)
+    )
 
     for fname in FILES:
         ru_lines: list[str] = read_lines(RU_DIR / fname)
         ja_lines: list[str] = read_lines(JA_DIR / fname)
         is_keyed: bool = fname == "ex_mon.txt"
 
-        for ru_raw_line, ja_raw_line in zip(ru_lines, ja_lines):
+        for num, (ru_raw_line, ja_raw_line) in enumerate(
+            zip(ru_lines, ja_lines),
+            start=1,
+        ):
             ja_val: str = extract_value(ja_raw_line, is_keyed)
             ru_val: str = extract_value(ru_raw_line, is_keyed)
-            if ja_val not in IGNORE_JA and ru_val not in IGNORE_RU and ru_val:
-                grouped[ja_val][fname].add(ru_val)
+            if (
+                ja_val not in IGNORE_JA
+                and ja_val not in SKIP_JA
+                and ru_val not in IGNORE_RU
+                and ru_val
+            ):
+                grouped[ja_val][fname].add((ru_val, num))
 
     diffs: int = 0
     for ja_name, file_map in grouped.items():
@@ -53,7 +65,8 @@ def main() -> None:
 
         all_variants: set[str] = set()
         for names in file_map.values():
-            all_variants.update(names)
+            for name, _ in names:
+                all_variants.add(name)
 
         if len({v.lower() for v in all_variants}) < 2:
             continue
@@ -63,8 +76,14 @@ def main() -> None:
             f"\n[{ja_name}] regex: '{'|'.join(re.escape(item) for item in all_variants)}'"
         )
         for fname in FILES:
-            if fname in file_map:
-                print(f"  {fname:<{NAME_WIDTH}} : {', '.join(sorted(file_map[fname]))}")
+            if fname not in file_map:
+                continue
+
+            found: list[str] = [
+                f"{name} (l:{line})"
+                for name, line in sorted(file_map[fname], key=lambda item: item[1])
+            ]
+            print(f"  {fname:<{NAME_WIDTH}} : {', '.join(found)}")
 
     print(f"\nГотово! Найдено расхождений по смыслу: {diffs}")
 
