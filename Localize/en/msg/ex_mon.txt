@@ -16,7 +16,7 @@ MSG_EX_MON_15,Синий бес
 MSG_EX_MON_16,Зелёный бес
 MSG_EX_MON_17,Роундилло
 MSG_EX_MON_18,Фьендилло
-MSG_EX_MON_19,Бесовский ястреб
+MSG_EX_MON_19,Бес-ястреб
 MSG_EX_MON_20,Всадник на Роундилло
 MSG_EX_MON_21,Синий Орлёнок
 MSG_EX_MON_22,Нага
