@@ -26,6 +26,7 @@ FILES: set[str] = {
     "tech.txt",
     "sfc_tec.txt",
 }
+KEYED: set[str] = {"ex_mon.txt", "map.txt"}
 NAME_WIDTH: int = len(max(FILES, key=len))
 
 IGNORE_JA: set[str] = {"", "???", "Dummy", "ダミー", "空き"}
@@ -53,7 +54,7 @@ def main() -> None:
     for fname in FILES:
         ru_lines: list[str] = read_lines(RU_DIR / fname)
         ja_lines: list[str] = read_lines(JA_DIR / fname)
-        is_keyed: bool = fname in ["ex_mon.txt", "map.txt", ]
+        is_keyed: bool = fname in KEYED
 
         for num, (ru_raw_line, ja_raw_line) in enumerate(
             zip(ru_lines, ja_lines),
