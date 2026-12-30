@@ -3,7 +3,7 @@
 
 __author__ = "ipetrash"
 
-
+import re
 from collections import defaultdict
 from pathlib import Path
 
@@ -59,7 +59,9 @@ def main() -> None:
             continue
 
         diffs += 1
-        print(f"\n[{ja_name}]")
+        print(
+            f"\n[{ja_name}] regex: '{'|'.join(re.escape(item) for item in all_variants)}'"
+        )
         for fname in FILES:
             if fname in file_map:
                 print(f"  {fname:<{NAME_WIDTH}} : {', '.join(sorted(file_map[fname]))}")
