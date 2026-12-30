@@ -1,16 +1,16 @@
 MSG_EX_MON_01,Гато
 MSG_EX_MON_02,Мухомор
 MSG_EX_MON_03,Скарабей
-MSG_EX_MON_04,Позолоченный колокольчик
-MSG_EX_MON_05,Королевский страж
+MSG_EX_MON_04,Позолоченный Колокольчик
+MSG_EX_MON_05,Королевский Страж
 MSG_EX_MON_06,Часовой
 MSG_EX_MON_07,Тюремщик
 MSG_EX_MON_08,Копейщик
 MSG_EX_MON_09,Пещерный Охотник
-MSG_EX_MON_10,Бутылка джинна
+MSG_EX_MON_10,Бутылка Джинна
 MSG_EX_MON_11,Жук-носорог
 MSG_EX_MON_12,Баундилло
-MSG_EX_MON_13,Пещерная летучая мышь
+MSG_EX_MON_13,Пещерная Летучая Мышь
 MSG_EX_MON_14,Сайрус
 MSG_EX_MON_15,Синий бес
 MSG_EX_MON_16,Зелёный бес
@@ -23,20 +23,20 @@ MSG_EX_MON_22,Нага
 MSG_EX_MON_23,Гадюка
 MSG_EX_MON_24,Дьябло
 MSG_EX_MON_25,Мелкий Бес (синий)
-MSG_EX_MON_26,Бешеная летучая мышь
+MSG_EX_MON_26,Бешеная Летучая Мышь
 MSG_EX_MON_27,Скелет
 MSG_EX_MON_28,Оган
 MSG_EX_MON_29,Оган (с молотом)
 MSG_EX_MON_30,Колокольчик
 MSG_EX_MON_31,Наёмник
-MSG_EX_MON_32,Съедобная лягушка
+MSG_EX_MON_32,Съедобная Лягушка
 MSG_EX_MON_33,Клыкастый Зуб
 MSG_EX_MON_34,Гримлинг
-MSG_EX_MON_35,Вампирская летучая мышь
+MSG_EX_MON_35,Вампирская Летучая Мышь
 MSG_EX_MON_36,Мелкий Бес (фиолетовый)
 MSG_EX_MON_37,Слуга (меч)
 MSG_EX_MON_38,Слуга (арбалет)
-MSG_EX_MON_39,Синяя горгулья
+MSG_EX_MON_39,Синяя Горгулья
 MSG_EX_MON_40,Точка сохранения
 MSG_EX_MON_41,Колдун
 MSG_EX_MON_42,Изгой
@@ -52,9 +52,9 @@ MSG_EX_MON_51,Гнусный Столб
 MSG_EX_MON_52,Эцитозавр
 MSG_EX_MON_53,Эцитоникс
 MSG_EX_MON_54,Ящеродактиль
-MSG_EX_MON_55,Ископаемая обезьяна
+MSG_EX_MON_55,Ископаемая Обезьяна
 MSG_EX_MON_56,Охотник Руин
-MSG_EX_MON_57,Цветочный ужас
+MSG_EX_MON_57,Цветочный Ужас
 MSG_EX_MON_58,Кратер
 MSG_EX_MON_59,Тень
 MSG_EX_MON_60,Мутант
@@ -68,16 +68,16 @@ MSG_EX_MON_67,Отладчик
 MSG_EX_MON_68,Версия 3.0
 MSG_EX_MON_69,Кислота
 MSG_EX_MON_70,Щёлочь
-MSG_EX_MON_71,Кровавый желток
+MSG_EX_MON_71,Кровавый Желток
 MSG_EX_MON_72,Макабр
 MSG_EX_MON_73,Отладчик +
 MSG_EX_MON_74,Версия 4.0
-MSG_EX_MON_75,Лазерный страж
+MSG_EX_MON_75,Лазерный Страж
 MSG_EX_MON_76,Рептит (зелёный)
 MSG_EX_MON_77,Килвала
-MSG_EX_MON_78,Гребенчатый спринтер
-MSG_EX_MON_79,Доисторическая лягушка
-MSG_EX_MON_80,Ионное облако
+MSG_EX_MON_78,Гребенчатый Спринтер
+MSG_EX_MON_79,Доисторическая Лягушка
+MSG_EX_MON_80,Ионное Облако
 MSG_EX_MON_81,Золотой Орлёнок
 MSG_EX_MON_82,Красный Орлёнок
 MSG_EX_MON_83,Бао Бао
@@ -85,7 +85,7 @@ MSG_EX_MON_84,Эцитовый Долгоносик
 MSG_EX_MON_85,Мегазавр
 MSG_EX_MON_86,Мохнатый
 MSG_EX_MON_87,Раффлезия
-MSG_EX_MON_88,Пещерная обезьяна
+MSG_EX_MON_88,Пещерная Обезьяна
 MSG_EX_MON_89,Авиарекс
 MSG_EX_MON_90,Сланцевик
 MSG_EX_MON_91,Теразавр
@@ -94,15 +94,15 @@ MSG_EX_MON_93,Рептит (фиолетовый)
 MSG_EX_MON_94,Грязевой Зверь
 MSG_EX_MON_95,Щебень
 MSG_EX_MON_96,Бомбовая Птица
-MSG_EX_MON_97,Каменный бес
+MSG_EX_MON_97,Каменный Бес
 MSG_EX_MON_98,Горгулья
 MSG_EX_MON_99,Смертельная Лилия
 MSG_EX_MON_100,Джинн
 MSG_EX_MON_101,Гуль
 MSG_EX_MON_102,Фанатик-Маг
 MSG_EX_MON_103,Разведчик
-MSG_EX_MON_104,Красный разведчик
-MSG_EX_MON_105,Синий разведчик
+MSG_EX_MON_104,Красный Разведчик
+MSG_EX_MON_105,Синий Разведчик
 MSG_EX_MON_106,Монах
 MSG_EX_MON_107,Воин
 MSG_EX_MON_108,Далтонит
@@ -115,7 +115,7 @@ MSG_EX_MON_114,Синкрит
 MSG_EX_MON_115,Панель
 MSG_EX_MON_116,Наблюдатель
 MSG_EX_MON_117,Кочевник
-MSG_EX_MON_118,Металлический мутант
+MSG_EX_MON_118,Металлический Мутант
 MSG_EX_MON_119,Летающий циклоп
 MSG_EX_MON_120,Кибот
 MSG_EX_MON_121,Гидраконда
@@ -130,32 +130,32 @@ MSG_EX_MON_129,Спеккио
 MSG_EX_MON_130,Спеккио
 MSG_EX_MON_131,Спеккио
 MSG_EX_MON_132,Изгнанник
-MSG_EX_MON_133,Сланцевый бес
-MSG_EX_MON_134,Розовый бес
+MSG_EX_MON_133,Сланцевый Бес
+MSG_EX_MON_134,Розовый Бес
 MSG_EX_MON_135,Чудо-камень
-MSG_EX_MON_136,Смертельный ползун
+MSG_EX_MON_136,Смертельный Ползун
 MSG_EX_MON_137,Джекпот
-MSG_EX_MON_138,Вождь оганов
+MSG_EX_MON_138,Вождь Оганов
 MSG_EX_MON_139,Молодой Оган
 MSG_EX_MON_140,Молодой Оган (с молотом)
 MSG_EX_MON_141,Король-лягушка
 MSG_EX_MON_142,Ужасная Крыса
-MSG_EX_MON_143,Чёрная летучая мышь
+MSG_EX_MON_143,Чёрная Летучая Мышь
 MSG_EX_MON_144,Хризозавр
 MSG_EX_MON_145,Птерраникс
-MSG_EX_MON_146,Двойная змея
+MSG_EX_MON_146,Двойная Змея
 MSG_EX_MON_147,Жук-геркулес
 MSG_EX_MON_148,Нефритовая Крылатка
 MSG_EX_MON_149,Страж Смерти
-MSG_EX_MON_150,Костяной рыцарь
+MSG_EX_MON_150,Костяной Рыцарь
 MSG_EX_MON_151,Ловец Душ
-MSG_EX_MON_152,Маг хаоса
-MSG_EX_MON_153,Снежный зверь
-MSG_EX_MON_154,Красный гадж
-MSG_EX_MON_155,Огненный шар
+MSG_EX_MON_152,Маг Хаоса
+MSG_EX_MON_153,Снежный Зверь
+MSG_EX_MON_154,Красный Гадж
+MSG_EX_MON_155,Огненный Шар
 MSG_EX_MON_156,Прототип
 MSG_EX_MON_157,Искатель
-MSG_EX_MON_158,Железная дева
+MSG_EX_MON_158,Железная Дева
 MSG_EX_MON_159,
 MSG_EX_MON_160,
 MSG_EX_BOSS_01,Якра
@@ -184,7 +184,7 @@ MSG_EX_BOSS_23,Низбел II
 MSG_EX_BOSS_24,Азала
 MSG_EX_BOSS_25,Чёрный Тиран
 MSG_EX_BOSS_26,Голем
-MSG_EX_BOSS_27,Грязевой бес
+MSG_EX_BOSS_27,Грязевой Бес
 MSG_EX_BOSS_28,Синий Грязевой Зверь
 MSG_EX_BOSS_29,Красный Грязевой Зверь
 MSG_EX_BOSS_30,Гига Гайя
@@ -238,12 +238,12 @@ MSG_EX_BOSS_77,Страж Ню
 MSG_EX_BOSS_78,Мастер Ню
 MSG_EX_BOSS_79,Археоклык (старший)
 MSG_EX_BOSS_80,Археоклык (младший)
-MSG_EX_BOSS_81,Мастер оружия
+MSG_EX_BOSS_81,Мастер Оружия
 MSG_EX_BOSS_82,Клинконосец
 MSG_EX_BOSS_83,Бывший король Далтон
-MSG_EX_BOSS_84,Стальная тень
-MSG_EX_BOSS_85,Алебастровая тень
-MSG_EX_BOSS_86,Багровая тень
+MSG_EX_BOSS_84,Стальная Тень
+MSG_EX_BOSS_85,Алебастровая Тень
+MSG_EX_BOSS_86,Багровая Тень
 MSG_EX_BOSS_87,Уничтожитель Яиц
 MSG_EX_BOSS_88,Пожиратель Снов
 MSG_EX_BOSS_89,
