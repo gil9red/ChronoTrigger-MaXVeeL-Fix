@@ -192,7 +192,7 @@ MSG_EX_BOSS_31,Защитная рука
 MSG_EX_BOSS_32,Атакующая рука
 MSG_EX_BOSS_33,Далтон
 MSG_EX_BOSS_34,Лавос
-MSG_EX_BOSS_35,Голем-повелитель
+MSG_EX_BOSS_35,Повелитель Големов
 MSG_EX_BOSS_36,Король Далтон
 MSG_EX_BOSS_37,<NAME_MAG>
 MSG_EX_BOSS_38,Порождение Лавоса (пасть)
