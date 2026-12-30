@@ -86,7 +86,7 @@ MSG_EX_MON_85,Мегазавр
 MSG_EX_MON_86,Мохнатый
 MSG_EX_MON_87,Раффлезия
 MSG_EX_MON_88,Пещерная обезьяна
-MSG_EX_MON_89,Королевская птица
+MSG_EX_MON_89,Авиарекс
 MSG_EX_MON_90,Сланец
 MSG_EX_MON_91,Теразавр
 MSG_EX_MON_92,Вулканит
