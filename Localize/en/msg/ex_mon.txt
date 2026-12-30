@@ -21,7 +21,7 @@ MSG_EX_MON_20,Всадник на Роундилло
 MSG_EX_MON_21,Синий Орлёнок
 MSG_EX_MON_22,Нага
 MSG_EX_MON_23,Гадюка
-MSG_EX_MON_24,Дьявол
+MSG_EX_MON_24,Дьябло
 MSG_EX_MON_25,Мелкий бес (синий)
 MSG_EX_MON_26,Бешеная летучая мышь
 MSG_EX_MON_27,Скелет
