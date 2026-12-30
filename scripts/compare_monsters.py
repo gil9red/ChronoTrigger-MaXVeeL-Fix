@@ -20,7 +20,7 @@ NAME_WIDTH: int = len(max(FILES, key=len))
 IGNORE_JA: set[str] = {"", "???", "Dummy", "ダミー", "空き"}
 IGNORE_RU: set[str] = {"", "???", "Dummy", "Макет", "Пусто"}
 
-SKIP_JA: set[str] = {"ジャリー", "魔王", "恐竜人"}
+SKIP_JA: set[str] = {"ジャリー", "魔王", "恐竜人", "魔王のしもべ"}
 
 
 def read_lines(path: Path) -> list[str]:
