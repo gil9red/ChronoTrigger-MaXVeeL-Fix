@@ -80,7 +80,7 @@ def main() -> None:
             for name, _ in names:
                 all_variants.add(name)
 
-        if len({v.lower() for v in all_variants}) < 2:
+        if len(all_variants) < 2:
             continue
 
         diffs += 1

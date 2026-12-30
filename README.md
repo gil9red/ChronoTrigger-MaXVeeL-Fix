@@ -77,7 +77,7 @@
 * [collect_all_replicas_AYL.py](scripts/collect_all_replicas_AYL.py) - скрипт для сбора всех реплик NAME_AYL
 * [collect_all_replicas_AYL_JP.py](scripts/collect_all_replicas_AYL_JP.py) - скрипт для сбора всех реплик NAME_AYL из японской версии
 * [collect_localize_files_to_one.py](scripts/collect_localize_files_to_one.py) — собирает файлы локализации (есть исключения) в один файл для удобства проверки моделью ИИ
-* [compare_monsters.py](scripts/compare_ru_names_by_ja.py) - собирает оригинальные названия из файлов (ex_mon.txt, monster.txt, sfc_mon.txt) и проверяет их название из файлов перевода, игнорируя регистр
+* [compare_monsters.py](scripts/compare_ru_names_by_ja.py) - собирает оригинальные названия из файлов (ex_mon.txt, monster.txt, sfc_mon.txt) и проверяет их название из файлов перевода, соблюдая регистр
 * [create_patch_ctp.py](scripts/create_patch_ctp.py) — собирает папку [Localize/](Localize/) в zip-архив (расширение `.ctp`) для [CTExplore](https://www.nexusmods.com/chronotrigger/mods/29?tab=files) (v1.4 или новее)
 * [fix_item_empty.py](scripts/fix_item_empty.py) - скрипт для замены строк в [item.txt](Localize/en/msg/item.txt) с значением номеров строк на пустые строки как в оригинальных
 * [fix_yo.py](scripts/fix_yo.py) - поиск и замена на ё
