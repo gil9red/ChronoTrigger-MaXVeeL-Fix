@@ -14,7 +14,18 @@ JA_DIR: Path = Path(
     r"C:\Users\ipetrash\Downloads\CT_Explore v1.4.zip-29-1-4-1714538134\CT_Explore v1.4\ChronoTrigger\out\Localize\ja\msg"
 )
 
-FILES: list[str] = ["ex_mon.txt", "monster.txt", "sfc_mon.txt"]
+FILES: set[str] = {
+    # Монстры
+    "ex_mon.txt",
+    "monster.txt",
+    "sfc_mon.txt",
+    # Места
+    "map.txt",
+    "w_map.txt",
+    # Техники
+    "tech.txt",
+    "sfc_tec.txt",
+}
 NAME_WIDTH: int = len(max(FILES, key=len))
 
 IGNORE_JA: set[str] = {"", "???", "Dummy", "ダミー", "空き"}
@@ -42,7 +53,7 @@ def main() -> None:
     for fname in FILES:
         ru_lines: list[str] = read_lines(RU_DIR / fname)
         ja_lines: list[str] = read_lines(JA_DIR / fname)
-        is_keyed: bool = fname == "ex_mon.txt"
+        is_keyed: bool = fname in ["ex_mon.txt", "map.txt", ]
 
         for num, (ru_raw_line, ja_raw_line) in enumerate(
             zip(ru_lines, ja_lines),
