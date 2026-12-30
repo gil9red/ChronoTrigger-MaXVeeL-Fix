@@ -8,7 +8,7 @@ MSG_EX_ITEMGET_WEAPON_006,Обмен: Хижина в деревне Иока
 MSG_EX_ITEMGET_WEAPON_007,
 MSG_EX_ITEMGET_WEAPON_008,Обмен: Хижина в деревне Иока\Амулет: Мегазавр
 MSG_EX_ITEMGET_WEAPON_009,Магазины: Алгетти и др.
-MSG_EX_ITEMGET_WEAPON_010,Магазин: Каджар\Амулет: Бомбер Бёрд
+MSG_EX_ITEMGET_WEAPON_010,Магазин: Каджар\Амулет: Бомбовая Птица
 MSG_EX_ITEMGET_WEAPON_011,Магазин: Выжившая деревня\Сундук: Океанский Дворец
 MSG_EX_ITEMGET_WEAPON_012,Сундук: Пик Смерти
 MSG_EX_ITEMGET_WEAPON_013,Запечатанный сундук: Северные руины
