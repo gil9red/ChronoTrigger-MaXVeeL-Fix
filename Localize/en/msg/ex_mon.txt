@@ -53,7 +53,7 @@ MSG_EX_MON_52,Эцитозавр
 MSG_EX_MON_53,Эцитоникс
 MSG_EX_MON_54,Ящеродактиль
 MSG_EX_MON_55,Ископаемая обезьяна
-MSG_EX_MON_56,Ловец руин
+MSG_EX_MON_56,Охотник Руин
 MSG_EX_MON_57,Цветочный ужас
 MSG_EX_MON_58,Кратер
 MSG_EX_MON_59,Тень
