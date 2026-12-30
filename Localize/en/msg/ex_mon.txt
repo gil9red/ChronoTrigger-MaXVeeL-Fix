@@ -110,7 +110,7 @@ MSG_EX_MON_109,Байт
 MSG_EX_MON_110,Турель
 MSG_EX_MON_111,Щитоносец
 MSG_EX_MON_112,Мартелло
-MSG_EX_MON_113,Клыкастый зверь
+MSG_EX_MON_113,Клыкастый Зверь
 MSG_EX_MON_114,Синкрит
 MSG_EX_MON_115,Панель
 MSG_EX_MON_116,Наблюдатель
