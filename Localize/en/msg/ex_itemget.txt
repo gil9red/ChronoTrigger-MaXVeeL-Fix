@@ -294,7 +294,7 @@ MSG_EX_ITEMGET_IMPORTANT_000,
 MSG_EX_ITEMGET_IMPORTANT_001,Выиграно: Рептит и др.
 MSG_EX_ITEMGET_IMPORTANT_002,Выиграно: Бао Бао и др.
 MSG_EX_ITEMGET_IMPORTANT_003,Выиграно: Гребенчатый спринтер и др.
-MSG_EX_ITEMGET_IMPORTANT_004,Выиграно: Золотой орлёнок и др.
+MSG_EX_ITEMGET_IMPORTANT_004,Выиграно: Золотой Орлёнок и др.
 MSG_EX_ITEMGET_IMPORTANT_005,Событие: Купол Аррис
 MSG_EX_ITEMGET_IMPORTANT_006,Событие: Купол Аррис
 MSG_EX_ITEMGET_IMPORTANT_007,Событие: Площадь Линэ
