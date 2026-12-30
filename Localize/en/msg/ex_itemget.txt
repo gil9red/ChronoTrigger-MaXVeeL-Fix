@@ -2,7 +2,7 @@ MSG_EX_ITEMGET_WEAPON_000,
 MSG_EX_ITEMGET_WEAPON_001,Начальное снаряжение: <NAME_CRO>
 MSG_EX_ITEMGET_WEAPON_002,Магазины: Площадь Линэ и др.
 MSG_EX_ITEMGET_WEAPON_003,Магазины: Трюс и др.\Сундук: Собор Манолии
-MSG_EX_ITEMGET_WEAPON_004,Магазин: Площадь Линэ\Сундуки: Башни Тюрьмы\Зона 16
+MSG_EX_ITEMGET_WEAPON_004,Магазин: Площадь Линэ\Сундуки: Башни Тюрьмы\Проспект 16
 MSG_EX_ITEMGET_WEAPON_005,Магазины: Трюс и др.
 MSG_EX_ITEMGET_WEAPON_006,Обмен: Хижина в деревне Иока
 MSG_EX_ITEMGET_WEAPON_007,
@@ -17,7 +17,7 @@ MSG_EX_ITEMGET_WEAPON_015,Сундуки: Заброшенная канализ�
 MSG_EX_ITEMGET_WEAPON_016,Событие: Победа над Слэшем
 MSG_EX_ITEMGET_WEAPON_017,Начальное снаряжение: <NAME_MAR>
 MSG_EX_ITEMGET_WEAPON_018,Магазины: Трюс и др.
-MSG_EX_ITEMGET_WEAPON_019,Сундук: Зона 16
+MSG_EX_ITEMGET_WEAPON_019,Сундук: Проспект 16
 MSG_EX_ITEMGET_WEAPON_020,Магазины: Трюс и др.\Сундук: Заброшенная фабрика
 MSG_EX_ITEMGET_WEAPON_021,Обмен: Хижина в деревне Иока
 MSG_EX_ITEMGET_WEAPON_022,Обмен: Хижина в деревне Иока\Амулет: Раффлезия
@@ -221,7 +221,7 @@ MSG_EX_ITEMGET_ACCSESARY_019,Сундук: Коготь Гиганта
 MSG_EX_ITEMGET_ACCSESARY_020,Событие: Охотничьи Угодья\Амулет: Низбел\Низбел II
 MSG_EX_ITEMGET_ACCSESARY_021,Запечатанный сундук: Купол Бангор
 MSG_EX_ITEMGET_ACCSESARY_022,Событие: Святилище Фионы
-MSG_EX_ITEMGET_ACCSESARY_023,Сундуки: Зона 16 и др.
+MSG_EX_ITEMGET_ACCSESARY_023,Сундуки: Проспект 16 и др.
 MSG_EX_ITEMGET_ACCSESARY_024,Начальное снаряжение: <NAME_AYL>
 MSG_EX_ITEMGET_ACCSESARY_025,Сундуки: Собор Манолии и др.
 MSG_EX_ITEMGET_ACCSESARY_026,Событие: Каджар
@@ -304,7 +304,7 @@ MSG_EX_ITEMGET_IMPORTANT_010,Событие: Конец Времён
 MSG_EX_ITEMGET_IMPORTANT_011,Событие: Резиденция Хораса
 MSG_EX_ITEMGET_IMPORTANT_012,Событие: Замок Гардии (Средние века)\Остановка Улитки
 MSG_EX_ITEMGET_IMPORTANT_013,Событие: Деревня Иока
-MSG_EX_ITEMGET_IMPORTANT_014,Сундук: Зона 32
+MSG_EX_ITEMGET_IMPORTANT_014,Сундук: Проспект 32
 MSG_EX_ITEMGET_IMPORTANT_015,Событие: Храм Солнца
 MSG_EX_ITEMGET_IMPORTANT_016,Событие: Святилище Солнца
 MSG_EX_ITEMGET_IMPORTANT_017,Событие: Алгетти

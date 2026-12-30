@@ -23,7 +23,7 @@ MSG_EXTRA_BGM_22,Скрытая правда
 MSG_EXTRA_BGM_23,Критический момент
 MSG_EXTRA_BGM_24,Пустынный мир
 MSG_EXTRA_BGM_25,Тайна прошлого
-MSG_EXTRA_BGM_26,Зона 16
+MSG_EXTRA_BGM_26,Проспект 16
 MSG_EXTRA_BGM_27,Те, кто потерял волю к жизни
 MSG_EXTRA_BGM_28,Тема Лавоса
 MSG_EXTRA_BGM_29,Последний день мира
