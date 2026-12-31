@@ -5,6 +5,9 @@ __author__ = "ipetrash"
 
 
 import re
+from common import update_replicas
+
+DEBUT_MSG_ID: str = "FLD_MESK0_058"
 
 TEXT: str = r"""
 #S1-S3,12345678901234567890\<S1>1\<S2>2\<S3>3
@@ -25,9 +28,11 @@ FLD_CMES2_095,<NAME_AYL>: Буха-а... !
 FLD_CMES2_097,<NAME_AYL>: <NICK_CRO> ещё может пить?\<NAME_AYL> больше не может...
 FLD_CMES2_121,<NAME_AYL>: Хр-р-р... Хр-р-р! *храп*
 
+
 """
 
-replicas: dict[tuple[str, int], str] = dict()
+replicas: dict[str, str] = {}
+replicas_with_hash: dict[tuple[str, int], str] = dict()
 for line in TEXT.splitlines():
     line = line.strip()
     if not line or line.startswith(("#", "Found")):
@@ -38,14 +43,29 @@ for line in TEXT.splitlines():
         line = m.group(1)
 
     msg_id, msg = line.split(",", maxsplit=1)
-    replicas[(msg_id, hash(msg))] = msg
+    replicas[msg_id] = msg
+    replicas_with_hash[(msg_id, hash(msg))] = msg
 
 items: list[str] = [
-    rf"<PAGE>\{seq}/{len(replicas)}. {msg_id}<PAGE>\{msg}"
-    for seq, ((msg_id, _), msg) in enumerate(replicas.items(), 1)
+    rf"<PAGE>\{seq}/{len(replicas_with_hash)}. {msg_id}<PAGE>\{msg}"
+    for seq, ((msg_id, _), msg) in enumerate(replicas_with_hash.items(), 1)
 ]
 
 text: str = "".join(items)
 text = text.removeprefix("<PAGE>\\")
 
 print(text)
+
+# NOTE: Сразу обновить оригинальные файлы - полезно, если редактировать тут же
+print()
+print(f"Обновление файлов с репликами: {', '.join(sorted(replicas.keys()))}")
+update_replicas(replicas=replicas)
+
+if DEBUT_MSG_ID and text:
+    print()
+    print(f"Заполнение отладочной реплики {DEBUT_MSG_ID}")
+
+    replicas: dict[str, str] = {
+        DEBUT_MSG_ID: text,
+    }
+    update_replicas(replicas=replicas)
