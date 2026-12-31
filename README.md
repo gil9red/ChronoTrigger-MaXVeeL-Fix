@@ -60,11 +60,12 @@
 * **MaXVeeL** — за создание и поддержку основного перевода *Chrono Trigger* для PC.
 
 ## Вспомогательные скрипты
+* [analyze_screenshots/](scripts/analyze_screenshots) - скрипты для вытаскивания текста реплик из скриншотов - делал скриншоты мест с проблемами
 * [0. CTExplore-create-patch-apply-copy-run.ahk](scripts/AutoHotkey/0.%20CTExplore-create-patch-apply-copy-run.ahk) - совмещает [1. CTExplore-create-patch-and-apply.ahk](scripts/AutoHotkey/1.%20CTExplore-create-patch-and-apply.ahk) и [2. CTExplore-copy-resources-and-run-game.ahk](scripts/AutoHotkey/2.%20CTExplore-copy-resources-and-run-game.ahk)
 * [AutoHotkey/1. CTExplore-create-patch-and-apply.ahk](scripts/AutoHotkey/1.%20CTExplore-create-patch-and-apply.ahk) - автоматизация в `CTExplore` для применения патча. Скрипт не вводит полный путь к файлу патча, т.к. в утилите используются ранее сохраненные настройки при ручном вызове.
 * [AutoHotkey/2. CTExplore-copy-resources-and-run-game.ahk](scripts/AutoHotkey/2.%20CTExplore-copy-resources-and-run-game.ahk) - автоматизация для переноса `resources.bin` в папку игры и запуск игры
-* [1. join_replicas.py](scripts/1.%20join_replicas.py) - объединяет реплики в одну для проверки в игре
-* [2. update_replicas.py](scripts/2.%20update_replicas.py) - объединенные реплики переносит в файлы локализации
+* [replicas/1. join_replicas.py](scripts/replicas/1.%20join_replicas.py) - объединяет реплики в одну для проверки в игре, записывает их в отладочную реплику и перезаписывает реплики как [replicas/2. update_replicas.py](scripts/replicas/2.%20update_replicas.py)  
+* [replicas/2. update_replicas.py](scripts/replicas/2.%20update_replicas.py) - объединенные реплики переносит в файлы локализации
 * [check_extra_space_near_new_line.py](scripts/check_extra_space_near_new_line.py) - скрипт для проверки лишних пробелов рядом с переводами строк реплик
 * [check_original_vs_fix_lines.py](scripts/check_original_vs_fix_lines.py) — сравнивает построчно оригинальный перевод (первый коммит) и последний, выводя данные в [check_original_vs_fix_lines.log](scripts/check_original_vs_fix_lines.py.log)
 * [check_seq.py](scripts/check_seq.py) — сравнивает последовательности фраз с идентификаторами. Позволило найти ошибки при редактуре
