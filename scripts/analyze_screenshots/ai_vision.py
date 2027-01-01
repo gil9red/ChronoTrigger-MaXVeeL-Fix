@@ -102,7 +102,7 @@ def extract_dialogue_from_screenshot(
 def main() -> None:
     file_by_extracted: dict[str, str] = dict()
 
-    for img_path in PATH_DIR_CROPPED.rglob("*.*"):
+    for img_path in PATH_DIR_CROPPED.glob("*.*"):
         if img_path.suffix.lower() not in [".png", ".jpg", ".jpeg"]:
             continue
 
