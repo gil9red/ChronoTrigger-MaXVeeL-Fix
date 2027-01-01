@@ -42,7 +42,7 @@ MSG_EXTRA_BGM_41,Доисторическая гора
 MSG_EXTRA_BGM_42,Тема Айлы
 MSG_EXTRA_BGM_43,Ритмы земли, ветра и неба
 MSG_EXTRA_BGM_44,Гори, бобонга, гори!
-MSG_EXTRA_BGM_45,Цитадель повелителя тьмы
+MSG_EXTRA_BGM_45,Цитадель Повелителя Тьмы
 MSG_EXTRA_BGM_46,Мотивы безумия
 MSG_EXTRA_BGM_47,Магус повержен
 MSG_EXTRA_BGM_48,Поющая гора
