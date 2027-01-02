@@ -18,6 +18,12 @@ startTime := A_TickCount
 ; Ожидаем изменения файла максимум 10 секунд (10000 мс)
 while (A_TickCount - startTime < 10000) {
     Sleep(200)
+    
+    ; При перезаписи файл на мгновение исчезнет
+    if (!FileExist(targetFile)) {
+        continue
+    }
+
     timeAfter := FileGetTime(targetFile, "M")
     if (timeAfter != "" && timeAfter != timeBefore) {
         isChanged := true
